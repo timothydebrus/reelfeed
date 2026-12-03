@@ -1,6 +1,797 @@
 {
- "updated": "2026-12-02T16:12:57.553Z",
+ "updated": "2026-12-03T18:14:43.674Z",
  "items": [
+  {
+   "id": "89dba4cba37b",
+   "title": "Kamome33/myh_moss_v2",
+   "link": "https://huggingface.co/Kamome33/myh_moss_v2",
+   "date": "2026-12-03T18:12:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, moss-image, text-to-image, base_model:OpenMOSS-Team/MOSS-Image-Base, base_model:adapter:OpenMOSS-Team/MOSS-Image-Base, license:other",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "89cc701649bb",
+   "title": "The MCU in 2019 vs. 2026: How Much Has Changed Since 'Endgame'",
+   "link": "https://nofilmschool.com/mcu-in-2019-vs-2026",
+   "date": "2026-12-03T18:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/the-survivors-in-avengers-endgame.jpg?id=68805598&width=1200&height=800&coordinates=97%2C0%2C98%2C0",
+   "excerpt": "2019 feels like a lifetime ago in both real life and the MCU. It’s hard to believe that it’s been seven years since the Infinity Saga culminated with its gargantuan climax, Avengers: Endgame. The MCU of today feels almost unrecognizable compared to what it was back in the day. Let’s talk about what all has changed, and what might change going forward. The Incorporation of the Multiverse The new sa"
+  },
+  {
+   "id": "44564ac91473",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+   "date": "2026-12-03T18:00:00.000Z",
+   "source": "Google AI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+   "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+  },
+  {
+   "id": "3a46a259bedc",
+   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "date": "2026-12-03T18:00:00.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post. It's powered by the Gemini 4 model family. Google says that studios incl"
+  },
+  {
+   "id": "14414e9a04f6",
+   "title": "kefallrain/AniMos-v1.0",
+   "link": "https://huggingface.co/kefallrain/AniMos-v1.0",
+   "date": "2026-12-03T17:51:58.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: moss-image, anime, illustration, comfyui, safetensors, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "7d07e979ee17",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "date": "2026-12-03T17:42:52.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber "
+  },
+  {
+   "id": "a1ba9a8e179e",
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "date": "2026-12-03T17:36:34.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+  },
+  {
+   "id": "98c7ec0e3ca2",
+   "title": "LinkedIn still has a ton of AI posts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "date": "2026-12-03T17:30:05.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on its platform, which it defines as \"low-effort, AI-generated content that m"
+  },
+  {
+   "id": "c0a96bc5f70e",
+   "title": "Famous Films That No Longer Exist in Any Form",
+   "link": "https://nofilmschool.com/movies-that-dont-exist-anymore",
+   "date": "2026-12-03T17:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/lon-chaney-and-marceline-day-in-london-after-midnight.jpg?id=68820360&width=1200&height=800&coordinates=100%2C0%2C100%2C0",
+   "excerpt": "Preserving movies made today is almost always a no-brainer. Shooting on digital, hard drive backups, and other security measures make it really difficult for a film to be lost forever. But that wasn’t always the case. The Library of Congress once estimated that upwards of 7,200 films, equating to 75% of all silent-era films, are lost forever. Let’s take a look at some of the most famous films of a"
+  },
+  {
+   "id": "71baff5c577c",
+   "title": "Michael Caine's Most Memorable On-Screen Partnerships",
+   "link": "https://nofilmschool.com/michael-caine-best-scene-partners",
+   "date": "2026-12-03T17:00:04.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-smiling-older-man-in-a-suit-stands-beside-a-brunette-woman-at-a-formal-gathering.jpg?id=68816381&width=1245&height=700&coordinates=0%2C0%2C0%2C157",
+   "excerpt": "\"There is no greater partner in crime than Michael Caine,\" Sandra Bullock recently wrote on her Instagram, via ABC News. Caine, the beloved British actor, died on December 1st at 93. He was born Maurice Joseph Micklewhite in Rotherhithe, London, on March 14, 1933, to a charwoman mother and a fish market porter father. He made 160 films over a six-decade career and won two Oscars for supporting rol"
+  },
+  {
+   "id": "437028518430",
+   "title": "echarlaix/sd-turbo-openvino",
+   "link": "https://huggingface.co/echarlaix/sd-turbo-openvino",
+   "date": "2026-12-03T16:46:35.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: openvino, openvino-export, text-to-image, base_model:stabilityai/sd-turbo, base_model:finetune:stabilityai/sd-turbo, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "810162d612d7",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "date": "2026-12-03T16:40:08.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+  },
+  {
+   "id": "fa8f650a3222",
+   "title": "A Poster Designer Breaks Down How Movie Posters Steer Your Eye",
+   "link": "https://nofilmschool.com/movie-poster-design-eye-tracking",
+   "date": "2026-12-03T16:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/green-tinted-marvel-hero-collage-featuring-doctor-doom-facing-the-fantastic-four-and-other-heroes.jpg?id=68815870&width=1245&height=700&coordinates=0%2C5%2C0%2C5",
+   "excerpt": "I don't know about you, but I've seen a ton of coverage recently about one of the new Avengers: Doomsday posters and how... um... unique it is. Most fans I've seen are not happy with how it looks. Which led me to consider how poster design is somewhat of a lost art form, at least at the studio level, where companies seem content to put a bunch of floating heads together and call it a day. But for "
+  },
+  {
+   "id": "58a5308cf424",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "date": "2026-12-03T16:27:49.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+  },
+  {
+   "id": "41c1ba62a424",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "date": "2026-12-03T16:24:27.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far along in the process of removing\" most unapprove"
+  },
+  {
+   "id": "bf21554dc2aa",
+   "title": "bahae98/flux2-klein-9b-kv-mlx",
+   "link": "https://huggingface.co/bahae98/flux2-klein-9b-kv-mlx",
+   "date": "2026-12-03T16:17:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, diffusers, safetensors, image-generation, image-editing, flux",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "695771048c4b",
+   "title": "The New Nikon Z70 is a Powerful Hybrid APS-C Camera With RAW 8K and 32-Bit Float Audio",
+   "link": "https://nofilmschool.com/nikon-z70-announcement",
+   "date": "2026-12-03T16:11:11.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/front-view-of-a-nikon-mirrorless-camera-body-against-a-textured-yellow-background.png?id=68822740&width=1245&height=700&coordinates=5%2C0%2C5%2C0",
+   "excerpt": "We told you that once we got past the holiday, the floodgates were likely to open. A day after Fujifilm unveiled its new X-T6, we have another new camera announcement to check out. The Nikon Z70 is another APS-C option that might be designed more for photographers than videographers, but it should ideally be a hybrid powerhouse for both. It will also come in at pretty much the exact same price as "
+  },
+  {
+   "id": "87dc43e15ac6",
+   "title": "FlowAIVideo/Flow-AI-Video-Generator",
+   "link": "https://huggingface.co/FlowAIVideo/Flow-AI-Video-Generator",
+   "date": "2026-12-03T16:07:13.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-video, image-to-video, video-generation, ai-video, veo-3.1, gemini-omni-flash",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "dc9b07bc8d4d",
+   "title": "Inside the Gritty, Neo-Noir Cinematography of 'Furious' with DP Doug Emmett",
+   "link": "https://nofilmschool.com/inside-the-gritty-neo-noir-cinematography-of-furious-with-dp-doug-emmett",
+   "date": "2026-12-03T16:00:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/inside-the-gritty-neo-noir-cinematography-of-furious-with-dp-doug-emmett.jpg?id=68816914&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
+   "excerpt": "In Furious, creator Liz Meriwether’s darkly comedic thriller, the camera traps you inside an investigation that keeps twisting and turning in unexpected ways. It's one of my favorite things I watched this year, and the look and feel contribute so much thematically that I watched many episodes twice just to revel in them. To bring the series' parallel worlds to life, cinematographer Doug Emmett (Th"
+  },
+  {
+   "id": "d88b69406a3f",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "link": "https://huggingface.co/blog/allenai/molmo3",
+   "date": "2026-12-03T15:55:32.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
+  },
+  {
+   "id": "01e51e2d67f9",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "date": "2026-12-03T15:48:02.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
+  },
+  {
+   "id": "f45552c7ff04",
+   "title": "Omoshiroihs2/ssasz",
+   "link": "https://huggingface.co/Omoshiroihs2/ssasz",
+   "date": "2026-12-03T15:39:53.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "7dba59d335f7",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "date": "2026-12-03T15:17:42.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+  },
+  {
+   "id": "f27d49b2455e",
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "date": "2026-12-03T15:16:24.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint statement came "
+  },
+  {
+   "id": "f7a555b3619b",
+   "title": "dntletmesolome/futoji_ssd",
+   "link": "https://huggingface.co/dntletmesolome/futoji_ssd",
+   "date": "2026-12-03T15:15:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, ssd-1b, text-to-image, anime, en, base_model:segmind/SSD-1B",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "29af37b3a161",
+   "title": "The head of Zocdoc is preparing for a world without websites",
+   "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+   "date": "2026-12-03T15:00:00.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude toward AI-powered comp"
+  },
+  {
+   "id": "a13b9bdfe428",
+   "title": "EternalDragon/Anima-Turbo-V1.2b-GGUF  (♥ 1)",
+   "link": "https://huggingface.co/EternalDragon/Anima-Turbo-V1.2b-GGUF",
+   "date": "2026-12-03T14:25:00.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: cosmos, gguf, text-to-image, comfyui, anima, anima-turbo",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "eb32c0c1c312",
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "date": "2026-12-03T14:20:33.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+  },
+  {
+   "id": "2aa02ca4e49e",
+   "title": "Venomcodefamily9b/venom-image",
+   "link": "https://huggingface.co/Venomcodefamily9b/venom-image",
+   "date": "2026-12-03T14:13:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, venomcode, text-to-image, z-image, base_model:Tongyi-MAI/Z-Image-Turbo",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "dd65c5b5506a",
+   "title": "xingguangcuican6666/MeowNawaNya-v2",
+   "link": "https://huggingface.co/xingguangcuican6666/MeowNawaNya-v2",
+   "date": "2026-12-03T14:07:00.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, stable-diffusion.cpp, z-image, lora, comfyui, anime",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "a0f109730caa",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "link": "https://openai.com/business/customer-stories/intuit",
+   "date": "2026-12-03T14:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+   "id": "d6d04ce8d922",
+   "title": "NeuralDreamer/MAGI-2-Preview-NVFP4-Comfy",
+   "link": "https://huggingface.co/NeuralDreamer/MAGI-2-Preview-NVFP4-Comfy",
+   "date": "2026-12-03T13:40:48.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, magi-2, magi-2-preview, nvfp4, text-to-video, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "0f0b4c5eaa28",
+   "title": "WaveCut/pi-H3-OrbitQuant-W4A8",
+   "link": "https://huggingface.co/WaveCut/pi-H3-OrbitQuant-W4A8",
+   "date": "2026-12-03T13:32:13.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, orbitquant, text-to-audio-video, image-to-audio-video, text-to-video, base_model:Lakonik/pi-H3",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "4d0ebd986cfd",
+   "title": "moonbox-dev/SeedVR2-3B-TensorRT",
+   "link": "https://huggingface.co/moonbox-dev/SeedVR2-3B-TensorRT",
+   "date": "2026-12-03T13:27:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: tensorrt, moonbox, seedvr2, video-super-resolution, video-restoration, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "87d5d304310b",
+   "title": "Mariusescul/byzantine-icon-style-sdxl-lora",
+   "link": "https://huggingface.co/Mariusescul/byzantine-icon-style-sdxl-lora",
+   "date": "2026-12-03T12:12:53.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, stable-diffusion-xl, lora, text-to-image, byzantine-art, icon",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "76e8e51788c3",
+   "title": "How we measure alignment",
+   "link": "https://openai.com/index/how-we-measure-alignment",
+   "date": "2026-12-03T12:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+   "id": "f8174e0132fd",
+   "title": "SarthakRawool/MAGI-2-preview-MLX-LowMem",
+   "link": "https://huggingface.co/SarthakRawool/MAGI-2-preview-MLX-LowMem",
+   "date": "2026-12-03T11:11:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, text-to-video, text-to-audio-video, apple-silicon, magi-2",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "595980da0591",
+   "title": "SarthakRawool/FastH3-Omni-8-Step-V1-MLX-4bit-LowMem",
+   "link": "https://huggingface.co/SarthakRawool/FastH3-Omni-8-Step-V1-MLX-4bit-LowMem",
+   "date": "2026-12-03T10:33:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, reference-to-video, text-to-audio-video, apple-silicon, minimax-h3",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "57a9a49cc8d0",
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "date": "2026-12-03T10:28:30.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from the US National Security Agency "
+  },
+  {
+   "id": "fcfb708ef889",
+   "title": "yunsooJ/minimax-h3-tenstorrent-qb2-opt",
+   "link": "https://huggingface.co/yunsooJ/minimax-h3-tenstorrent-qb2-opt",
+   "date": "2026-12-03T09:37:38.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, tenstorrent, blackhole, p300c, quietbox, tt-metal",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "266e408abbe8",
+   "title": "Eth8/MiniMax-H3-ETH8-Vidal  (♥ 1)",
+   "link": "https://huggingface.co/Eth8/MiniMax-H3-ETH8-Vidal",
+   "date": "2026-12-03T06:14:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusion-single-file, text-to-video, image-to-video, image-text-to-video, video-to-video, text-to-audio-video",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "5a5c9d4b8766",
+   "title": "itslenoid/ltx-2.3-mlx-q4-comic-lora-fused-2x  (♥ 1)",
+   "link": "https://huggingface.co/itslenoid/ltx-2.3-mlx-q4-comic-lora-fused-2x",
+   "date": "2026-12-03T05:41:50.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: mlx, ltx-2, ltx-2.3, q4, comic, text-to-video",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "76b0c8949a17",
+   "title": "itslenoid/ltx-2.3-mlx-q4-comic-lora-fused-1.5x  (♥ 1)",
+   "link": "https://huggingface.co/itslenoid/ltx-2.3-mlx-q4-comic-lora-fused-1.5x",
+   "date": "2026-12-03T05:40:49.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: mlx, ltx-2, ltx-2.3, q4, comic, text-to-video",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "d07341132a7c",
+   "title": "Bugstarzmedia/big-starz-media",
+   "link": "https://huggingface.co/Bugstarzmedia/big-starz-media",
+   "date": "2026-12-03T05:23:30.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-video, diffusion, video-generation, likeness-licensing, hip-hop, rnb",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "0ac63e0ae002",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "date": "2026-12-03T05:01:31.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
+  },
+  {
+   "id": "1ae047ab2f14",
+   "title": "itslenoid/ltx-2.3-mlx-q4-comic-lora-fused-1x  (♥ 1)",
+   "link": "https://huggingface.co/itslenoid/ltx-2.3-mlx-q4-comic-lora-fused-1x",
+   "date": "2026-12-03T03:09:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: mlx, ltx-2, ltx-2.3, q4, comic, text-to-video",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "7dabbf044855",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "date": "2026-12-03T02:10:36.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+  },
+  {
+   "id": "b73f2b6db5bf",
+   "title": "A Massive List of Winter Grants, Labs & Fellowships",
+   "link": "https://nofilmschool.com/a-massive-list-of-winter-grants-labs-fellowships",
+   "date": "2026-12-02T23:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/piaffe-written-and-directed-by-torino-film-lab-alumna-anna-oren.png?id=68819371&width=1245&height=700&coordinates=140%2C26%2C146%2C54",
+   "excerpt": "About the Author: Lee Moss is a director, screenwriter, and screenplay/grant consultant born in NYC and based in Dublin. Their debut feature, ‘BIRTH/REBIRTH’ premiered at the Sundance Film Festival in 2023 and was distributed theatrically by IFC Films that same year. For years they have benefited from No Film School’s vetted grant/fellowship lists and are happy to pay it forward in this community."
+  },
+  {
+   "id": "1f3c3faff230",
+   "title": "Rian Johnson Explains Why Studios Make $100 Million Movies and Not 10 Smaller Ones",
+   "link": "https://nofilmschool.com/rian-johnson-movie-budgets",
+   "date": "2026-12-02T21:41:14.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/rian-johnson-explains-why-studios-make-100-million-movies-and-not-ten-smaller-ones.jpg?id=68816621&width=1245&height=700&coordinates=37%2C0%2C37%2C0",
+   "excerpt": "A couple of years ago, when he received his Oscar, filmmaker Cord Jefferson took the stage for American Fiction (a film Rian Johnson produced) and challenged Hollywood to stop funneling $200 million into a single bloated blockbuster and instead make twenty $10 million movies. The audience clapped, and you felt a desire for that world, but years later, not much has changed. That question always ran"
+  },
+  {
+   "id": "f69d12ecc8c6",
+   "title": "meshackdapaz/bongo-ltx-2-3",
+   "link": "https://huggingface.co/meshackdapaz/bongo-ltx-2-3",
+   "date": "2026-12-02T21:32:54.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 46, likes: 0. Tags: diffusers, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 46,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "83f7513e7436",
+   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "date": "2026-12-02T20:46:53.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+  },
+  {
+   "id": "676fa2e45a4f",
+   "title": "The demand for frontier intelligence",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "date": "2026-12-02T20:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+   "id": "6238cbd6407e",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "link": "https://openai.com/business/customer-stories/leave-a-nest",
+   "date": "2026-12-02T20:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+  },
+  {
+   "id": "38c5f72a08ea",
+   "title": "Michael Caine’s 11 Most Unforgettable Movie Quotes",
+   "link": "https://nofilmschool.com/michael-caine-movie-quotes",
+   "date": "2026-12-02T19:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/michael-caines-11-most-unforgettable-movie-quotes.jpg?id=68816611&width=1245&height=700&coordinates=289%2C0%2C201%2C0",
+   "excerpt": "We lost Michael Caine yesterday. But I am quite sure he's already booking roles in that big movie studio in the city, where the budgets are endless, and everything plays theatrical. When we lose a legend like Caine, I love to go back through his best roles and lines, just to revel in all he gave us in his time on earth. Caine turned screenwriters' lines into history. He could do anything, from bre"
+  },
+  {
+   "id": "6f08fea0b832",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "date": "2026-12-02T19:29:16.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+  },
+  {
+   "id": "3ef4e0d80cd9",
+   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "date": "2026-12-02T19:01:43.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service that connects bli"
+  },
+  {
+   "id": "97c2d3c383d8",
+   "title": "A New 7-inch On-Camera Field Monitor is on the Scene With the FeelWorld P7XL",
+   "link": "https://nofilmschool.com/feelworld-p7xl-7-on-camera-field-monitor",
+   "date": "2026-12-02T19:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/camera-monitor-displays-a-grid-over-a-golden-mountain-sunset-with-the-landscape-blurred-behind-it.jpg?id=68816319&width=1245&height=700&coordinates=0%2C111%2C0%2C64",
+   "excerpt": "Another on-camera monitor has been announced; what else is new? Bringing the total to a sum that feels like it could be in the thousands, there are so many high-quality on-camera monitors available for filmmakers and videographers these days. Hey, we aren’t complaining. This market saturation pays dividends in specs, features, and lower price points. You really can’t go wrong here. If you are look"
+  },
+  {
+   "id": "26819d0af89e",
+   "title": "DaVinci Resolve Gets Update to Support New Ambisonic Microphone Plus More Audio Improvements",
+   "link": "https://nofilmschool.com/davinci-resolve-update-21-2-1",
+   "date": "2026-12-02T18:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/audio-mixing-dashboard-showing-instrument-level-meters-and-loudness-readings.jpg?id=68816198&width=1245&height=700&coordinates=111%2C0%2C111%2C0",
+   "excerpt": "DaVinci Resolve is getting another significant update you need to know about, especially if you’re interested in how your films and videos sound. DaVinci Resolve version 21.2.1 is out now and brings a wide range of improvements, with most of the major ones focused on audio support and features. There are also updates to support Panasonic V-Gamut and V-Log for RW2 images, plus other AI Assistant MC"
+  },
+  {
+   "id": "74d4be35c7ff",
+   "title": "Fujifilm Also Introduces New Telephoto Zoom to Pair With the Just-Announced X-T6 Camera",
+   "link": "https://nofilmschool.com/fujifilm-xf-50-140mm-f-2-8-r-lm-ois-wr-ii-lens-2678596634",
+   "date": "2026-12-02T18:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/close-up-of-a-person-holding-and-adjusting-a-large-camera-lens.png?id=68816106&width=1245&height=700&coordinates=244%2C0%2C244%2C0",
+   "excerpt": "All of us APS-C format shooters have to stick together, you know. It’s a tough world out there, so it’s nice to see new cameras and lenses being released to help us out. This new Fujifilm XF 50-140mm f/2.8 R LM OIS WR II Lens is designed to be a perfect pairing for the new Fujifilm X-T6 mirrorless camera, or any other APS-C format Fujifilm X-mount mirrorless camera. Let’s see what its 76-213mm ful"
+  },
+  {
+   "id": "8feca21a5b51",
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "date": "2026-12-02T17:02:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+  },
+  {
+   "id": "305f04de461b",
+   "title": "Is It Harder to Make Movies Now?",
+   "link": "https://nofilmschool.com/kyle-buchanan-show-directors-debate",
+   "date": "2026-12-02T17:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-close-up-of-professional-filming-equipment-capturing-a-scene-outdoors.jpg?id=68815456&width=1245&height=700&coordinates=0%2C0%2C0%2C1",
+   "excerpt": "What a year it's been. And it keeps getting wilder, with the recent news that high-profile producers Pam Abdy and Mike De Luca are moving to Netflix after being pushed out of the new Warner Bros. It's a very uncertain time, with the landscape changing dramatically within just the last few years. And still, many of us keep trucking along, putting together our dream projects, trying to gather teams "
+  },
+  {
+   "id": "95747d090bc6",
+   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+   "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "date": "2026-12-02T16:55:23.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+  },
+  {
+   "id": "acdfb244cacb",
+   "title": "sfumato-ai/MiniMax-H3-NVFP4  (♥ 1)",
+   "link": "https://huggingface.co/sfumato-ai/MiniMax-H3-NVFP4",
+   "date": "2026-12-02T16:40:00.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 3350, likes: 1. Tags: minimax-h3, minimax-h3-image, video-generation, audio-video-generation, text-to-image, nvfp4",
+   "hf": {
+    "likes": 1,
+    "downloads": 3350,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "c8f3bff0fa05",
+   "title": "AI Is Now Ubiquitous With Studio Filmmaking",
+   "link": "https://nofilmschool.com/ai-is-ubiquitous",
+   "date": "2026-12-02T16:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/the-adventures-of-cliff-booth-trailer.png?id=64009908&width=1245&height=700&coordinates=43%2C0%2C44%2C0",
+   "excerpt": "I'm pretty active on social media, so I have been reading and seeing the debate over AI and its uses in movies and TV for the last five or so years, and have been one of the people who have pledged to actively avoid it. But now, at least at the studio level, AI is pretty ubiquitous in filmmaking. Now, I'm not talking about using it to write your screenplay pr whatever, but it's ever-present in VFX"
+  },
   {
    "id": "1a4beb348358",
    "title": "rehansaeed-dev/sdxl-lora-transformer",
@@ -78,6 +869,16 @@
    "cat": "news",
    "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "excerpt": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" "
+  },
+  {
+   "id": "1e9107a3d265",
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "date": "2026-12-02T16:00:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
   },
   {
    "id": "4e9c7b8fbd45",
@@ -321,7 +1122,7 @@
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusion-single-file, comfyui, image-to-video, base_model:Wan-AI/Wan2.2-Animate-14B, base_model:finetune:Wan-AI/Wan2.2-Animate-14B, license:apache-2.0",
    "hf": {
     "likes": 0,
-    "downloads": 0,
+    "downloads": 1163,
     "pipeline": "image-to-video"
    }
   },
@@ -337,7 +1138,7 @@
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ampixa-talkinghead, coreml, onnx, talking-head, lip-sync, audio-driven",
    "hf": {
     "likes": 0,
-    "downloads": 0,
+    "downloads": 4,
     "pipeline": "image-to-video"
    }
   },
@@ -352,10 +1153,21 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, tinyrealm, udgamlabs, world-model, interactive, action-conditioned",
    "hf": {
-    "likes": 0,
-    "downloads": 0,
+    "likes": 1,
+    "downloads": 21,
     "pipeline": "image-to-video"
    }
+  },
+  {
+   "id": "02d82fd4f8c0",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02T08:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
   },
   {
    "id": "fc688807c8ef",
@@ -401,7 +1213,7 @@
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
    "hf": {
     "likes": 0,
-    "downloads": 0,
+    "downloads": 117,
     "pipeline": "image-to-video"
    }
   },
@@ -432,8 +1244,8 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: onnx, tinyrealm, udgamlabs, world-model, interactive, action-conditioned",
    "hf": {
-    "likes": 1,
-    "downloads": 0,
+    "likes": 2,
+    "downloads": 313,
     "pipeline": "image-to-video"
    }
   },
@@ -452,6 +1264,17 @@
     "downloads": 7,
     "pipeline": "text-to-video"
    }
+  },
+  {
+   "id": "395ef68e91e7",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "date": "2026-12-02T01:05:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
   },
   {
    "id": "2520caad112f",
@@ -474,6 +1297,39 @@
    "isModel": false,
    "thumb": "",
    "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+   "id": "681a0ed62878",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "link": "https://openai.com/business/customer-stories/godaddy",
+   "date": "2026-12-02T00:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+  },
+  {
+   "id": "cda41b693589",
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "date": "2026-12-02T00:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+  },
+  {
+   "id": "1d81f83e24e1",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "link": "https://huggingface.co/blog/voice-code-bench",
+   "date": "2026-12-02T00:00:00.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
   },
   {
    "id": "ae7a00631119",
@@ -1007,9 +1863,9 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 6. Tags: moss-image, comfyui, reference-image, character-consistency, anime, snapref",
    "hf": {
-    "likes": 6,
-    "downloads": 0,
-    "pipeline": "text-to-image"
+    "likes": 58,
+    "downloads": 1173,
+    "pipeline": "trending image"
    }
   },
   {
@@ -3290,6 +4146,17 @@
    }
   },
   {
+   "id": "4caa69e40068",
+   "title": "Evaluating agents entirely on the Hub",
+   "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "date": "2026-11-28T00:00:00.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
+  },
+  {
    "id": "9c13dc0e9087",
    "title": "ddalcu/Ming-Image-0.2-Design-MLX-Serve-8bit",
    "link": "https://huggingface.co/ddalcu/Ming-Image-0.2-Design-MLX-Serve-8bit",
@@ -5368,8 +6235,8 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 42. Tags: custom, diffusers, safetensors, bailingmm_moe_v2_lite, text-to-image, image-generation",
    "hf": {
-    "likes": 265,
-    "downloads": 1979,
+    "likes": 332,
+    "downloads": 2443,
     "pipeline": "trending image"
    }
   },
@@ -5793,7 +6660,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: comfyui, minimax-h3, qwen3.5, text-encoder, projection, lora",
    "hf": {
-    "likes": 39,
+    "likes": 42,
     "downloads": 0,
     "pipeline": "trending video"
    }
@@ -7232,1031 +8099,6 @@
    "isModel": false,
    "thumb": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
    "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
-  },
-  {
-   "id": "236394fc6702",
-   "title": "Jensen Huang isn’t out of the woods yet",
-   "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-   "date": "2026-11-23T16:57:40.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Tech leaders should be clear-eyed about all the problems likely to come with Huang's reinstatement."
-  },
-  {
-   "id": "a3bc43bbd8d5",
-   "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-   "link": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-   "date": "2026-11-23T16:39:10.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "\"I spoke to them, let me put it that way … And I convinced them,\" the president told CNBC."
-  },
-  {
-   "id": "0b426bae89ef",
-   "title": "White House brags that Trump was ‘totally involved’ in getting Jensen reinstated",
-   "link": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-   "date": "2026-11-23T16:30:11.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2250207971.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the NVIDIA board,\" White House communications director Steven Cheung said in a statement, which was first reported by Semafor. \"We have to protect our geniuses.\" T"
-  },
-  {
-   "id": "d8d7e7331716",
-   "title": "10 Details in 'Home Alone 2' You Probably Missed",
-   "link": "https://nofilmschool.com/home-alone-2-details-missed",
-   "date": "2026-11-23T16:30:04.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-young-boy-reacts-with-surprise-as-he-looks-at-himself-in-a-bathroom-mirror.webp?id=68747550&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "Home Alone is a holiday classic, and its sequel, Home Alone 2: Lost in New York, is a bit contrived but still a fun romp that takes young Kevin McCallister from Chicago to the Big Apple, where the Wet Bandits, of course, also happen to be for a holiday heist. Look, it's all silly fun, and the booby-trapped brownstone makes for a good finale. Tim Curry delivers a great comedic turn, and John Willia"
-  },
-  {
-   "id": "8286b401401b",
-   "title": "Tech leaders are celebrating Jensen Huang’s return",
-   "link": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-   "date": "2026-11-23T16:14:04.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Let's say you're Jensen Huang. You (allegedly) cheated on your wife with an alleged Chinese spy, allegedly had an affair with not one, but two subordinates, and (allegedly!) \"terrorized\" your employees, a series of indiscretions that led to your ouster from what was once the world's most valuable company. (The stock price has recently taken a tumble, for obvious reasons.) And now you're back, baby"
-  },
-  {
-   "id": "1566b98f4cd3",
-   "title": "0ppxnhximxr/snapref-v2s  (♥ 38)",
-   "link": "https://huggingface.co/0ppxnhximxr/snapref-v2s",
-   "date": "2026-11-23T16:11:17.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending trending image model on Hugging Face. Downloads: 1295, likes: 38. Tags: diffusers, anima, comfyui, reference-image, character-consistency, style-reference",
-   "hf": {
-    "likes": 40,
-    "downloads": 1295,
-    "pipeline": "trending image"
-   }
-  },
-  {
-   "id": "60859d7298fd",
-   "title": "Grand Theft Auto 6 Has Created A Monoculture",
-   "link": "https://nofilmschool.com/grand-theft-auto-6-monoculture",
-   "date": "2026-11-23T16:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/grand-theft-auto-6-monoculture.jpg?id=68748244&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "No matter where you go or what you watch or listen to, everyone is talking about Grand Theft Auto VI and how it has affected the world around them. This is way more than people complaining about partners and friends ignoring them to play; it's on every news station, in every podcast, and trending on every social media platform. The world has been taken over by a video game. GTA VI's launch is a se"
-  },
-  {
-   "id": "1b1f36eb503a",
-   "title": "Makdiz/BFS-Best-Face-Swap-Video",
-   "link": "https://huggingface.co/Makdiz/BFS-Best-Face-Swap-Video",
-   "date": "2026-11-23T15:22:09.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, ltx-2, ltx-2.5, ic-lora, head-swap, video-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "1c7af9254f06",
-   "title": "AbstractFramework/minimax-h3-bf16",
-   "link": "https://huggingface.co/AbstractFramework/minimax-h3-bf16",
-   "date": "2026-11-23T15:18:20.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx-gen, safetensors, mlx, mflux, apple-silicon, bf16",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "910818793cbe",
-   "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-   "link": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-   "date": "2026-11-23T15:04:01.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation."
-  },
-  {
-   "id": "15da0cbca7e4",
-   "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-   "link": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-   "date": "2026-11-23T14:43:03.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round."
-  },
-  {
-   "id": "00a5cf6a18e4",
-   "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-   "link": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-   "date": "2026-11-23T14:21:59.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "The stunning reversal was supported by senior officials in the U.S. government."
-  },
-  {
-   "id": "1b74e166706e",
-   "title": "OpenMOSS-Team/VideoGym-LTX-2.3  (♥ 4)",
-   "link": "https://huggingface.co/OpenMOSS-Team/VideoGym-LTX-2.3",
-   "date": "2026-11-23T09:06:36.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 4. Tags: diffusers, safetensors, image-to-video, text-to-video, image-text-to-video, visual-reasoning",
-   "hf": {
-    "likes": 6,
-    "downloads": 28,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "4201990503e1",
-   "title": "Connected intelligence for in-house legal",
-   "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "date": "2026-11-23T08:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel."
-  },
-  {
-   "id": "a082949f03d8",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "date": "2026-11-23T08:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-  },
-  {
-   "id": "af6c04a0631f",
-   "title": "khaledmkh/0.0.0.0",
-   "link": "https://huggingface.co/khaledmkh/0.0.0.0",
-   "date": "2026-11-23T07:36:33.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, t2v, video, video-generation, text-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 9,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "4910ce3aebb5",
-   "title": "ibyteohdear/Sulphur-3_VBVR_FUSED",
-   "link": "https://huggingface.co/ibyteohdear/Sulphur-3_VBVR_FUSED",
-   "date": "2026-11-23T04:11:28.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 11, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 142,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "2e0c4f00eabe",
-   "title": "ibyteohdear/Sulphur-3",
-   "link": "https://huggingface.co/ibyteohdear/Sulphur-3",
-   "date": "2026-11-23T03:38:28.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 4, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 4838,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "146b46a4dab8",
-   "title": "Hjxjxj/text-to-video-ms-1.7b",
-   "link": "https://huggingface.co/Hjxjxj/text-to-video-ms-1.7b",
-   "date": "2026-11-23T02:49:41.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, text-to-video, arxiv:2308.06571, license:cc-by-nc-4.0, diffusers:TextToVideoSDPipeline",
-   "hf": {
-    "likes": 0,
-    "downloads": 20,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "12735b1ab414",
-   "title": "lukas00100/stable-diffusion-xl-base-1.0",
-   "link": "https://huggingface.co/lukas00100/stable-diffusion-xl-base-1.0",
-   "date": "2026-11-23T02:45:50.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, onnx, safetensors, text-to-image, stable-diffusion, arxiv:2307.01952",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "d64571775617",
-   "title": "Bhoidy/nyx-image-26m",
-   "link": "https://huggingface.co/Bhoidy/nyx-image-26m",
-   "date": "2026-11-23T02:36:47.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, text-to-image, pixel-art, discrete-diffusion, diffusion, mdlm",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "2f4bdd9b9568",
-   "title": "valereseach/vela-flux-schnell-vir  (♥ 1)",
-   "link": "https://huggingface.co/valereseach/vela-flux-schnell-vir",
-   "date": "2026-11-23T01:37:48.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: vela, vir, flux, text-to-image, quantized, testnet4",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "8a81576aec88",
-   "title": "moonbox-dev/SeedVR2-3B-ONNX",
-   "link": "https://huggingface.co/moonbox-dev/SeedVR2-3B-ONNX",
-   "date": "2026-11-23T01:26:57.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, moonbox, onnxruntime, seedvr2, video-super-resolution, video-restoration",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "ca5d392ce76c",
-   "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-   "link": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-   "date": "2026-11-23T01:25:53.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Three significant backers share what gave them conviction to bet billions on Anthropic."
-  },
-  {
-   "id": "0650706e6716",
-   "title": "abdulla585/AnyFlow-Wan2.1-T2V-1.3B-Diffusers",
-   "link": "https://huggingface.co/abdulla585/AnyFlow-Wan2.1-T2V-1.3B-Diffusers",
-   "date": "2026-11-23T01:13:19.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, Any-Step, Text-to-Video, text-to-video, en",
-   "hf": {
-    "likes": 0,
-    "downloads": 10,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "5aaba30c3972",
-   "title": "FardoX/MiniMax-H3-Image-rapido",
-   "link": "https://huggingface.co/FardoX/MiniMax-H3-Image-rapido",
-   "date": "2026-11-23T00:05:26.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: 2-bit, quantized, text-to-image, image-editing, 16gb-gpu, base_model:MiniMaxAI/MiniMax-H3-Image",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "6c63040381af",
-   "title": "How to build and maintain an agentic evaluation",
-   "link": "https://huggingface.co/blog/agentic-evals",
-   "date": "2026-11-23T00:00:00.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "42402827556e",
-   "title": "jimmycarter/moss-image-360  (♥ 1)",
-   "link": "https://huggingface.co/jimmycarter/moss-image-360",
-   "date": "2026-11-22T23:42:46.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, safetensors, text-to-image, moss-image, 360, equirectangular",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "25b6a113f83d",
-   "title": "klungkunboy/leony",
-   "link": "https://huggingface.co/klungkunboy/leony",
-   "date": "2026-11-22T23:31:21.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "3f8c161b1d2c",
-   "title": "kentskooking/MiniMax-H3-AnimateDiff-LoRAs  (♥ 1)",
-   "link": "https://huggingface.co/kentskooking/MiniMax-H3-AnimateDiff-LoRAs",
-   "date": "2026-11-22T23:29:24.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: minimax-h3, lora, comfyui, image-to-video, base_model:MiniMaxAI/MiniMax-H3, base_model:adapter:MiniMaxAI/MiniMax-H3",
-   "hf": {
-    "likes": 5,
-    "downloads": 34,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "96ead1957e2c",
-   "title": "We haven’t seen the last of the major tech outages",
-   "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
-   "date": "2026-11-22T22:48:02.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton told CNN: \"The American people should be prepared for a great deal of investment in upgrading our systems; they should be"
-  },
-  {
-   "id": "ea4de4d45bb6",
-   "title": "moonbox-dev/SeedVR2-3B-GGUF",
-   "link": "https://huggingface.co/moonbox-dev/SeedVR2-3B-GGUF",
-   "date": "2026-11-22T22:45:30.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, moonbox, seedvr2, video-super-resolution, video-restoration, stable-diffusion.cpp",
-   "hf": {
-    "likes": 0,
-    "downloads": 134,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "47918ad3dadc",
-   "title": "try1ereer/facials",
-   "link": "https://huggingface.co/try1ereer/facials",
-   "date": "2026-11-22T22:30:40.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:try1ereer/wan-cumshot, base_model:adapter:try1ereer/wan-cumshot",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "393a562cb8c8",
-   "title": "moonbox-dev/Wan2.2-TI2V-5B-GGUF",
-   "link": "https://huggingface.co/moonbox-dev/Wan2.2-TI2V-5B-GGUF",
-   "date": "2026-11-22T22:02:02.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, moonbox, wan, wan2.2, video-generation, image-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 179,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "83939229b094",
-   "title": "mlx-community/FastFrames-L-bf16-mlx",
-   "link": "https://huggingface.co/mlx-community/FastFrames-L-bf16-mlx",
-   "date": "2026-11-22T22:01:03.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, text-to-video, apple-silicon, video-generation, arxiv:2611.23226, base_model:apple/FastFrames-L",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "9044ba244be0",
-   "title": "mrrie13/jenn2000",
-   "link": "https://huggingface.co/mrrie13/jenn2000",
-   "date": "2026-11-22T21:55:00.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "97f9db0d75e6",
-   "title": "davidb727/sdxl-turbo-int8",
-   "link": "https://huggingface.co/davidb727/sdxl-turbo-int8",
-   "date": "2026-11-22T21:45:34.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, text-to-image, int8, asterism, sdxl-turbo, stable-diffusion-xl",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "7e050e449726",
-   "title": "davidb727/lcm-dreamshaper-v7-int8",
-   "link": "https://huggingface.co/davidb727/lcm-dreamshaper-v7-int8",
-   "date": "2026-11-22T21:45:18.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, text-to-image, int8, asterism, latent-consistency-model, stable-diffusion",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "83d18b2cdb08",
-   "title": "ankitarora05/video-ai-cogvideox-2b-onnx",
-   "link": "https://huggingface.co/ankitarora05/video-ai-cogvideox-2b-onnx",
-   "date": "2026-11-22T21:38:35.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: onnxruntime, cogvideox, cogvideox-2b, text-to-video, video-generation, video-diffusion",
-   "hf": {
-    "likes": 0,
-    "downloads": 12,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "aa735404e73d",
-   "title": "Henk0o/mlxl3-image21-exl3-4bpw  (♥ 1)",
-   "link": "https://huggingface.co/Henk0o/mlxl3-image21-exl3-4bpw",
-   "date": "2026-11-22T21:33:28.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: exl3, quantization, apple-silicon, metal, mlxl3, diffusion",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "b01d94e33279",
-   "title": "infosave/MiniMax-H3-Tiny-FewStep-cmf",
-   "link": "https://huggingface.co/infosave/MiniMax-H3-Tiny-FewStep-cmf",
-   "date": "2026-11-22T21:27:37.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: cortiq, cmf, video, audio, text-to-audio-video, reference-to-video",
-   "hf": {
-    "likes": 3,
-    "downloads": 8,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "e3301937d2e2",
-   "title": "moonbox-dev/Wan2.1-VACE-1.3B-GGUF",
-   "link": "https://huggingface.co/moonbox-dev/Wan2.1-VACE-1.3B-GGUF",
-   "date": "2026-11-22T21:17:02.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, moonbox, wan, wan2.1, vace, video-generation",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "772a602107ca",
-   "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-   "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-   "date": "2026-11-22T21:14:07.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "To establish a speed limit on AI development, you need to agree on how to measure speed."
-  },
-  {
-   "id": "baedddfdbb78",
-   "title": "Kinimoro/Alc_Mill  (♥ 1)",
-   "link": "https://huggingface.co/Kinimoro/Alc_Mill",
-   "date": "2026-11-22T20:34:23.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "c1c86d3b50f6",
-   "title": "AbstractFramework/minimax-h3-8bit",
-   "link": "https://huggingface.co/AbstractFramework/minimax-h3-8bit",
-   "date": "2026-11-22T20:27:01.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx-gen, safetensors, mlx, mflux, apple-silicon, 8-bit",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "238bc1c9dc80",
-   "title": "AbstractFramework/minimax-h3-4bit",
-   "link": "https://huggingface.co/AbstractFramework/minimax-h3-4bit",
-   "date": "2026-11-22T20:16:58.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx-gen, safetensors, mlx, mflux, apple-silicon, 4-bit",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "672c2f0e6fb7",
-   "title": "tylerrr777/Alabama_Man_OFFICIAL",
-   "link": "https://huggingface.co/tylerrr777/Alabama_Man_OFFICIAL",
-   "date": "2026-11-22T19:35:13.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, lora, text-to-video, image-to-video, video-generation, satire",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "5c034cc0638f",
-   "title": "edp446/d-art  (♥ 1)",
-   "link": "https://huggingface.co/edp446/d-art",
-   "date": "2026-11-22T19:32:41.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:John6666/janku-v5-nsfw-trained-noobai-rou-wei-illustrious-xl-v50-sdxl, base_model:adapter:John6666/janku-v5-nsfw-trained-noobai-rou-wei-illustrious-xl-v50-sdxl",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "a5ce4361aaf1",
-   "title": "Abiray/Sulphur-3-GGUF  (♥ 2)",
-   "link": "https://huggingface.co/Abiray/Sulphur-3-GGUF",
-   "date": "2026-11-22T19:05:47.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: gguf, minimax-h3, sulphur-3, comfyui, text-to-video, image-to-video",
-   "hf": {
-    "likes": 22,
-    "downloads": 91810,
-    "pipeline": "trending video"
-   }
-  },
-  {
-   "id": "f620ff010617",
-   "title": "DeVilDoNia/MOSS-Image-HMS",
-   "link": "https://huggingface.co/DeVilDoNia/MOSS-Image-HMS",
-   "date": "2026-11-22T18:26:36.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, moss-image, quantization, w4a8, w6a8, gptq",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "cf01738791b0",
-   "title": "pocis/MiniMax-H3-Video-PixelHead",
-   "link": "https://huggingface.co/pocis/MiniMax-H3-Video-PixelHead",
-   "date": "2026-11-22T18:23:27.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, minimax-h3, video-generation, pixel-head, pixel-decoder, fastframes",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "f6768d8fdf4f",
-   "title": "Alebran/juliag",
-   "link": "https://huggingface.co/Alebran/juliag",
-   "date": "2026-11-22T18:22:18.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "49c58aa8cc8c",
-   "title": "AF552/O1_v2",
-   "link": "https://huggingface.co/AF552/O1_v2",
-   "date": "2026-11-22T18:18:50.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Turbo, base_model:adapter:krea/Krea-2-Turbo",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "b6baa2fda2ae",
-   "title": "jaygensi/cyberrealistic-npu",
-   "link": "https://huggingface.co/jaygensi/cyberrealistic-npu",
-   "date": "2026-11-22T18:14:50.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: stable-diffusion, qualcomm, qnn, snapdragon, npu, text-to-image",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "9d8fa306d219",
-   "title": "Why data centers are at the center of the Big Tech backlash",
-   "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-   "date": "2026-11-22T18:08:43.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Journalist Paris Marx unpacks his new book \"Hyperscale.\""
-  },
-  {
-   "id": "7604d628f2dc",
-   "title": "What If Your Next Holiday Movie or TV Idea Is Sitting Across From You During the Holidays?",
-   "link": "https://nofilmschool.com/holiday-movie-ideas",
-   "date": "2026-11-22T18:00:51.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/home-for-the-holidays-still-01-758-428-81-s.jpg?id=34064504&width=1245&height=700&coordinates=0%2C2%2C0%2C0",
-   "excerpt": "The holiday season has the same connotations for people around the world. We gather with our families or surrogate family to celebrate the holidays. These times can be the culmination of year-long drama, periods of mourning for those lost, and once in a while the happiest memories that last a lifetime. Maybe you're across from your crazy uncle, or your Mom is getting on your nerves, or you're the "
-  },
-  {
-   "id": "c31fe3a26735",
-   "title": "RBXLSP/RigidFrontier-SORA",
-   "link": "https://huggingface.co/RBXLSP/RigidFrontier-SORA",
-   "date": "2026-11-22T17:59:01.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, sora, pre-diag, lora, moss-image, anime",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "cf3322b3a460",
-   "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-   "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-   "date": "2026-11-22T17:25:20.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata that pointed back to the tracks on Suno's site. Creator Edmund McMillen took to X t"
-  },
-  {
-   "id": "5e59cf867958",
-   "title": "ibyteohdear/10Eros-Max-Transformer_8stepTURBO_v1.0_hybrid_VBVR_FUSED",
-   "link": "https://huggingface.co/ibyteohdear/10Eros-Max-Transformer_8stepTURBO_v1.0_hybrid_VBVR_FUSED",
-   "date": "2026-11-22T17:21:30.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 93,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "03dc03028779",
-   "title": "mlx-community/LTX-2.5-22B-Distilled-DiT-6bit",
-   "link": "https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-6bit",
-   "date": "2026-11-22T16:42:09.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, arxiv:2601.03233, apple-silicon, ltx, ltx-video, ltx-2.5",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "042d171e2f01",
-   "title": "mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated",
-   "link": "https://huggingface.co/mlx-community/LTX-2.5-22B-Distilled-DiT-MXFP4-6bit-8bit-Calibrated",
-   "date": "2026-11-22T16:42:08.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, arxiv:2601.03233, apple-silicon, ltx, ltx-video, ltx-2.5",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "04dc34e99376",
-   "title": "ibyteohdear/10Eros-Max-Transformer_8stepTURBO_v1.0_hybrid",
-   "link": "https://huggingface.co/ibyteohdear/10Eros-Max-Transformer_8stepTURBO_v1.0_hybrid",
-   "date": "2026-11-22T15:59:43.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 54,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "b49ce32ad102",
-   "title": "Mr2cool/AURA-1.3B",
-   "link": "https://huggingface.co/Mr2cool/AURA-1.3B",
-   "date": "2026-11-22T15:08:17.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: talking-head, audio-driven, avatar, streaming, video-generation, distillation",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "7f524e747152",
-   "title": "quifox/H3-Turbo-Runtime",
-   "link": "https://huggingface.co/quifox/H3-Turbo-Runtime",
-   "date": "2026-11-22T14:50:07.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: video-generation, image-to-video, native-audio-video, low-vram, consumer-gpu, fast-inference",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "ba31d498459e",
-   "title": "mrrie13/jenn1750",
-   "link": "https://huggingface.co/mrrie13/jenn1750",
-   "date": "2026-11-22T14:20:37.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "df7ae16ed7da",
-   "title": "mrrie13/jenn1250",
-   "link": "https://huggingface.co/mrrie13/jenn1250",
-   "date": "2026-11-22T13:59:58.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "9e63dcce4538",
-   "title": "mrrie13/jentest",
-   "link": "https://huggingface.co/mrrie13/jentest",
-   "date": "2026-11-22T13:38:21.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "43be95004054",
-   "title": "BelifChou/wangzi-character-v1",
-   "link": "https://huggingface.co/BelifChou/wangzi-character-v1",
-   "date": "2026-11-22T13:32:05.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "893543537096",
-   "title": "dhiiitraaa/rupastra-3M",
-   "link": "https://huggingface.co/dhiiitraaa/rupastra-3M",
-   "date": "2026-11-22T13:31:56.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: transformers, safetensors, rupastra_fast_t2i, feature-extraction, autoregressive, pixel-art",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "a25745fe78b4",
-   "title": "MIHUJIOUY/MiniMax-H3-FP4",
-   "link": "https://huggingface.co/MIHUJIOUY/MiniMax-H3-FP4",
-   "date": "2026-11-22T13:04:28.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, text-to-video, image-to-video, nvfp4, fp4, blackwell",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "564b8081b7bd",
-   "title": "The vibe-coding revolution is coming to all the gadgets",
-   "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-   "date": "2026-11-22T13:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/AI_vibe_coding_hacker_hardware.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Like so many things with AI, it's not that large language models opened up some wholly new capability. For as long as there"
   }
  ]
 }
