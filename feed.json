@@ -1,6 +1,392 @@
 {
- "updated": "2026-12-03T18:14:43.674Z",
+ "updated": "2026-12-04T09:44:14.858Z",
  "items": [
+  {
+   "id": "29dcc784abb0",
+   "title": "benjamin12334/nao_kim",
+   "link": "https://huggingface.co/benjamin12334/nao_kim",
+   "date": "2026-12-04T09:24:18.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "d256a81f5e1f",
+   "title": "mej023/1uxmy",
+   "link": "https://huggingface.co/mej023/1uxmy",
+   "date": "2026-12-04T08:51:43.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "750a3c24eb13",
+   "title": "tomg-group-umd/sphere-t2i",
+   "link": "https://huggingface.co/tomg-group-umd/sphere-t2i",
+   "date": "2026-12-04T08:48:48.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: sphere-encoder, text-to-image, one-step-generation, image-editing, arxiv:2612.06311, license:cc-by-nc-4.0",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "86cb63d5b486",
+   "title": "lantianws666/moss-minimax-girl",
+   "link": "https://huggingface.co/lantianws666/moss-minimax-girl",
+   "date": "2026-12-04T08:23:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, moss-image, character, anime",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "172e7eec82b5",
+   "title": "SkillFi24/janet-anima-base-czn",
+   "link": "https://huggingface.co/SkillFi24/janet-anima-base-czn",
+   "date": "2026-12-04T08:21:36.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:circlestone-labs/Anima, base_model:adapter:circlestone-labs/Anima",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "c04331596819",
+   "title": "alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8",
+   "link": "https://huggingface.co/alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8",
+   "date": "2026-12-04T07:58:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: pytorch, image-to-video, video-generation, audio-generation, autoregressive, sparkstreamer",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "bb9a554aff8b",
+   "title": "Adem123123/Wan2.1-T2V-14B",
+   "link": "https://huggingface.co/Adem123123/Wan2.1-T2V-14B",
+   "date": "2026-12-04T07:29:32.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, t2v, video generation, text-to-video, en",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "2168911844e9",
+   "title": "KalponicStudio/TriPRISM-TurboFusion-Ojon",
+   "link": "https://huggingface.co/KalponicStudio/TriPRISM-TurboFusion-Ojon",
+   "date": "2026-12-04T06:42:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, ojon, minimax-h3, w4a8, w6a8, safetensors",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "a072eb40009d",
+   "title": "guyuchao/AnyFlow2-LoRA-Collections  (♥ 1)",
+   "link": "https://huggingface.co/guyuchao/AnyFlow2-LoRA-Collections",
+   "date": "2026-12-04T06:27:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, anyflow2, lora, diffusion-distillation, text-to-image, text-to-video",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "49c49a4bbb4f",
+   "title": "VD123DV/bx-4826",
+   "link": "https://huggingface.co/VD123DV/bx-4826",
+   "date": "2026-12-04T06:10:44.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, diffusers:Krea2Pipeline, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ef2ddf5694e2",
+   "title": "hletrd/Qwen-Image-2.1-Uncensored",
+   "link": "https://huggingface.co/hletrd/Qwen-Image-2.1-Uncensored",
+   "date": "2026-12-04T03:34:31.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, uncensored, text-to-image, qwen-image, base_model:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "f81bc8cfaa92",
+   "title": "Amticus/creature",
+   "link": "https://huggingface.co/Amticus/creature",
+   "date": "2026-12-04T03:34:26.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, dreambooth, stable-diffusion, concept, doi:10.57967/hf/12113, license:creativeml-openrail-m",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "85ad183b60b5",
+   "title": "KEMO16858/Hanabi-0.3B",
+   "link": "https://huggingface.co/KEMO16858/Hanabi-0.3B",
+   "date": "2026-12-04T02:48:13.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, diffusion, en, license:apache-2.0, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "335d90458873",
+   "title": "v0.47.2",
+   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
+   "date": "2026-12-04T01:28:51.000Z",
+   "source": "ComfyUI Releases",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://avatars.githubusercontent.com/u/121283862?s=60&v=4",
+   "excerpt": "ComfyUI v0.47.2"
+  },
+  {
+   "id": "99be11bca27b",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "date": "2026-12-04T00:35:52.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+  },
+  {
+   "id": "68f01080d7d2",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "date": "2026-12-04T00:14:12.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+  },
+  {
+   "id": "b41f08f488b6",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "link": "https://huggingface.co/blog/qwen4",
+   "date": "2026-12-04T00:00:00.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
+  },
+  {
+   "id": "2bbc3ec16c8a",
+   "title": "Silicon Valley, is this your king?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "date": "2026-12-03T23:15:00.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who prof"
+  },
+  {
+   "id": "93f9531a4221",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "date": "2026-12-03T22:59:14.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors of the end of encryption don't seem to be dying down. Over the we"
+  },
+  {
+   "id": "2304f4169379",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "date": "2026-12-03T22:22:38.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+  },
+  {
+   "id": "51ce405c3eba",
+   "title": "Who Has Starred in the Most 1980s Slasher Movies?",
+   "link": "https://nofilmschool.com/actors-in-most-1980s-slashers",
+   "date": "2026-12-03T21:00:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/robert-englund-as-freddy-krueger-posing-in-a-promotional-image-for-a-nightmare-on-elm-street.jpg?id=66828534&width=1200&height=800&coordinates=97%2C0%2C98%2C0",
+   "excerpt": "The slasher movie is still a popular subgenre in the horror sphere, but it undeniably had its heyday in the 1980s. Psycho got the ball rolling in 1960 and The Texas Chain Saw Massacre and Black Christmas gave it another shove in 1974. However, 1978's Halloween cemented the formula, and 1980's Friday the 13th proved that it could be replicated (and, more importantly, could make money hand over fist"
+  },
+  {
+   "id": "0e9741ad2105",
+   "title": "Stink, Stank, Stunk! Why The Grinch Is the Ultimate Christmas Monster",
+   "link": "https://nofilmschool.com/the-grinch-christmas-monster",
+   "date": "2026-12-03T20:30:24.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/dr-seuss-how-the-grinch-stole-christmas.png?id=68805693&width=1200&height=800&coordinates=97%2C0%2C98%2C0",
+   "excerpt": "Krampus, Ebenezer Scrooge, and enough killer Santas that could overpopulate the North Pole. These are usually the beastly, greedy, or homicidal villains that bring darkness to the Christmas holiday, yet the one that beats them all as my favorite Christmas monster? That goes to the Grinch. Since I was a kid and watched the 1966 TV special and the 2000 live-action adaptation, the cantankerous Christ"
+  },
+  {
+   "id": "3e3b545a4ab6",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "date": "2026-12-03T20:22:46.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" "
+  },
+  {
+   "id": "c4ee6cad3333",
+   "title": "The 11 Best Western Movie Quotes",
+   "link": "https://nofilmschool.com/western-movie-quotes",
+   "date": "2026-12-03T20:00:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/best-western-movie-quotes.jpg?id=68823351&width=1245&height=700&coordinates=234%2C0%2C235%2C0",
+   "excerpt": "The Western is a genre built largely on quietness. We see those sweeping landscapes, hear horses running, and hear the explosion of pistols as they handle different scenarios. And amid all that, the dialogue has to cut through as loud as the gunfire. That's why I love putting on a western and reveling in those pulpy lines, the ones that stick to your ribs like a bowl of Texas chili on a cold night"
+  },
+  {
+   "id": "46fbf590378c",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "date": "2026-12-03T19:59:55.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+  },
+  {
+   "id": "fb633faa87bc",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "date": "2026-12-03T19:52:11.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+  },
+  {
+   "id": "13f33f88fbd0",
+   "title": "More Storage Solutions are Here With This Thunderbolt 5 Plug-and-Play RAID",
+   "link": "https://nofilmschool.com/owc-thunderbay-dual-2-bay-thunderbolt-5-raid",
+   "date": "2026-12-03T19:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/owc-thunderbay-dual-storage-enclosure-sits-beside-a-laptop-and-other-studio-storage-devices.png?id=68823264&width=1245&height=700&coordinates=6%2C0%2C6%2C0",
+   "excerpt": "Feeling overwhelmed by your storage and footage management workflows? With the file sizes filmmakers, videographers, and other hybrid content creators face these days, it’s understandable. You need clean, clear workflows for handling these large file sizes and footage dumps, and storage solutions that can handle everything as quickly and safely as possible. Luckily there are solutions, and this ne"
+  },
+  {
+   "id": "4f96ce9ada32",
+   "title": "t8star/Minimax-H3-Sulphur3-MLP-Loars-Comfy  (♥ 2)",
+   "link": "https://huggingface.co/t8star/Minimax-H3-Sulphur3-MLP-Loars-Comfy",
+   "date": "2026-12-03T19:01:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: minimax-h3, comfyui, sulphur-3, lora, mlp-only, safetensors",
+   "hf": {
+    "likes": 2,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "bbf36a6d1e4a",
+   "title": "Leica to Release the World’s First Monochrome Camera with a Fixed APO Lens",
+   "link": "https://nofilmschool.com/leica-q3-43-monochrom-camera",
+   "date": "2026-12-03T19:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/black-leica-compact-camera-with-a-large-lens-displayed-on-a-gray-pedestal.webp?id=68823084&width=1245&height=700&coordinates=496%2C129%2C7%2C154",
+   "excerpt": "While not many filmmakers or videographers work with fixed-lens cameras these days, more photographers than they’d like to admit probably shoot video too. Regardless of what or why you’re shooting photos, videos, and capturing content, this new Leica Q3 43 Monochrom Digital Camera is set to be a unique option that is also an interesting world’s first. Set to be the world’s first monochrome camera "
+  },
+  {
+   "id": "1797ad8deadb",
+   "title": "100 Western Movie Ideas",
+   "link": "https://nofilmschool.com/100-western-movie-ideas",
+   "date": "2026-12-03T18:30:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/100-western-movie-ideas.jpg?id=64208292&width=1245&height=700&coordinates=54%2C0%2C185%2C0",
+   "excerpt": "What if Westerns are about to make a comeback? It was just announced that Steven Spielberg and Paul Thomas Anderson are collaborating on one. And it feels like every year we see a riff on the Western genre come award time, like this year's The Weight. Maybe it's time to work on that western spec screenplay! That can be hard if you are stuck without an idea. Well, we got you covered. I wanted to pu"
+  },
   {
    "id": "89dba4cba37b",
    "title": "Kamome33/myh_moss_v2",
@@ -47,6 +433,17 @@
    "cat": "news",
    "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "excerpt": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" according to a Google blog post. It's powered by the Gemini 4 model family. Google says that studios incl"
+  },
+  {
+   "id": "d93e55103b99",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "date": "2026-12-03T18:00:00.000Z",
+   "source": "Google AI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+   "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache."
   },
   {
    "id": "14414e9a04f6",
@@ -105,6 +502,22 @@
    "excerpt": "Preserving movies made today is almost always a no-brainer. Shooting on digital, hard drive backups, and other security measures make it really difficult for a film to be lost forever. But that wasn’t always the case. The Library of Congress once estimated that upwards of 7,200 films, equating to 75% of all silent-era films, are lost forever. Let’s take a look at some of the most famous films of a"
   },
   {
+   "id": "5eb95c751a32",
+   "title": "Journey9ni/ViewNeXt",
+   "link": "https://huggingface.co/Journey9ni/ViewNeXt",
+   "date": "2026-12-03T17:05:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: novel-view-synthesis, camera-control, video-diffusion, lora, image-to-video, en",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
    "id": "71baff5c577c",
    "title": "Michael Caine's Most Memorable On-Screen Partnerships",
    "link": "https://nofilmschool.com/michael-caine-best-scene-partners",
@@ -113,6 +526,17 @@
    "cat": "news",
    "thumb": "https://nofilmschool.com/media-library/a-smiling-older-man-in-a-suit-stands-beside-a-brunette-woman-at-a-formal-gathering.jpg?id=68816381&width=1245&height=700&coordinates=0%2C0%2C0%2C157",
    "excerpt": "\"There is no greater partner in crime than Michael Caine,\" Sandra Bullock recently wrote on her Instagram, via ABC News. Caine, the beloved British actor, died on December 1st at 93. He was born Maurice Joseph Micklewhite in Rotherhithe, London, on March 14, 1933, to a charwoman mother and a fish market porter father. He made 160 films over a six-decade career and won two Oscars for supporting rol"
+  },
+  {
+   "id": "2832213402be",
+   "title": "The latest AI news we announced in November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "date": "2026-12-03T17:00:00.000Z",
+   "source": "Google AI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+   "excerpt": "Here are Google’s latest AI updates from November 2026"
   },
   {
    "id": "437028518430",
@@ -375,6 +799,17 @@
    "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
   },
   {
+   "id": "fb911acb13b7",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "date": "2026-12-03T14:00:00.000Z",
+   "source": "Google AI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+   "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+  },
+  {
    "id": "d6d04ce8d922",
    "title": "NeuralDreamer/MAGI-2-Preview-NVFP4-Comfy",
    "link": "https://huggingface.co/NeuralDreamer/MAGI-2-Preview-NVFP4-Comfy",
@@ -385,7 +820,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, magi-2, magi-2-preview, nvfp4, text-to-video, image-to-video",
    "hf": {
-    "likes": 0,
+    "likes": 1,
     "downloads": 0,
     "pipeline": "text-to-video"
    }
@@ -482,6 +917,22 @@
    }
   },
   {
+   "id": "fe81f9869c12",
+   "title": "snu-aidas/ColonoWorld",
+   "link": "https://huggingface.co/snu-aidas/ColonoWorld",
+   "date": "2026-12-03T10:28:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: cosmos, video-generation, colonoscopy, endoscopy, camera-control, medical-imaging",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
    "id": "57a9a49cc8d0",
    "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
@@ -506,6 +957,17 @@
     "downloads": 0,
     "pipeline": "text-to-video"
    }
+  },
+  {
+   "id": "34afae1a2075",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "link": "https://openai.com/business/customer-stories/pillsbury",
+   "date": "2026-12-03T08:00:00.000Z",
+   "source": "OpenAI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
   },
   {
    "id": "266e408abbe8",
@@ -777,7 +1239,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 3350, likes: 1. Tags: minimax-h3, minimax-h3-image, video-generation, audio-video-generation, text-to-image, nvfp4",
    "hf": {
-    "likes": 1,
+    "likes": 2,
     "downloads": 3350,
     "pipeline": "image-to-video"
    }
@@ -1863,7 +2325,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 6. Tags: moss-image, comfyui, reference-image, character-consistency, anime, snapref",
    "hf": {
-    "likes": 58,
+    "likes": 88,
     "downloads": 1173,
     "pipeline": "trending image"
    }
@@ -6235,7 +6697,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 42. Tags: custom, diffusers, safetensors, bailingmm_moe_v2_lite, text-to-image, image-generation",
    "hf": {
-    "likes": 332,
+    "likes": 377,
     "downloads": 2443,
     "pipeline": "trending image"
    }
@@ -7699,406 +8161,6 @@
     "downloads": 0,
     "pipeline": "text-to-image"
    }
-  },
-  {
-   "id": "a592a5da426c",
-   "title": "sebekblessing/anima-qnn-8gen3",
-   "link": "https://huggingface.co/sebekblessing/anima-qnn-8gen3",
-   "date": "2026-11-23T23:10:44.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: qualcomm, qnn, snapdragon, android, text-to-image, base_model:circlestone-labs/Anima",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "554ab5b1ebc7",
-   "title": "Nekodeus/neko-tamil6-sdxl-v1",
-   "link": "https://huggingface.co/Nekodeus/neko-tamil6-sdxl-v1",
-   "date": "2026-11-23T23:01:08.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, stable-diffusion-xl, lora, text-to-image, character, base_model:stabilityai/stable-diffusion-xl-base-1.0",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "76d66a2c5ca0",
-   "title": "sebekblessing/krea-2-turbo-qnn-8elite",
-   "link": "https://huggingface.co/sebekblessing/krea-2-turbo-qnn-8elite",
-   "date": "2026-11-23T22:46:18.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, android, base_model:krea/Krea-2-Turbo, base_model:finetune:krea/Krea-2-Turbo, license:other, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "1bff2ad8e31b",
-   "title": "austin-k-wang/qupo-sd35m-geneval  (♥ 1)",
-   "link": "https://huggingface.co/austin-k-wang/qupo-sd35m-geneval",
-   "date": "2026-11-23T22:39:22.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: peft, safetensors, stable-diffusion-3.5, text-to-image, lora, qupo",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "87d39223c37a",
-   "title": "Smart and Fast: A Look at Ovide’s New Monitor/Recorder and Video Assist System",
-   "link": "https://nofilmschool.com/ovide-koko-and-smart-m400-lt",
-   "date": "2026-11-23T22:30:04.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/ovide-koko.png?id=68562139&width=1245&height=700&coordinates=31%2C0%2C31%2C0",
-   "excerpt": "Two new products, two new ways to upgrade your video workflows with powerful tools that can vastly improve the speed and capabilities of your productions, without breaking your budgets. If you’re a solo shooter or part of a small- to medium-sized company or team, your gear makes more of an impact than you might think. Saving minutes or hours on set can mean real money can be saved, or be made by i"
-  },
-  {
-   "id": "2e683bac1a79",
-   "title": "Trump engineered a risky comeback for Jensen Huang",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-   "date": "2026-11-23T22:25:12.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly after the news came out, Trump said that Huang would \"end up on his feet.\" \"You know the expression, anybody can be replaced,\" Trump said, float"
-  },
-  {
-   "id": "7933a3fbdf15",
-   "title": "sebekblessing/krea-2-turbo-qnn-8elite-gen5",
-   "link": "https://huggingface.co/sebekblessing/krea-2-turbo-qnn-8elite-gen5",
-   "date": "2026-11-23T22:25:03.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, android, base_model:krea/Krea-2-Turbo, base_model:finetune:krea/Krea-2-Turbo, license:other, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "48e6dc76dc7f",
-   "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-   "date": "2026-11-23T22:10:32.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKP210_JENSEN_HUANG_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there was evidence of another affair, this time with an Nvidia executive who reported directly to him, a board meeting that night ended with Huang’s resignation, and Nv"
-  },
-  {
-   "id": "7687025f61ad",
-   "title": "Welcome to elite impunity, Jensen Huang",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-   "date": "2026-11-23T22:09:26.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_06.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Too big to fail, the sequel. | Image: The Verge; Getty Images I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who had some kind of basic education on what a \"free market\" is might find it objectionable to have th"
-  },
-  {
-   "id": "fc410e023e94",
-   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-   "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-   "date": "2026-11-23T22:05:50.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals."
-  },
-  {
-   "id": "a42ef673b6ac",
-   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-   "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-   "date": "2026-11-23T22:02:05.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself."
-  },
-  {
-   "id": "b23fe2325ee9",
-   "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-   "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-   "date": "2026-11-23T21:47:41.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "\"The mistake has been corrected,\" Elon Musk chimed in."
-  },
-  {
-   "id": "b22bb97b417e",
-   "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-   "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-   "date": "2026-11-23T21:25:42.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those companies attained a special license from the federal government."
-  },
-  {
-   "id": "4dc6c6490d75",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "link": "https://openai.com/index/introducing-shirudo",
-   "date": "2026-11-23T21:20:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
-  },
-  {
-   "id": "1fb8ee564e2e",
-   "title": "AI data centers throw another wrench into chaotic UN climate talks",
-   "link": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-   "date": "2026-11-23T21:09:37.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306098413.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "People protest outside the plenary ahead of the closing plenary session on the final day of the COP31 UNFCCC climate conference on November 20th in Antalya, Turkey. | Photo: Getty Images The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging. It's a challenge delegates from all over the world had to grapple with during the United "
-  },
-  {
-   "id": "12052ebf300e",
-   "title": "In 1993, Christina Ricci Turned a Thanksgiving Pageant into One of Hollywood's Most Subversive Scenes",
-   "link": "https://nofilmschool.com/addams-family-values-thanksgiving-scene",
-   "date": "2026-11-23T21:00:03.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/addams-family-values.jpg?id=68752336&width=1245&height=700&coordinates=12%2C0%2C12%2C0",
-   "excerpt": "In 1993, attitudes were slightly different about Thanksgiving and portrayals of Indigenous Americans than they are now. You might see kids wearing culturally insensitive costumes more often back then. Despite the now-cringe choice, Addams Family Values manages to turn this common trope on its head for one of the most iconic scenes in Thanksgiving films. The movie is directed by Barry Sonnenfeld an"
-  },
-  {
-   "id": "1f8997ce74a9",
-   "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-   "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-   "date": "2026-11-23T20:38:53.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "\"I'm going to be a better CEO the second time around,\" Huang told employees."
-  },
-  {
-   "id": "f0cc9627d2a7",
-   "title": "Save $100 on DJI’s Popular and Efficient RS 4 Gimbal Stabilizer This Holiday Season",
-   "link": "https://nofilmschool.com/dji-rs-4-holiday-savings-deal",
-   "date": "2026-11-23T20:00:04.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/two-dji-rs-4-camera-gimbals-displayed-under-spotlights-with-rs-4-series-text-above.jpg?id=68750963&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "It’s been a rough, or at least interesting, year for DJI. The seemingly never-ending drone ban saga has taken up a lot of our attention, as DJI has been forced to stop selling its newest drones (and even some non-drone products) in the United States. And while we still don’t know for how long this ban might stay in force, we do know that older DJI products are still available. The DJI RS 4 is an o"
-  },
-  {
-   "id": "ef51e937b5b8",
-   "title": "Claude AI can review pull requests and ship fixes on its own now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-   "date": "2026-11-23T20:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_C_96d15c-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review capabilities thanks to the Code Review feature, which was announced in March and became generally available in October. W"
-  },
-  {
-   "id": "3a133cd71ed5",
-   "title": "How Jensen Huang ended up as Nvidia CEO again",
-   "link": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-   "date": "2026-11-23T19:57:18.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs. Huang admitted he had been \"unfaithful\" to his wife and that he \"created problems for the board.\" Huang's resignation came after week"
-  },
-  {
-   "id": "ee836c3fb5f2",
-   "title": "The 41 Best Thanksgiving Movies",
-   "link": "https://nofilmschool.com/best-thanksgiving-movies",
-   "date": "2026-11-23T19:35:12.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/29-best-thanksgiving-movies-in-2024.jpg?id=54980358&width=1245&height=700&coordinates=0%2C0%2C1%2C0",
-   "excerpt": "Ahhh, Thanksgiving. A time for some yummy food, some family time, and, most importantly, a perfect time to watch a bunch of movies. While a \"Thanksgiving\" movie might be harder to qualify than a \"Christmas\" or \"Halloween\" movie, lots of movies set around Thanksgiving or featuring a key Thanksgiving scene make them the perfect side to any main-course Thanksgiving dish. There are also factors such a"
-  },
-  {
-   "id": "5aed6c378f0b",
-   "title": "Film Quote of the Day: When Eddie Murphy Delivered a Thanksgiving Burn for the Ages",
-   "link": "https://nofilmschool.com/trading-places-turkey-quote",
-   "date": "2026-11-23T19:30:03.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/trading-places-quote.jpg?id=68752161&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "Thanksgiving is a time for reflection and gratitude, and almost every year I am grateful that we have so many hilarious Eddie Murphy movies to watch around the holidays. And they start with Trading Places as a November watch. The movie is a satirical take on corporate greed and class warfare. But what sets it apart from a preachy film is that it is so funny. The zingers spark and ignite as Murphy "
-  },
-  {
-   "id": "2ce61ae85343",
-   "title": "Harsha001/Sulphur-3-ROCmFPX",
-   "link": "https://huggingface.co/Harsha001/Sulphur-3-ROCmFPX",
-   "date": "2026-11-23T19:24:17.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, rocmfpx, rocmfp4, amd, rocm, vulkan",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "389c89635cfd",
-   "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-   "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-   "date": "2026-11-23T19:14:46.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
-  },
-  {
-   "id": "ced394d4b6ae",
-   "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-   "link": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-   "date": "2026-11-23T19:04:52.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/nothing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and devices like Amazon's Bee wearable. Nothing CEO Carl Pei demonstrated the new device to Bloomberg, but said the company h"
-  },
-  {
-   "id": "0d1ed2ba9337",
-   "title": "This Insane Holiday Savings Deal Cuts the Price of This M5 MacBook Air in Half",
-   "link": "https://nofilmschool.com/apple-macbook-air-holiday-savings-deal",
-   "date": "2026-11-23T19:00:04.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-slim-silver-laptop-shown-floating-in-two-separated-halves-with-its-screen-open-above-the-keyboard.png?id=68750899&width=1245&height=700&coordinates=40%2C0%2C40%2C0",
-   "excerpt": "Well, this is a major savings opportunity you don’t usually see at this level of reduction. We’re covering lots of holiday savings deals currently being offered on B&H for all different types of cameras and video gear, but this deal on a very solid MacBook Air is kind of insane Set to cut the retail price (usually $2,698) in half to $1,349.00, this is a pretty significant savings opportunity for f"
-  },
-  {
-   "id": "dcd173d1c9e8",
-   "title": "How 'Heaven's Gate' Destroyed a Major Studio Overnight",
-   "link": "https://nofilmschool.com/heavens-gate-destroyed-the-studio",
-   "date": "2026-11-23T18:30:05.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/kris-kristofferson-and-isabelle-huppert-in-heavens-gate.jpg?id=68712985&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "We’ve all seen movies that have been plagued by production problems. We’ve all also seen movies that bombed at the box office and lost the studio a good chunk of money. But no perfect storm of both of these issues exists that had quite the impact that Heaven’s Gate had. Let’s take a look at how the film completely upended United Artists and almost shut them down for good. Background on the Film He"
-  },
-  {
-   "id": "7b4f2fa9d495",
-   "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-   "date": "2026-11-23T18:26:47.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK419_DEEPFAKE_CVIRGINIA_F.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones accused SpaceX of violating state consumer protection laws by ignoring industry-standard safeguards and falsely promoting the safety of its X social media platform and Grok AI features. The complaint filed in Virginia accuses Musk of willfully ignoring growing concerns aro"
-  },
-  {
-   "id": "4eec8977b6a9",
-   "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-   "link": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-   "date": "2026-11-23T18:12:22.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy."
-  },
-  {
-   "id": "ab89c67050f9",
-   "title": "Charles Bukowski Explains Why Most Writers Are Boring",
-   "link": "https://nofilmschool.com/why-most-writers-write-boringly",
-   "date": "2026-11-23T18:00:05.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/j-k-simmons-and-miles-teller-in-whiplash.jpg?id=68725454&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "This may sound like a bit of a mean-spirited, gotcha headline, but it’s meant to be the exact opposite of that. What often separates a great writer from the rest of the herd can actually be simplified quite often. Let’s take a look at this interview with legendary writer and poet Charles Bukowski on why he believes a lot of writers are boring. And let’s also talk about what you can do to avoid som"
-  },
-  {
-   "id": "e0aa909bad61",
-   "title": "Holiday Savings Deals are Rolling in as the Nikon Z8 Gets a $1,100 Price Drop",
-   "link": "https://nofilmschool.com/nikon-z8-holiday-savings-deal",
-   "date": "2026-11-23T17:30:05.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/nikon-z8-mirrorless-camera-with-lens-beside-large-z-8-text-on-a-black-background.jpg?id=68750748&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "Well, it’s here. That magical week of the year when nearly all the major camera and gear brands drop crazy savings on their flagship products. For many of us, we don’t have the patience to wait to make all of our purchases during this period each year. But if you’ve been waiting for deals or price drops, you might get a great reward, since these deals are legit. Let’s look at this great savings op"
-  },
-  {
-   "id": "20bf59765e93",
-   "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-   "link": "https://huggingface.co/blog/allenai/robotrack",
-   "date": "2026-11-23T17:20:37.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "e483a8800952",
-   "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-   "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-   "date": "2026-11-23T17:14:23.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal."
-  },
-  {
-   "id": "fe2277d5e40a",
-   "title": "Looking for an Affordable Entry into Sony Cinema? The Sony FX3A is Now Under $4,000",
-   "link": "https://nofilmschool.com/sony-fx3a-holiday-savings-deal",
-   "date": "2026-11-23T17:00:04.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/hands-hold-a-sony-mirrorless-camera-with-a-large-lens-viewed-from-above.jpg?id=68750836&width=1245&height=700&coordinates=0%2C21%2C0%2C22",
-   "excerpt": "The holiday savings deals continue to line up, with sites like B&H offering savings opportunities for savvy filmmakers looking to load up on cameras and gear they've been eyeing for months or years. And while you don’t have to do a lot of holiday spending, it is worth noting that many of these deals aren’t permanent. If you do want to dive in, you might want to do so right away. Still, you gotta m"
-  },
-  {
-   "id": "5353a3c7ac17",
-   "title": "A more tailored Google Search that’s uniquely yours",
-   "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "date": "2026-11-23T17:00:00.000Z",
-   "source": "Google AI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
-   "excerpt": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
-  },
-  {
-   "id": "39d193b8654c",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "date": "2026-11-23T16:59:40.000Z",
-   "source": "Google DeepMind",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
-   "excerpt": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
   }
  ]
 }
