@@ -1,6 +1,529 @@
 {
- "updated": "2026-12-07T11:39:22.566Z",
+ "updated": "2026-12-08T02:07:45.356Z",
  "items": [
+  {
+   "id": "ff8fcc42f596",
+   "title": "bahae98/Wan2.2-I2V-A14B-MLX-bf16",
+   "link": "https://huggingface.co/bahae98/Wan2.2-I2V-A14B-MLX-bf16",
+   "date": "2026-12-08T01:07:57.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, i2v, wan, video-generation, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "678c4108b052",
+   "title": "benANONYMOUS/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+   "link": "https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+   "date": "2026-12-08T00:45:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, quantized, unsloth, qwen, image-generation, turbo",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b7cb67aef38e",
+   "title": "GreenGully/LTX-2.5-uncensored-v1.1-FP8",
+   "link": "https://huggingface.co/GreenGully/LTX-2.5-uncensored-v1.1-FP8",
+   "date": "2026-12-07T23:38:53.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, not-for-all-audiences, text-to-video, image-to-video, video-to-video, audio-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "2c4aa7b77d12",
+   "title": "DauktaVikta/Wan2.2-I2V-A14B",
+   "link": "https://huggingface.co/DauktaVikta/Wan2.2-I2V-A14B",
+   "date": "2026-12-07T23:37:37.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, diffusers, safetensors, image-to-video, en, zh",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "370113a70837",
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "date": "2026-12-07T23:21:34.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+  },
+  {
+   "id": "d46682499f83",
+   "title": "blancobrad/corgy_dog_LoRA",
+   "link": "https://huggingface.co/blancobrad/corgy_dog_LoRA",
+   "date": "2026-12-07T23:19:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, tensorboard, text-to-image, diffusers-training, lora, template:sd-lora",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "fb8860e882cb",
+   "title": "SimpleTuner/hdit-plus-512px-moe-10e",
+   "link": "https://huggingface.co/SimpleTuner/hdit-plus-512px-moe-10e",
+   "date": "2026-12-07T22:57:43.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, hdit_plus, hdit_plus-diffusers, text-to-image, image-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "691ffebfe4bc",
+   "title": "latentdivergence/fastwan22-ti2v-5b-i2v-npu-8elite-49f",
+   "link": "https://huggingface.co/latentdivergence/fastwan22-ti2v-5b-i2v-npu-8elite-49f",
+   "date": "2026-12-07T22:01:30.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, onnx, image-to-video, video, fastwan, dmd",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "83b1743c71ca",
+   "title": "beemodels-lab/Z-Image-GSQ-RCO-GGUF  (♥ 1)",
+   "link": "https://huggingface.co/beemodels-lab/Z-Image-GSQ-RCO-GGUF",
+   "date": "2026-12-07T21:59:40.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: z-image, diffusion, quantization, gsq, rco, gsq-rco",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "7f0942a2d179",
+   "title": "v0.47.4",
+   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4",
+   "date": "2026-12-07T21:26:18.000Z",
+   "source": "ComfyUI Releases",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://avatars.githubusercontent.com/u/121283862?s=60&v=4",
+   "excerpt": "ComfyUI v0.47.4"
+  },
+  {
+   "id": "c6fab0bbe29f",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "date": "2026-12-07T21:23:35.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+  },
+  {
+   "id": "52e065c4b6d2",
+   "title": "Lubhayou/NSFW-gen-v2",
+   "link": "https://huggingface.co/Lubhayou/NSFW-gen-v2",
+   "date": "2026-12-07T21:22:45.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, UnfilteredAI, 3d, text-to-image, not-for-all-audiences",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "55946edf0b48",
+   "title": "cxrmoon/qwen21-nsfw-loras",
+   "link": "https://huggingface.co/cxrmoon/qwen21-nsfw-loras",
+   "date": "2026-12-07T20:35:34.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, qwen-image-2.1, nsfw, text-to-image, image-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "fbbe33df77de",
+   "title": "sivarajd/stable-diffusion-3.5-medium-qnn-snapdragon-x",
+   "link": "https://huggingface.co/sivarajd/stable-diffusion-3.5-medium-qnn-snapdragon-x",
+   "date": "2026-12-07T20:24:41.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: stable-diffusion, sd3.5, text-to-image, qualcomm, snapdragon, npu",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "1ef24976ead3",
+   "title": "t8star/Vidu-S3-Comfy  (♥ 2)",
+   "link": "https://huggingface.co/t8star/Vidu-S3-Comfy",
+   "date": "2026-12-07T20:18:35.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: safetensors, comfyui, vidu-s3, video-editing, talking-head, quantized",
+   "hf": {
+    "likes": 2,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "40d2e68dc951",
+   "title": "Film Quote of the Day: The 'Into the Spider-Verse' Line that Gets Wisdom from a Pig",
+   "link": "https://nofilmschool.com/you-can-t-save-everybody-spiderham",
+   "date": "2026-12-07T20:00:05.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/the-into-the-spider-verse-line-that-gets-wisdom-from-a-pig.png?id=34067648&width=1245&height=700&coordinates=0%2C89%2C0%2C90",
+   "excerpt": "When Spider-Man: Into the Spider-Verse hit theaters in 2018, I had no idea what to expect. I remember going with my buddy and his kids, and I assumed it would be this jolly little romp. Instead, the visuals and animation style blew my mind. The craziest part is that I was so moved I went back to the theater to see this movie three more times. After rewatching it a ton of times, I was able to look "
+  },
+  {
+   "id": "677b73aa45b5",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "date": "2026-12-07T20:00:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+  },
+  {
+   "id": "4216a8a9f570",
+   "title": "The 2027 Golden Globe Nominations",
+   "link": "https://nofilmschool.com/the-2027-golden-globe-nominations",
+   "date": "2026-12-07T19:30:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/the-2027-golden-globe-nominations.jpg?id=67508676&width=1245&height=700&coordinates=0%2C81%2C0%2C82",
+   "excerpt": "Are you ready for the 2027 Golden Globes? It was a crazy year for movies and TV, as we approach ten billion at the box office, and it feels like there's a streaming service or show for every niche you can find. Christopher Nolan’s The Odyssey continues its awards-season dominance, leading all film contenders with nine nominations. To put that in perspective, it ties One Battle After Another, Barbi"
+  },
+  {
+   "id": "624a4089be9c",
+   "title": "latentdivergence/fastwan22-ti2v-5b-i2v-npu-8gen3-49f",
+   "link": "https://huggingface.co/latentdivergence/fastwan22-ti2v-5b-i2v-npu-8gen3-49f",
+   "date": "2026-12-07T19:23:45.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, onnx, image-to-video, video, fastwan, dmd",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "6d0763edc0bb",
+   "title": "David Perell's Storytelling Tools for Screenwriters",
+   "link": "https://nofilmschool.com/david-perell-sweat-equity",
+   "date": "2026-12-07T19:12:20.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/close-up-of-printed-script-pages-with-handwritten-edits-and-annotations.jpg?id=34067347&width=1245&height=700&coordinates=0%2C50%2C0%2C50",
+   "excerpt": "We like to shake it up now and then, and sometimes we can find useful screenwriting advice from outside film. So let’s look at some today. David Perell hosts How I Write, the show where we recently learned about V.E. Schwab's process for worldbuilding, and it was awesome even though the focus was novels. Now, in a conversation on the Sweat Equity YouTube channel, Perell shares what he's learned fr"
+  },
+  {
+   "id": "4899f051b8ac",
+   "title": "hisk-ai/stable-diffusion-v1-5",
+   "link": "https://huggingface.co/hisk-ai/stable-diffusion-v1-5",
+   "date": "2026-12-07T19:03:19.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, stable-diffusion, stable-diffusion-diffusers, text-to-image, arxiv:2207.12598, arxiv:2112.10752",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "e9576632d61b",
+   "title": "smsont/sd1.5-MMXXVI-ds",
+   "link": "https://huggingface.co/smsont/sd1.5-MMXXVI-ds",
+   "date": "2026-12-07T18:46:03.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: stable-diffusion, text-to-image, safetensors, kohya, fine-tune, base_model:digiplay/DreamShaper_8",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "2d0960b955db",
+   "title": "91ArsnL/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "link": "https://huggingface.co/91ArsnL/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "date": "2026-12-07T18:33:23.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, gguf, qwen-image, qwen-image-2.1, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "5949430205cf",
+   "title": "SmallRig Drops One of the First Cage Kit Options for the New Fujifilm X-T6",
+   "link": "https://nofilmschool.com/smallrig-fujifilm-x-t6-cage-kit",
+   "date": "2026-12-07T18:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-hand-holds-a-fujifilm-x-t6-camera-rig-mounted-on-a-tripod.jpg?id=68854961&width=1245&height=700&coordinates=0%2C9%2C0%2C10",
+   "excerpt": "Man, brands really don’t wait around to release third-party accessories for new cameras anymore. In olden times, if you wanted a rig for your brand-new camera, you either had to wait for an upstart company to get their hands on one and design one from scratch, or you just had to DIY it yourself (which, admittedly, was really fun). Now brands like SmallRig have camera cages ready to go the moment t"
+  },
+  {
+   "id": "3fc348dc26e5",
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "date": "2026-12-07T18:26:12.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building "
+  },
+  {
+   "id": "381aab046690",
+   "title": "A New Affordable Wide-Angle Prime With Nearly Zero Distortion is Here for Your Sony E-Mount Cameras",
+   "link": "https://nofilmschool.com/yongnuo-18mm-f-2-8-df-vcm-lens",
+   "date": "2026-12-07T18:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/black-18mm-f-2-8-camera-lens-standing-upright-on-a-white-display-platform.webp?id=68855061&width=1245&height=700&coordinates=1%2C0%2C1%2C0",
+   "excerpt": "At this point, if you’re not bagging at least a respectable, extremely wide-angle lens for your hybrid photography and videography needs, what are you doing? With lenses as affordable as this new 18mm f/2.8 DF VCM option from Yongnuo, it’s hard to have an excuse. If you’re a Sony E-mount hybrid shooter looking for a wide-angle lens for landscapes, run-and-gun street work, or coverage in cramped, t"
+  },
+  {
+   "id": "973675289a8d",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "date": "2026-12-07T18:00:00.000Z",
+   "source": "Google AI",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+   "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+  },
+  {
+   "id": "e6ab541fb3d5",
+   "title": "The RED Control App Now Supports the Nikon ZR and Adds Other Updates",
+   "link": "https://nofilmschool.com/red-camera-control-update-4-0-2",
+   "date": "2026-12-07T17:31:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-man-in-a-yellow-jacket-films-outdoors-with-a-camera-mounted-on-a-stabilizer.jpg?id=68854909&width=1245&height=700&coordinates=111%2C0%2C111%2C0",
+   "excerpt": "If you’re looking for better camera control app options for your RED Digital Cinema (or now Nikon Z Cinema) cameras, then the RED Control App has proven to be a solid option for those working with the few cameras that it’s supported over its lifetime. That list is about to grow a bit, though, as the RED Control App has finally been updated to add support for the Nikon ZR, which will let ZR shooter"
+  },
+  {
+   "id": "8fdf7a879276",
+   "title": "How a Composer Turned a Symphony of Street Musicians Into His Feature Directorial Debut",
+   "link": "https://nofilmschool.com/mateo-messina-oh-season",
+   "date": "2026-12-07T17:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/mateo-messina-oh-season.png?id=68823827&width=1245&height=700&coordinates=111%2C0%2C111%2C0",
+   "excerpt": "For 25 years, Grammy-winning composer Mateo Messina has shaped the emotional pulse of films and television shows with incredible scores. But he wanted more: to compose images and stories as well. With Oh Season, he steps into the director’s chair for his feature debut while also composing the music. What began as an ambitious symphonic experiment pairing downtown Seattle and Los Angeles street mus"
+  },
+  {
+   "id": "da00a0de34d4",
+   "title": "DauktaVikta/wan25-fp16-i2v-loras-nsfw",
+   "link": "https://huggingface.co/DauktaVikta/wan25-fp16-i2v-loras-nsfw",
+   "date": "2026-12-07T16:40:46.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, wan, image-to-video, video-generation, lora, fp16",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "ffbe83849d71",
+   "title": "Go 'Beyond The Spider-Verse' In The First Trailer for The Highly Anticipated Film",
+   "link": "https://nofilmschool.com/beyond-the-spider-verse-trailer",
+   "date": "2026-12-07T16:30:06.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/spider-man-beyond-the-spider-verse-official-trailer.webp?id=68854938&width=1245&height=700&coordinates=0%2C100%2C0%2C100",
+   "excerpt": "When Spider-Man: Into the Spider-Verse burst onto the scene in 2018, the animation style and creativity blew audiences away. But that was eight years ago, and while fervor around that movie and its sequel has stayed high, we're about to see if the trilogy can hold up at the box office over the years. I mean, the original people who saw it are now a lot older; can these movies still pull huge numbe"
+  },
+  {
+   "id": "75734cb824f2",
+   "title": "elismasilva/ltx2.3_int8_convrot256_g128",
+   "link": "https://huggingface.co/elismasilva/ltx2.3_int8_convrot256_g128",
+   "date": "2026-12-07T16:27:50.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, ltx, video-generation, int8, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "9409bd754499",
+   "title": "Canon Gears Up for Its New DM-E10D Microphone With These Important Camera Firmware Updates",
+   "link": "https://nofilmschool.com/canon-firmware-updates-december-2026",
+   "date": "2026-12-07T16:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-person-holds-a-canon-camera-with-a-compact-microphone-mounted-on-top.png?id=68592110&width=1245&height=700&coordinates=0%2C93%2C0%2C94",
+   "excerpt": "While not as headline-grabbing as, say, new mirrorless cameras capable of 8K video being released by Nikon and Fujifilm last week, Canon’s introduction of its new Canon DM-E10D Compact Supercardioid Microphone as an easy upgrade solution for multi-shoe cameras is low-key a pretty cool and important new product for filmmakers and content creators as well. Yet while this new solution offers an easy "
+  },
+  {
+   "id": "eb83a6abd779",
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "date": "2026-12-07T15:47:33.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+  },
+  {
+   "id": "99d4be9d226c",
+   "title": "ryg81/Vidu-S3",
+   "link": "https://huggingface.co/ryg81/Vidu-S3",
+   "date": "2026-12-07T14:10:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: pytorch, safetensors, avatar, video-editing, video-to-video, audio-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "e8a96d366924",
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "date": "2026-12-07T14:09:15.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+  },
+  {
+   "id": "3260117fa13f",
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "date": "2026-12-07T14:00:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+  },
+  {
+   "id": "c759cbbf56cd",
+   "title": "ZER001/ltx-2.5-freeflow",
+   "link": "https://huggingface.co/ZER001/ltx-2.5-freeflow",
+   "date": "2026-12-07T13:24:20.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ltx-video, comfyui, text-to-video, base_model:Lightricks/LTX-2.5, base_model:finetune:Lightricks/LTX-2.5, license:other",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "65a1f3ff5d73",
+   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+   "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "date": "2026-12-07T13:00:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+  },
+  {
+   "id": "7a6d0ce14ee3",
+   "title": "Welcome to the age of AI paranoia",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "date": "2026-12-07T12:30:00.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there. Last week, DreamWorks dropped a new tease"
+  },
   {
    "id": "5831ada45564",
    "title": "MobiusDevelopment/MOSS-Image-Uncensored-Q8_0",
@@ -130,6 +653,38 @@
    }
   },
   {
+   "id": "57d16bb4ee38",
+   "title": "kandinskylab/Kandinsky-6.0-Pro-5s-INT8-ConvRot  (♥ 1)",
+   "link": "https://huggingface.co/kandinskylab/Kandinsky-6.0-Pro-5s-INT8-ConvRot",
+   "date": "2026-12-07T09:45:58.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: pytorch, diffusers, safetensors, video, video-generation, text-to-video",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "b1d532d9e161",
+   "title": "kandinskylab/Kandinsky-6.0-Pro-distill-5s-INT8-ConvRot",
+   "link": "https://huggingface.co/kandinskylab/Kandinsky-6.0-Pro-distill-5s-INT8-ConvRot",
+   "date": "2026-12-07T09:45:57.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: pytorch, diffusers, safetensors, video, video-generation, text-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
    "id": "e1348855a8e2",
    "title": "crysisss/Qwen-Image-2.1-Uncensored-Omni-Quantized",
    "link": "https://huggingface.co/crysisss/Qwen-Image-2.1-Uncensored-Omni-Quantized",
@@ -237,7 +792,7 @@
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, lora, adapter, comfyui, text-to-video, reference-to-video",
    "hf": {
     "likes": 0,
-    "downloads": 0,
+    "downloads": 3,
     "pipeline": "text-to-video"
    }
   },
@@ -434,6 +989,17 @@
    }
   },
   {
+   "id": "bb5bbcbf9fdc",
+   "title": "Harness Adapters for All, Now!",
+   "link": "https://huggingface.co/blog/harness-adapters-for-all",
+   "date": "2026-12-07T00:00:00.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
+  },
+  {
    "id": "caea6a7642c0",
    "title": "guillekenzo/aros-3450a5b7-Gray",
    "link": "https://huggingface.co/guillekenzo/aros-3450a5b7-Gray",
@@ -550,9 +1116,9 @@
    "thumb": "",
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: comfyui, minimax-h3, ref2va, pi-h3, dwd, decoder-free-diffusion",
    "hf": {
-    "likes": 2,
+    "likes": 16,
     "downloads": 0,
-    "pipeline": "text-to-video"
+    "pipeline": "trending video"
    }
   },
   {
@@ -1792,7 +2358,7 @@
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 2, likes: 0. Tags: minimax-h3, text-to-video, text-to-audio, audio-video, lora, comfyui",
    "hf": {
     "likes": 0,
-    "downloads": 2,
+    "downloads": 0,
     "pipeline": "text-to-video"
    }
   },
@@ -4748,8 +5314,8 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 6. Tags: moss-image, comfyui, reference-image, character-consistency, anime, snapref",
    "hf": {
-    "likes": 97,
-    "downloads": 3443,
+    "likes": 100,
+    "downloads": 4205,
     "pipeline": "trending image"
    }
   },
@@ -7703,647 +8269,6 @@
    "isModel": true,
    "thumb": "",
    "excerpt": ""
-  },
-  {
-   "id": "077407409e83",
-   "title": "lirance/illustrious-xl-v1.0",
-   "link": "https://huggingface.co/lirance/illustrious-xl-v1.0",
-   "date": "2026-11-26T23:42:33.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, base_model:OnomaAIResearch/Illustrious-xl-early-release-v0, base_model:finetune:OnomaAIResearch/Illustrious-xl-early-release-v0, license:mit, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "3c0424d42f75",
-   "title": "sm3lt3r/RQM-Copper",
-   "link": "https://huggingface.co/sm3lt3r/RQM-Copper",
-   "date": "2026-11-26T23:40:23.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Turbo, base_model:adapter:krea/Krea-2-Turbo",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "6311c2f4e921",
-   "title": "ktxrd/katherina  (♥ 1)",
-   "link": "https://huggingface.co/ktxrd/katherina",
-   "date": "2026-11-26T23:19:17.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "e7751013e856",
-   "title": "ibyteohdear/Sulphur3-hybrid-r48-dmd-turbo-fl2va",
-   "link": "https://huggingface.co/ibyteohdear/Sulphur3-hybrid-r48-dmd-turbo-fl2va",
-   "date": "2026-11-26T23:03:21.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 2, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 2,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "845e9b0625ab",
-   "title": "RemoKING/revealing-academy-uniform-anima",
-   "link": "https://huggingface.co/RemoKING/revealing-academy-uniform-anima",
-   "date": "2026-11-26T22:36:45.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:circlestone-labs/Anima, base_model:adapter:circlestone-labs/Anima",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "786ec2f9a79b",
-   "title": "ibyteohdear/Sulphur-3-hybrid-dmd-turbo-fl2va",
-   "link": "https://huggingface.co/ibyteohdear/Sulphur-3-hybrid-dmd-turbo-fl2va",
-   "date": "2026-11-26T22:33:05.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 20,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "297252ab5af5",
-   "title": "SyntheticMDProductions/ADiM_1.0_Image_Model  (♥ 3)",
-   "link": "https://huggingface.co/SyntheticMDProductions/ADiM_1.0_Image_Model",
-   "date": "2026-11-26T22:13:00.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 3. Tags: pytorch, flow-matching, image-generation, text-to-image, en, region:us",
-   "hf": {
-    "likes": 3,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "db6590783472",
-   "title": "Ouinche/Ming-Image-0.2-Design-MLX-4bit-experimental",
-   "link": "https://huggingface.co/Ouinche/Ming-Image-0.2-Design-MLX-4bit-experimental",
-   "date": "2026-11-26T22:04:23.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: custom, diffusers, safetensors, bailingmm_moe_v2_lite, text-to-image, image-generation",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "453c6ee6c064",
-   "title": "ronovatr/Wan2.2-TI2V-5B-MLX-Ultra",
-   "link": "https://huggingface.co/ronovatr/Wan2.2-TI2V-5B-MLX-Ultra",
-   "date": "2026-11-26T21:46:04.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, apple-silicon, wan2.2, video-generation, image-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "4c9ff179b519",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "date": "2026-11-26T20:03:54.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-  },
-  {
-   "id": "8a18a787d4e4",
-   "title": "Here’s Yet Another Film Emulation Plugin to Spice Up Your Grades in Your Favorite Editors",
-   "link": "https://nofilmschool.com/cinemalab-film-emulation-plugin",
-   "date": "2026-11-26T20:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-child-in-a-blue-hoodie-holds-a-color-calibration-chart-in-an-art-filled-room.jpg?id=68758969&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "If you’re looking to spice up your grades and improve your color workflows overall, there are never enough film emulation plugins to try. Of course, you probably don’t want to pay or subscribe to all of them. But if you like to explore and don’t mind looking around, here’s another worthy one to consider. CinemaLAB is a film laboratory in your grade that offers more than 400 modeled film stock emul"
-  },
-  {
-   "id": "d19732b3432c",
-   "title": "Suhrobch1k/Sulphur-2-base",
-   "link": "https://huggingface.co/Suhrobch1k/Sulphur-2-base",
-   "date": "2026-11-26T19:20:30.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, gguf, text-to-video, base_model:Lightricks/LTX-2.3, base_model:quantized:Lightricks/LTX-2.3",
-   "hf": {
-    "likes": 0,
-    "downloads": 298,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "6aa892883da8",
-   "title": "ampixa/talkinghead",
-   "link": "https://huggingface.co/ampixa/talkinghead",
-   "date": "2026-11-26T19:07:56.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ampixa-talkinghead, coreml, onnx, talking-head, lip-sync, audio-driven",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "2d70c85b5b8d",
-   "title": "100 Thanksgiving Movie Ideas Across All Genres",
-   "link": "https://nofilmschool.com/thanksgiving-movie-ideas",
-   "date": "2026-11-26T19:00:01.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/thanksgiving-movie-ideas.jpg?id=68745233&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "It's that time of year again: the air is getting colder, the turkey is in the oven, and your TV is probably tuned to football or one of the best Thanksgiving movies of all time. But maybe this year, you want to actually write one of those. It seems like the market for those scripts is always open, with so many streamers and cable networks trying to capitalize on this season's spirit. Why not take "
-  },
-  {
-   "id": "fa5d4541d5a2",
-   "title": "AnesNT2026/Genisi-Art-3",
-   "link": "https://huggingface.co/AnesNT2026/Genisi-Art-3",
-   "date": "2026-11-26T18:38:11.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, genisi, genisi-art-3, anesnt, image-generation, image-editing",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "2ff951dba892",
-   "title": "vml12/Pika-H3-Flex",
-   "link": "https://huggingface.co/vml12/Pika-H3-Flex",
-   "date": "2026-11-26T18:02:25.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: pika-h3-flex, diffusers, safetensors, video-generation, audio-video-generation, lora",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "61e1ffb919d7",
-   "title": "The Best Thanksgiving Scenes in Movies",
-   "link": "https://nofilmschool.com/best-thanksgiving-scenes-in-movies",
-   "date": "2026-11-26T18:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/best-thanksgiving-scenes-in-movies.jpg?id=68733437&width=1245&height=700&coordinates=0%2C1%2C0%2C2",
-   "excerpt": "It's turkey time, and if you want to watch a movie with the family, you'll probably pick something that reflects the holiday. But what if you just want a taste after eating all that stuffing? Well, for that, I have assembled the best Thanksgiving scenes. That way, you can get your holiday celebration in while still having something else to watch that keeps your attention. Plus some filmmaking tips"
-  },
-  {
-   "id": "fc7275b81e22",
-   "title": "How 5 Famous Movie Parade Scenes Were Shot",
-   "link": "https://nofilmschool.com/famous-movie-parade-scenes",
-   "date": "2026-11-26T17:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/turkey-mascot-in-a-pilgrim-hat-waves-during-a-thanksgiving-parade-as-crowds-watch.jpg?id=68731078&width=1245&height=700&coordinates=199%2C-1%2C21%2C1",
-   "excerpt": "I don't know about you, but one of my favorite parts of the holiday season is the parades. All of them, from the Macy's Thanksgiving Parade to the Rose Parade. I've loved the Thanksgiving Day parade since I was little and always throw it on as my mom is putting the final touches on her dishes to take to my aunt's. It's the best, commercial and rehearsed as the modern iteration has become. Well, RI"
-  },
-  {
-   "id": "0a41da571b74",
-   "title": "Zaytron40k/krea2-realism-v2",
-   "link": "https://huggingface.co/Zaytron40k/krea2-realism-v2",
-   "date": "2026-11-26T16:36:57.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, lokr, krea2, realism, text-to-image, base_model:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "e7cb08aa9280",
-   "title": "Zaytron40k/krea2-detailed-emotions",
-   "link": "https://huggingface.co/Zaytron40k/krea2-detailed-emotions",
-   "date": "2026-11-26T16:27:43.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, krea2, expressions, text-to-image, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "ed1460477a26",
-   "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "date": "2026-11-26T16:00:00.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-  },
-  {
-   "id": "cc6bc54bca47",
-   "title": "redeindependente/tibiasdxl",
-   "link": "https://huggingface.co/redeindependente/tibiasdxl",
-   "date": "2026-11-26T15:54:19.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "d117507817d3",
-   "title": "kandinskylab/Kandinsky-WM-1.5-AV  (♥ 2)",
-   "link": "https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV",
-   "date": "2026-11-26T15:48:06.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusers, safetensors, kandinsky, world-model, autonomous-driving, video-generation",
-   "hf": {
-    "likes": 2,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "0616f148ddbe",
-   "title": "Zaytron40k/krea2-natural-expressions-v2",
-   "link": "https://huggingface.co/Zaytron40k/krea2-natural-expressions-v2",
-   "date": "2026-11-26T15:47:07.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, krea2, expressions, text-to-image, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "4b3ca71291d9",
-   "title": "roundhouse-is/Qwen-Image-2.1-Turbo-loom",
-   "link": "https://huggingface.co/roundhouse-is/Qwen-Image-2.1-Turbo-loom",
-   "date": "2026-11-26T15:35:35.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: loom, loom-serve, r9700, strix-halo, rdna4, rdna3",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "e3f84c11a39c",
-   "title": "jmcgomes/Ming-Image-0.2-Design-fp8",
-   "link": "https://huggingface.co/jmcgomes/Ming-Image-0.2-Design-fp8",
-   "date": "2026-11-26T15:10:27.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, bailingmm_moe_v2_lite, ming-image, fp8, text-to-image",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "a7d7c8ab696a",
-   "title": "Zaytron40k/freya-real-krea2-lora",
-   "link": "https://huggingface.co/Zaytron40k/freya-real-krea2-lora",
-   "date": "2026-11-26T15:04:25.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, krea2, krea-2, text-to-image, character, musubi-tuner",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "6dcfc42fb504",
-   "title": "SarthakRawool/Wan2.2-TI2V-5B-MLX-8bit-LowMem",
-   "link": "https://huggingface.co/SarthakRawool/Wan2.2-TI2V-5B-MLX-8bit-LowMem",
-   "date": "2026-11-26T14:55:55.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, apple-silicon, text-to-video, image-to-video, wan",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "30ee751e8158",
-   "title": "ardagurer/renaissance-diffusion",
-   "link": "https://huggingface.co/ardagurer/renaissance-diffusion",
-   "date": "2026-11-26T14:21:54.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, text-to-image, diffusion, latent-diffusion, art, paintings",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "2c2f3a1058af",
-   "title": "AtomicChat/Nemotron-Labs-Image-30B-A3B-GGUF",
-   "link": "https://huggingface.co/AtomicChat/Nemotron-Labs-Image-30B-A3B-GGUF",
-   "date": "2026-11-26T14:17:52.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, llama.cpp, quantization, nemotron, image-generation, autoregressive",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "c094db639375",
-   "title": "rootonchair/nunchaku-lite-ltx-2.5-distilled-native",
-   "link": "https://huggingface.co/rootonchair/nunchaku-lite-ltx-2.5-distilled-native",
-   "date": "2026-11-26T13:02:24.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ltx-2.5, ltx-core, nunchaku-lite, svdquant, nvfp4, int4",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "bacf1389cf53",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "date": "2026-11-26T11:37:17.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "2b77243de9e1",
-   "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "date": "2026-11-26T09:54:40.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25557391/STK278_character_ai_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safegua"
-  },
-  {
-   "id": "e5eabac618e9",
-   "title": "mudler/avatarforcing-cpp-gguf",
-   "link": "https://huggingface.co/mudler/avatarforcing-cpp-gguf",
-   "date": "2026-11-26T09:39:39.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: avatarforcing.cpp, gguf, ggml, talking-head, lip-sync, avatar",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "85d550eefbbb",
-   "title": "notverriegod/kota-pix_style",
-   "link": "https://huggingface.co/notverriegod/kota-pix_style",
-   "date": "2026-11-26T09:35:19.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:circlestone-labs/Anima, base_model:adapter:circlestone-labs/Anima",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "de4d1aeacfc6",
-   "title": "Maximilian228/MiniMax-H3-pi-H3-NVFP4-GPTQ",
-   "link": "https://huggingface.co/Maximilian228/MiniMax-H3-pi-H3-NVFP4-GPTQ",
-   "date": "2026-11-26T09:33:02.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, nvfp4, gptq, text-to-video, image-to-video, video-generation",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "0fd8358c43c8",
-   "title": "notverriegod/bXVrd_style",
-   "link": "https://huggingface.co/notverriegod/bXVrd_style",
-   "date": "2026-11-26T09:30:54.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:circlestone-labs/Anima, base_model:adapter:circlestone-labs/Anima",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "6c523efc9371",
-   "title": "mradermacher/SenseNova-U1.6-8B-MoT-i1-GGUF",
-   "link": "https://huggingface.co/mradermacher/SenseNova-U1.6-8B-MoT-i1-GGUF",
-   "date": "2026-11-26T09:16:31.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: transformers, gguf, native multimodal, image-generation, image-editing, neo_chat",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "3647641faea7",
-   "title": "mradermacher/SenseNova-U1.6-8B-MoT-GGUF  (♥ 2)",
-   "link": "https://huggingface.co/mradermacher/SenseNova-U1.6-8B-MoT-GGUF",
-   "date": "2026-11-26T08:51:02.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: transformers, gguf, native multimodal, image-generation, image-editing, neo_chat",
-   "hf": {
-    "likes": 2,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "a6001d683919",
-   "title": "SJTU-DENG-Lab/DexOPD",
-   "link": "https://huggingface.co/SJTU-DENG-Lab/DexOPD",
-   "date": "2026-11-26T08:18:00.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: peft, safetensors, diffusers, lora, text-to-image, stable-diffusion-3",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "5498010c6e8e",
-   "title": "Rand000mGuy/slope",
-   "link": "https://huggingface.co/Rand000mGuy/slope",
-   "date": "2026-11-26T06:39:22.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Turbo, base_model:adapter:krea/Krea-2-Turbo",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "0fb5a60b5b02",
-   "title": "songyiren/ShowNow-5B-8F",
-   "link": "https://huggingface.co/songyiren/ShowNow-5B-8F",
-   "date": "2026-11-26T06:36:18.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, world-model, video-generation, speculative-generation, vizdoom, image-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "e4602792a47c",
-   "title": "prithivMLmods/Nemotron-Labs-Image-30B-A3B-GGUF  (♥ 1)",
-   "link": "https://huggingface.co/prithivMLmods/Nemotron-Labs-Image-30B-A3B-GGUF",
-   "date": "2026-11-26T06:33:02.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: transformers, gguf, text-generation-inference, llama-cpp, nvidia, nemotron",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
   }
  ]
 }
