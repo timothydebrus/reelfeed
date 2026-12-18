@@ -1,6 +1,241 @@
 {
- "updated": "2026-12-18T02:23:41.241Z",
+ "updated": "2026-12-18T09:42:44.014Z",
  "items": [
+  {
+   "id": "33e305fc0ba5",
+   "title": "Florbian/Wan2.2-T2V-A14B-bf16-Diffusers",
+   "link": "https://huggingface.co/Florbian/Wan2.2-T2V-A14B-bf16-Diffusers",
+   "date": "2026-12-18T09:02:19.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, text-to-video, base_model:Wan-AI/Wan2.2-T2V-A14B-Diffusers, base_model:finetune:Wan-AI/Wan2.2-T2V-A14B-Diffusers, license:apache-2.0",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "003bd41398b8",
+   "title": "Austinb69/Moss-image-nsfw-uncensored-lora",
+   "link": "https://huggingface.co/Austinb69/Moss-image-nsfw-uncensored-lora",
+   "date": "2026-12-18T08:55:00.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, text-to-image, lora, moss-image, nsfw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4fdc058284bf",
+   "title": "arnabsanyal/chameleon",
+   "link": "https://huggingface.co/arnabsanyal/chameleon",
+   "date": "2026-12-18T08:43:08.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: quantization, post-training-quantization, fp8, microscaling, diffusion, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "fe12179edb10",
+   "title": "Florbian/Wan2.2-I2V-A14B-bf16-Diffusers",
+   "link": "https://huggingface.co/Florbian/Wan2.2-I2V-A14B-bf16-Diffusers",
+   "date": "2026-12-18T08:14:02.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, image-to-video, base_model:Wan-AI/Wan2.2-I2V-A14B-Diffusers, base_model:finetune:Wan-AI/Wan2.2-I2V-A14B-Diffusers, license:apache-2.0",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "e2707c68fc26",
+   "title": "Jamesyd/qwen-image-2.1-turbo-pixel-art-lora",
+   "link": "https://huggingface.co/Jamesyd/qwen-image-2.1-turbo-pixel-art-lora",
+   "date": "2026-12-18T08:13:44.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: image-generation, pixel-art, lora, text-to-image, base_model:Comfy-Org/Qwen-Image-2.1, base_model:adapter:Comfy-Org/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "f9a17bb56ed5",
+   "title": "taurusduan/TaoMate-H3-3step-ComfyUI",
+   "link": "https://huggingface.co/taurusduan/TaoMate-H3-3step-ComfyUI",
+   "date": "2026-12-18T08:08:13.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, text-to-video, image-to-video, audio-video, lora, comfyui",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "ef152f1cfc4f",
+   "title": "HuginnAI/Ideogram-4.6-dev-Comfy",
+   "link": "https://huggingface.co/HuginnAI/Ideogram-4.6-dev-Comfy",
+   "date": "2026-12-18T07:45:38.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, en, base_model:ideogram-ai/Ideogram-4.6-dev-Comfy, base_model:finetune:ideogram-ai/Ideogram-4.6-dev-Comfy, license:other, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "1abb43fd4c84",
+   "title": "1232e3d/Noct-Q-Uncensored-Qwen-Image-2.1",
+   "link": "https://huggingface.co/1232e3d/Noct-Q-Uncensored-Qwen-Image-2.1",
+   "date": "2026-12-18T07:25:50.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusion-single-file, text-to-image, qwen-image, comfyui, int8, photorealistic",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "fa1f3ecb7a58",
+   "title": "KyawSu/Myanmar-Z-Image-LoRA-v1",
+   "link": "https://huggingface.co/KyawSu/Myanmar-Z-Image-LoRA-v1",
+   "date": "2026-12-18T06:22:34.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, myanmar, burmese, traditional-clothing, cultural-representation, z-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "8138b04c2599",
+   "title": "mahaibin/Krea2_NSFW_Uncensored_Complete",
+   "link": "https://huggingface.co/mahaibin/Krea2_NSFW_Uncensored_Complete",
+   "date": "2026-12-18T05:56:26.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, krea2, uncensored, nsfw, vae, text-encoder",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "10586736bda0",
+   "title": "vml12/Pika-H3-Flex-Turbo-LoRA",
+   "link": "https://huggingface.co/vml12/Pika-H3-Flex-Turbo-LoRA",
+   "date": "2026-12-18T05:54:11.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, pika, pika-h3-flex, turbo, 4-step, 8-step",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "5da132ffaa89",
+   "title": "HuginnAI/Hyphoria-Krea2-by-ecaj",
+   "link": "https://huggingface.co/HuginnAI/Hyphoria-Krea2-by-ecaj",
+   "date": "2026-12-18T05:16:50.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, fine-tune, photorealism, comic, anime, digital-art",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ebca92d3eca8",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "2026-12-18T05:00:13.000Z",
+   "source": "Hugging Face Blog",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "",
+   "excerpt": ""
+  },
+  {
+   "id": "8eeb19451f88",
+   "title": "aftdf/MugenMorph",
+   "link": "https://huggingface.co/aftdf/MugenMorph",
+   "date": "2026-12-18T04:34:37.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: image-to-video, audio-to-video, license:cc-by-nc-4.0, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "4980cfb872ae",
+   "title": "j2eeprashant/bschoolCat-Video",
+   "link": "https://huggingface.co/j2eeprashant/bschoolCat-Video",
+   "date": "2026-12-18T03:22:08.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, transformers, image-to-video, video-continuation, text-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
   {
    "id": "9a38f7538f22",
    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -4678,7 +4913,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 41. Tags: diffusers, anima, comfyui, reference-image, character-consistency, multi-character",
    "hf": {
-    "likes": 68,
+    "likes": 69,
     "downloads": 12393,
     "pipeline": "trending image"
    }
@@ -6822,7 +7057,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 3990, likes: 40. Tags: comfyui, gguf, ideogram, ideogram-4.6, text-to-image, image-to-image",
    "hf": {
-    "likes": 71,
+    "likes": 72,
     "downloads": 66762,
     "pipeline": "trending image"
    }
@@ -7718,177 +7953,6 @@
     "downloads": 0,
     "pipeline": "text-to-video"
    }
-  },
-  {
-   "id": "12deabb0d621",
-   "title": "“They Pull a Knife, You Pull a Gun”: Sean Connery's Unforgettable Lesson in 'The Untouchables'",
-   "link": "https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun",
-   "date": "2026-12-08T18:30:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/they-pull-a-knife-you-pull-a-gun.jpg?id=68863114&width=1245&height=700&coordinates=287%2C0%2C184%2C0",
-   "excerpt": "I absolutely love Brian De Palma movies. They have so much style and these excellent camera movements that will accentuate character and blow your mind. Maybe the most accessible and \"normal\" of all his films is The Untouchables, a Chicago mafia movie about Eliot Ness (Kevin Costner) and his fight against Al Capone (Robert De Niro). But the real star of the show is Jimmy Malone, Sean Connery's str"
-  },
-  {
-   "id": "daf821c12de6",
-   "title": "v0.47.5",
-   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
-   "date": "2026-12-08T18:29:54.000Z",
-   "source": "ComfyUI Releases",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://avatars.githubusercontent.com/u/121283862?s=60&v=4",
-   "excerpt": "ComfyUI v0.47.5"
-  },
-  {
-   "id": "e0a6fad852f6",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "date": "2026-12-08T18:21:20.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector are exhausted. Hacks once thought only possi"
-  },
-  {
-   "id": "45e3257a40c9",
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "date": "2026-12-08T18:04:02.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
-  },
-  {
-   "id": "ca7d4efcb649",
-   "title": "How to Make an Easy, Cheap Rain Machine for Your Set",
-   "link": "https://nofilmschool.com/diy-rain-machine-film",
-   "date": "2026-12-08T18:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-person-in-a-yellow-raincoat-crouches-by-a-flooded-curb-during-a-heavy-downpour.jpg?id=68862961&width=1245&height=700&coordinates=0%2C21%2C0%2C21",
-   "excerpt": "Need to make it rain on set? Unfortunately, we don't mean in the money way this time, although we wish that for you, too. No, today we're discussing a practical effect that can come in clutch when you need a moody shot or sequence. You can't count on weather to set the scene for you, so you have to manufacture rain yourself. Rain is a fairly simple weather element that can elevate the tension and "
-  },
-  {
-   "id": "87fce9454cc6",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "date": "2026-12-08T18:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-  },
-  {
-   "id": "99361050d024",
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "date": "2026-12-08T18:00:00.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
-  },
-  {
-   "id": "d3020ab77210",
-   "title": "Canva’s new AI agent can design across its entire platform",
-   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "date": "2026-12-08T18:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more,"
-  },
-  {
-   "id": "e1c13cdd04dc",
-   "title": "eroq-ai/eroq-motion-phone",
-   "link": "https://huggingface.co/eroq-ai/eroq-motion-phone",
-   "date": "2026-12-08T17:32:33.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: eroq, text-to-video, image-to-video, video-generation, uncensored, vertical-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "7d89f8b468fd",
-   "title": "eroq-ai/eroq-motion-one",
-   "link": "https://huggingface.co/eroq-ai/eroq-motion-one",
-   "date": "2026-12-08T17:32:32.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: eroq, text-to-video, image-to-video, video-generation, uncensored, audio",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "a5381258a3f2",
-   "title": "Another Fun Ultra-Wide Fisheye Lens is Here for Your Favorite APS-C Camera Systems",
-   "link": "https://nofilmschool.com/sg-image-7-5mm-f-2-8-fisheye-lens-2678659961",
-   "date": "2026-12-08T17:30:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/black-canon-eos-r-mirrorless-camera-with-a-wide-angle-fisheye-lens-on-a-white-background.png?id=68862951&width=1245&height=700&coordinates=0%2C61%2C0%2C62",
-   "excerpt": "Who doesn’t love a good fisheye lens? There’s something about this cartoony, ultra-wide perspective that makes even the most mundane shots feel more interesting, dynamic, and even, at times, cinematic. And while you probably don’t want to shoot fisheye all the time (unless you’re shooting a music video for the Beastie Boys in the 1990s), it’s a fun lens to keep in your bag for your hybrid photo an"
-  },
-  {
-   "id": "5b04c38f7a98",
-   "title": "WolverBEan/SANA-Video-2.5-INT4-ComfyUI  (♥ 1)",
-   "link": "https://huggingface.co/WolverBEan/SANA-Video-2.5-INT4-ComfyUI",
-   "date": "2026-12-08T17:01:17.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: comfyui, sana-video-2.5, int4, quantized, custom-format, audio-video",
-   "hf": {
-    "likes": 14,
-    "downloads": 0,
-    "pipeline": "trending video"
-   }
-  },
-  {
-   "id": "5562931aa3de",
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "date": "2026-12-08T17:00:38.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
-  },
-  {
-   "id": "515fba7cd366",
-   "title": "RØDE’s New Wireless Headphones are Looking to be a True Do-It-All Option for Content Creators",
-   "link": "https://nofilmschool.com/rode-nth-50-wireless-headphones",
-   "date": "2026-12-08T17:00:03.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/man-wearing-headphones-works-at-a-laptop-writing-notes-beside-a-monitor.jpg?id=68862801&width=1245&height=700&coordinates=0%2C182%2C0%2C341",
-   "excerpt": "For editors, filmmakers, or all others who fall into the ever-growing “content creator” bucket, there are certain pieces of gear that can make your life much better, or much worse. Headphones, for those who wear them all day, can be one of those pieces of gear that can leave your head aching or feeling focused and fine. Building on the success of its popular NTH-50 wired headphones, RØDE has just "
-  },
-  {
-   "id": "fc74bcb569eb",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "date": "2026-12-08T17:00:00.000Z",
-   "source": "Google AI",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-   "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
   }
  ]
 }
