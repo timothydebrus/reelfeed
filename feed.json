@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-19T13:17:23.248Z",
+ "updated": "2026-12-19T17:43:04.613Z",
  "items": [
+  {
+   "id": "a3d4ec2ecdc4",
+   "title": "oniisanlabs/klein.c-weights",
+   "link": "https://huggingface.co/oniisanlabs/klein.c-weights",
+   "date": "2026-12-19T17:39:18.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: flux, flux-3, text-to-image, image-editing, super-resolution, apple-silicon",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "21cde6ca2837",
+   "title": "loyal-misc/kobold-nsfw",
+   "link": "https://huggingface.co/loyal-misc/kobold-nsfw",
+   "date": "2026-12-19T17:32:43.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, region:us, not-for-all-audiences",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "018d0ae59e9b",
+   "title": "HuginnAI/Muse-by-Stable-Yogi-Krea2-4.0-extended",
+   "link": "https://huggingface.co/HuginnAI/Muse-by-Stable-Yogi-Krea2-4.0-extended",
+   "date": "2026-12-19T17:19:45.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: fine-tune, photorealism, uncensored, text-to-image, en, base_model:krea/Krea-2-Turbo",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "aacdf54cb265",
+   "title": "Rand000mGuy/uniforms",
+   "link": "https://huggingface.co/Rand000mGuy/uniforms",
+   "date": "2026-12-19T17:00:36.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "bcc5d0ff26a5",
+   "title": "thejust7/Qwen-Image-2.1-Turbo-Quantized",
+   "link": "https://huggingface.co/thejust7/Qwen-Image-2.1-Turbo-Quantized",
+   "date": "2026-12-19T16:36:40.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, qwen, image-generation, comfyui, comfyui-gguf, mlx",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ed240f1bcc6b",
+   "title": "farc077/Bo_Abrlic_KREA2",
+   "link": "https://huggingface.co/farc077/Bo_Abrlic_KREA2",
+   "date": "2026-12-19T16:36:09.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, influencer, model, ONESHOTLORA, text-to-image, base_model:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4ede328c31e4",
+   "title": "Rand000mGuy/sigridK",
+   "link": "https://huggingface.co/Rand000mGuy/sigridK",
+   "date": "2026-12-19T16:33:58.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "f377789d2d68",
+   "title": "MusicForge/cover-cyberrealistic-lcm",
+   "link": "https://huggingface.co/MusicForge/cover-cyberrealistic-lcm",
+   "date": "2026-12-19T16:32:30.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: ml-stable-diffusion, stable-diffusion, stable-diffusion-1.5, cyberrealistic, lcm, photorealistic",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "44d2ef2ddff9",
+   "title": "CH522/FLUX-SGIF",
+   "link": "https://huggingface.co/CH522/FLUX-SGIF",
+   "date": "2026-12-19T16:06:11.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:black-forest-labs/FLUX.1-schnell, base_model:adapter:black-forest-labs/FLUX.1-schnell",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "603afcf6384b",
+   "title": "ThalisAI/solstice-mavis-dracula-lora",
+   "link": "https://huggingface.co/ThalisAI/solstice-mavis-dracula-lora",
+   "date": "2026-12-19T15:45:29.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, character, lora, safetensors, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "7266f9ca1ce3",
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "date": "2026-12-19T15:00:00.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthr"
+  },
+  {
+   "id": "d66321bf5f66",
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "date": "2026-12-19T14:00:00.000Z",
+   "source": "The Verge AI",
+   "cat": "news",
+   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward yo"
+  },
   {
    "id": "79f2cbb157b8",
    "title": "Our favorite Installer things of 2026",
@@ -246,7 +426,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 12. Tags: minimax-h3, singularity, video-generation, reference-to-video, audio-video, comfyui",
    "hf": {
-    "likes": 12,
+    "likes": 19,
     "downloads": 0,
     "pipeline": "image-to-video"
    }
@@ -4665,8 +4845,8 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusers, lora, ideogram, text-to-image, image-editing, distillation",
    "hf": {
-    "likes": 25,
-    "downloads": 1597,
+    "likes": 26,
+    "downloads": 2533,
     "pipeline": "trending image"
    }
   },
@@ -7881,139 +8061,6 @@
     "downloads": 0,
     "pipeline": "text-to-image"
    }
-  },
-  {
-   "id": "1b0fb1c74eff",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "date": "2026-12-09T22:26:39.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
-  },
-  {
-   "id": "417ee2cd32e6",
-   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-   "date": "2026-12-09T22:19:32.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
-  },
-  {
-   "id": "cb6a1e14f928",
-   "title": "webmp3/Sakura-Ideogram-4.6-dev-GGUF",
-   "link": "https://huggingface.co/webmp3/Sakura-Ideogram-4.6-dev-GGUF",
-   "date": "2026-12-09T22:10:24.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, sakura, sakura-media, stable-diffusion.cpp, text-to-image, image-to-image",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "36db3782c49c",
-   "title": "Kelsey1217/LTX-Video-2B-0.9.8-distilled-T2V-I2V-NPU-BFP16",
-   "link": "https://huggingface.co/Kelsey1217/LTX-Video-2B-0.9.8-distilled-T2V-I2V-NPU-BFP16",
-   "date": "2026-12-09T22:07:15.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, text-to-video, image-to-video, vigenflow, amd-ryzen-ai, npu",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "f9974f0c8996",
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "date": "2026-12-09T21:48:56.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
-  },
-  {
-   "id": "fb9402ac21b8",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "date": "2026-12-09T21:17:22.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
-  },
-  {
-   "id": "b2b842cf9725",
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "date": "2026-12-09T20:53:13.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
-  },
-  {
-   "id": "c27c647d6814",
-   "title": "How Costume Designer Lynn Ollie Used Color and Restraint to Build the Power Dynamics of Transplant",
-   "link": "https://nofilmschool.com/costume-designer-lynn-ollie-transplant",
-   "date": "2026-12-09T20:45:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/costume-designer-lynn-ollie-transplant.jpg?id=68855577&width=1200&height=800&coordinates=65%2C0%2C65%2C0",
-   "excerpt": "In a medical thriller built around mentorship and ego, the battle for dominance plays out not just on screen, but in the clothes and costumes each character wears, which set expectations for the audience. In Vertical Entertainment’s Transplant, costume designer Lynn Ollie approached the film with a clear mandate: keep the world grounded and let the terror take over. We caught up with Ollie to disc"
-  },
-  {
-   "id": "c54d5d60a0f6",
-   "title": "v0.48.0",
-   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
-   "date": "2026-12-09T20:37:32.000Z",
-   "source": "ComfyUI Releases",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "excerpt": "Highlights Ideogram 4.6 Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node. Fast PAN2 38 layers yue 2 finetune Direct3D-V3 Many frontend node graph UX improvements. What's Changed background_removal: match BiRefNet's training normalization and resolution by @maromri in #16605 [Partner Nodes] feat(Viggle): add Video Remix nodes by @bigcat88 in #18096 [Partner Nodes] chore"
-  },
-  {
-   "id": "968df8e19e1d",
-   "title": "Blackmagic RAW Player Gets Support for Panasonic SHX1, Sony FX6, and Apple Media Extensions",
-   "link": "https://nofilmschool.com/blackmagic-raw-player-update-6-1",
-   "date": "2026-12-09T20:15:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/overhead-view-of-a-person-editing-video-on-a-laptop-surrounded-by-camera-gear-memory-cards-and-coffee.jpg?id=68879828&width=1245&height=700&coordinates=240%2C0%2C241%2C0",
-   "excerpt": "To go along with the news of some firmware support being released for Blackmagic Video Assist with update 3.24 being released, which will see Blackmagic Video Assist 12G HDR models receive support for Blackmagic RAW for Sony FX6 cameras, we also have some updates coming for the Blackmagic RAW Player too. This update to Blackmagic RAW Player will add support for even more cameras and extensions. It"
-  },
-  {
-   "id": "e812542416b3",
-   "title": "AI’s Jevons paradox may be losing steam",
-   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-   "date": "2026-12-09T20:04:30.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
-  },
-  {
-   "id": "26166f845103",
-   "title": "How Batman’s “Operating Table” Speech Cemented Frank Miller’s Darker Vision of the Hero",
-   "link": "https://nofilmschool.com/frank-miller-batman-quote",
-   "date": "2026-12-09T19:45:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/frank-miller-batman-quote.jpg?id=68881224&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "I saw Frank Miller in person just once, at a Wizard World in Philadelphia. He signed my copy of The Dark Knight Returns, and it had a profound effect on me. I must have read that cover to cover a dozen times. And then I went out and bought Ronin. And 300. And the Sin City series. Frank Miller was everything comic books represented to me as a kid. He was a firebrand; his characters were loose canno"
   }
  ]
 }
