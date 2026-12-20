@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-19T21:24:33.725Z",
+ "updated": "2026-12-20T01:01:57.883Z",
  "items": [
+  {
+   "id": "95827d0768e5",
+   "title": "Spike30000/QWEN_IMAGE_nf4_w_AbliteratedTE_Diffusers",
+   "link": "https://huggingface.co/Spike30000/QWEN_IMAGE_nf4_w_AbliteratedTE_Diffusers",
+   "date": "2026-12-20T00:07:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, nf4, Abliterated, Qwen2.5-VL7b-Abliterated, instruct",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "859f52e70c7a",
+   "title": "SarthakRawool/Krea-2-Turbo-MLX-8bit",
+   "link": "https://huggingface.co/SarthakRawool/Krea-2-Turbo-MLX-8bit",
+   "date": "2026-12-19T23:52:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, krea-2, krea-2-turbo, text-to-image, diffusion",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "8c7792cb4c25",
+   "title": "SarthakRawool/Kromoss-MLX-8bit",
+   "link": "https://huggingface.co/SarthakRawool/Kromoss-MLX-8bit",
+   "date": "2026-12-19T23:52:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, kromoss, moss-image, text-to-image, diffusion",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "078a0bad8b68",
+   "title": "Pavelonia/LTX-Video-2B-0.9.8-distilled-QNN",
+   "link": "https://huggingface.co/Pavelonia/LTX-Video-2B-0.9.8-distilled-QNN",
+   "date": "2026-12-19T23:28:29.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ltx-video, text-to-video, image-to-video, qualcomm, qnn, snapdragon",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "b4a6f3234598",
+   "title": "HuginnAI/FinePorn-v7-Turbo-NSFW-by-simonishere",
+   "link": "https://huggingface.co/HuginnAI/FinePorn-v7-Turbo-NSFW-by-simonishere",
+   "date": "2026-12-19T23:00:29.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, merge, photorealism, uncensored, nsfw, not-for-all-audiences",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "c65e47f6c46a",
+   "title": "kentskooking/MiniMax-H3-Motion-LoRAs",
+   "link": "https://huggingface.co/kentskooking/MiniMax-H3-Motion-LoRAs",
+   "date": "2026-12-19T22:27:56.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, lora, motion-lora, comfyui, image-to-video, base_model:MiniMaxAI/MiniMax-H3",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "6b9c67424c38",
+   "title": "HuginnAI/Muse-by-Stable-Yogi-Krea2-4.5-extended",
+   "link": "https://huggingface.co/HuginnAI/Muse-by-Stable-Yogi-Krea2-4.5-extended",
+   "date": "2026-12-19T22:17:31.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, fine-tune, photorealism, uncensored, text-to-image, en",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "e8392b978a8b",
+   "title": "artificialpossum/DrawThings-TE",
+   "link": "https://huggingface.co/artificialpossum/DrawThings-TE",
+   "date": "2026-12-19T22:12:57.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4c17e4ed27de",
+   "title": "muquanta-axel-v17/sdxl-pareto-duo",
+   "link": "https://huggingface.co/muquanta-axel-v17/sdxl-pareto-duo",
+   "date": "2026-12-19T21:44:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, stable-diffusion-xl, sdxl, quantization, mixed-precision, int8",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
   {
    "id": "f3ee941e5701",
    "title": "77ethers/bt2i-sdxs-512-dreamshaper",
@@ -542,7 +686,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 12. Tags: minimax-h3, singularity, video-generation, reference-to-video, audio-video, comfyui",
    "hf": {
-    "likes": 29,
+    "likes": 37,
     "downloads": 0,
     "pipeline": "image-to-video"
    }
@@ -7947,133 +8091,6 @@
     "likes": 19,
     "downloads": 2,
     "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "9ba5f176d7cb",
-   "title": "v0.48.1",
-   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1",
-   "date": "2026-12-10T05:39:01.000Z",
-   "source": "ComfyUI Releases",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://avatars.githubusercontent.com/u/121283862?s=60&v=4",
-   "excerpt": "ComfyUI v0.48.1"
-  },
-  {
-   "id": "26b5d7ac621c",
-   "title": "terracottahaniwa/anima-dpo-liquidai_d1-2b-lora",
-   "link": "https://huggingface.co/terracottahaniwa/anima-dpo-liquidai_d1-2b-lora",
-   "date": "2026-12-10T03:04:08.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, lora, template:diffusion-lora, base_model:circlestone-labs/Anima, base_model:adapter:circlestone-labs/Anima, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "7c2b46d40cd5",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-   "date": "2026-12-10T02:00:00.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
-  },
-  {
-   "id": "a2085ff47c41",
-   "title": "nnndite/minimaxdanren",
-   "link": "https://huggingface.co/nnndite/minimaxdanren",
-   "date": "2026-12-10T01:44:15.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, license:apache-2.0, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "921669774fe9",
-   "title": "ThalisAI/solstice-tileset-lora",
-   "link": "https://huggingface.co/ThalisAI/solstice-tileset-lora",
-   "date": "2026-12-10T00:50:46.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, tileset, lora, safetensors, text-to-image",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "11651df28592",
-   "title": "tjpa/Ideogram-4.6-dev-int8-GPTQ",
-   "link": "https://huggingface.co/tjpa/Ideogram-4.6-dev-int8-GPTQ",
-   "date": "2026-12-10T00:38:56.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, image-editing, ideogram, int8, quantized, comfyui",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "bc569b2f268d",
-   "title": "Nvidia just issued a slew of new warnings about problems with its business",
-   "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "date": "2026-12-10T00:38:14.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-  },
-  {
-   "id": "b16a458d7766",
-   "title": "tsolful/Ideogram_4.6_INT4tailmixGPTQ",
-   "link": "https://huggingface.co/tsolful/Ideogram_4.6_INT4tailmixGPTQ",
-   "date": "2026-12-10T00:32:24.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, ideogram, ideogram-4.6, text-to-image, image-to-image, image-editing",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "b3cd15a18fff",
-   "title": "MubitLabs/Mubit-Ideogram-4.6-EncoderGuard  (♥ 1)",
-   "link": "https://huggingface.co/MubitLabs/Mubit-Ideogram-4.6-EncoderGuard",
-   "date": "2026-12-10T00:24:19.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, mubit, ideogram, ideogram-4.6, skillbanks, unlearning",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
    }
   }
  ]
