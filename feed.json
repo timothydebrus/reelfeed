@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-20T01:01:57.883Z",
+ "updated": "2026-12-20T06:26:39.593Z",
  "items": [
+  {
+   "id": "37aa6ce83b06",
+   "title": "TrevSpacer/flux-3-image-klein_p150x1",
+   "link": "https://huggingface.co/TrevSpacer/flux-3-image-klein_p150x1",
+   "date": "2026-12-20T06:11:18.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: tt-model-catalog, tenstorrent, blackhole, p150, ttnn, flux3",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "e7fa44ad7154",
+   "title": "AmaLS367/Qwen-Image-2512-AmaFloat",
+   "link": "https://huggingface.co/AmaLS367/Qwen-Image-2512-AmaFloat",
+   "date": "2026-12-20T05:46:05.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: amafloat, diffusers, safetensors, diffusion, lossless-compression, custom-format",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "a26e4dc6f6f2",
+   "title": "jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+   "link": "https://huggingface.co/jstarks/Wan2.2-T2V-14B-4070Ti-Weight-Space-Programming",
+   "date": "2026-12-20T05:43:16.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, gguf, text-to-video, comfyui-gguf, weight-space-programming, lightx2v",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "d2706409f6ce",
+   "title": "AmaLS367/Z-Image-Turbo-AmaFloat",
+   "link": "https://huggingface.co/AmaLS367/Z-Image-Turbo-AmaFloat",
+   "date": "2026-12-20T05:39:38.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: amafloat, diffusers, safetensors, diffusion, lossless-compression, custom-format",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "626f69a1f63b",
+   "title": "AmaLS367/FLUX.2-klein-4B-AmaFloat",
+   "link": "https://huggingface.co/AmaLS367/FLUX.2-klein-4B-AmaFloat",
+   "date": "2026-12-20T05:35:32.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: amafloat, diffusers, diffusion, lossless-compression, custom-format, bf16",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "55dea21f65b4",
+   "title": "sandpies/Minimax-H3-Experimental-LoRAs",
+   "link": "https://huggingface.co/sandpies/Minimax-H3-Experimental-LoRAs",
+   "date": "2026-12-20T05:19:47.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, lora, experimental, ref2va, comfyui, singularity-v3",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "5e3d30aa091e",
+   "title": "qhj114514/Noct-Q-Uncensored-Qwen-Image-2.1",
+   "link": "https://huggingface.co/qhj114514/Noct-Q-Uncensored-Qwen-Image-2.1",
+   "date": "2026-12-20T04:56:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusion-single-file, text-to-image, qwen-image, comfyui, int8, photorealistic",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "bd8c7c3f309e",
+   "title": "ThalisAI/solstice-april-oneil-lora",
+   "link": "https://huggingface.co/ThalisAI/solstice-april-oneil-lora",
+   "date": "2026-12-20T04:50:59.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, character, lora, safetensors, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "06a73cd4f350",
+   "title": "ThalisAI/solstice-judy-hopps-lora",
+   "link": "https://huggingface.co/ThalisAI/solstice-judy-hopps-lora",
+   "date": "2026-12-20T04:39:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, character, lora, safetensors, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "cb4858aaf90d",
+   "title": "ThalisAI/solstice-minthara-lora",
+   "link": "https://huggingface.co/ThalisAI/solstice-minthara-lora",
+   "date": "2026-12-20T04:39:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, character, lora, safetensors, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b139d54653ee",
+   "title": "WAS/Minimax-h3_Singularity_v3_lora",
+   "link": "https://huggingface.co/WAS/Minimax-h3_Singularity_v3_lora",
+   "date": "2026-12-20T04:01:32.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, comfyui, lora, reference-to-video, singularity, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "edfb7492bda2",
+   "title": "gemini456dumb01/LTX2.3-10Eros",
+   "link": "https://huggingface.co/gemini456dumb01/LTX2.3-10Eros",
+   "date": "2026-12-20T03:52:44.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, image-to-video, region:us, not-for-all-audiences",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "bdefb75405b7",
+   "title": "theBFDIfan909/PonyBramley",
+   "link": "https://huggingface.co/theBFDIfan909/PonyBramley",
+   "date": "2026-12-20T03:45:49.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized, base_model:adapter:chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ca18a72e3cf3",
+   "title": "aRetroPanda/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "link": "https://huggingface.co/aRetroPanda/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+   "date": "2026-12-20T03:21:31.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, gguf, qwen-image, qwen-image-2.1, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
   {
    "id": "95827d0768e5",
    "title": "Spike30000/QWEN_IMAGE_nf4_w_AbliteratedTE_Diffusers",
@@ -686,7 +910,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 12. Tags: minimax-h3, singularity, video-generation, reference-to-video, audio-video, comfyui",
    "hf": {
-    "likes": 37,
+    "likes": 57,
     "downloads": 0,
     "pipeline": "image-to-video"
    }
@@ -6363,7 +6587,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 41. Tags: diffusers, anima, comfyui, reference-image, character-consistency, multi-character",
    "hf": {
-    "likes": 105,
+    "likes": 109,
     "downloads": 17262,
     "pipeline": "trending image"
    }
@@ -7932,165 +8156,6 @@
     "likes": 0,
     "downloads": 0,
     "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "5a3d13f5cc53",
-   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "date": "2026-12-10T15:20:13.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-  },
-  {
-   "id": "705a57f97bcd",
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "date": "2026-12-10T15:05:52.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "eb02142806d9",
-   "title": "Investing in San Francisco",
-   "link": "https://openai.com/index/investing-in-san-francisco-housing",
-   "date": "2026-12-10T15:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-  },
-  {
-   "id": "9be23c31b15a",
-   "title": "Meet the man who designed Anthropic’s wild corporate structure",
-   "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "date": "2026-12-10T15:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees to override this entire system with a majorit"
-  },
-  {
-   "id": "52ae5c8c9134",
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "date": "2026-12-10T14:58:02.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-  },
-  {
-   "id": "849ecc633230",
-   "title": "Honoring human rights defenders",
-   "link": "https://openai.com/index/honoring-human-rights-defenders",
-   "date": "2026-12-10T14:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-  },
-  {
-   "id": "16abac137976",
-   "title": "I wore Google’s trendy new AI glasses for a week",
-   "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-   "date": "2026-12-10T14:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe"
-  },
-  {
-   "id": "009465c8c00a",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "date": "2026-12-10T13:59:25.000Z",
-   "source": "Google DeepMind",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-   "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-  },
-  {
-   "id": "ad2b6a1baae9",
-   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-   "date": "2026-12-10T13:00:00.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
-  },
-  {
-   "id": "ba319ed3d5e3",
-   "title": "Additional privacy information for Australian users",
-   "link": "https://openai.com/policies/au-privacy-information",
-   "date": "2026-12-10T12:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
-  },
-  {
-   "id": "0a6d815dc074",
-   "title": "ibyteohdear/Sulphur-3-4x4",
-   "link": "https://huggingface.co/ibyteohdear/Sulphur-3-4x4",
-   "date": "2026-12-10T09:32:28.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, minimax-h3, text-to-video, image-to-video, audio-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "97b2d5c69774",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "date": "2026-12-10T09:18:08.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "35b2e1ca87c3",
-   "title": "Reconstructing molecular structures with AI",
-   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "date": "2026-12-10T08:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-  },
-  {
-   "id": "55b54e3cc143",
-   "title": "CCP6/DopeRef  (♥ 5)",
-   "link": "https://huggingface.co/CCP6/DopeRef",
-   "date": "2026-12-10T07:48:52.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 2, likes: 5. Tags: minimax-h3, video-generation, hybrid-merge, comfyui, ref2va, fl2va",
-   "hf": {
-    "likes": 19,
-    "downloads": 2,
-    "pipeline": "image-to-video"
    }
   }
  ]
