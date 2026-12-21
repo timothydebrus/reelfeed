@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-21T02:12:27.754Z",
+ "updated": "2026-12-21T09:00:21.530Z",
  "items": [
+  {
+   "id": "a8fe164423dd",
+   "title": "VedaX-Labs/VedaXIMG-Photorealistic-0.6-Uncensored",
+   "link": "https://huggingface.co/VedaX-Labs/VedaXIMG-Photorealistic-0.6-Uncensored",
+   "date": "2026-12-21T08:19:18.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, endpoints_compatible, diffusers:StableDiffusionPipeline, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "5c3c2d0755bf",
+   "title": "taurusduan/Minimax-h3_Singularity_V3",
+   "link": "https://huggingface.co/taurusduan/Minimax-h3_Singularity_V3",
+   "date": "2026-12-21T08:01:44.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, singularity, video-generation, reference-to-video, audio-video, comfyui",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "060a46561ec1",
+   "title": "HuginnAI/CielBleu-Krea2-by-cielbleu9991",
+   "link": "https://huggingface.co/HuginnAI/CielBleu-Krea2-by-cielbleu9991",
+   "date": "2026-12-21T07:56:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, merge, photorealism, uncensored, nsfw, not-for-all-audiences",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "c24bd9e4fef6",
+   "title": "Kinimoro/Imp_Aya",
+   "link": "https://huggingface.co/Kinimoro/Imp_Aya",
+   "date": "2026-12-21T06:25:53.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ec7e9121653d",
+   "title": "JiajunRong/open-koma",
+   "link": "https://huggingface.co/JiajunRong/open-koma",
+   "date": "2026-12-21T06:05:18.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: video-generation, anime, comfyui, 8gb-vram, zero-gacha, director-harness",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "8c9d436ed718",
+   "title": "NekoPatsu/MOSS-Image-Dynamic-Quant",
+   "link": "https://huggingface.co/NekoPatsu/MOSS-Image-Dynamic-Quant",
+   "date": "2026-12-21T05:44:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: moss-image, quantization, int8, w6a8, w4a8, w4a4",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ac724c236189",
+   "title": "guangzhaoli/DragAV",
+   "link": "https://huggingface.co/guangzhaoli/DragAV",
+   "date": "2026-12-21T04:39:16.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: dragav, audio-video-generation, motion-control, trajectory-guidance, video-generation, audio-generation",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "4e9db7e2dd2a",
+   "title": "JisuNam/TrackCast",
+   "link": "https://huggingface.co/JisuNam/TrackCast",
+   "date": "2026-12-21T04:16:45.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: pytorch, world-model, video-generation, 3d-point-tracking, 4d, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
   {
    "id": "67b217a77e66",
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -33,6 +161,22 @@
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, safetensors, text-to-video, license:other, diffusers:HunyuanVideo15Pipeline, region:us",
    "hf": {
     "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "be43075ed718",
+   "title": "muquanta-axel-v17/LTX-2.5-22B-Pareto-W8A16-g128",
+   "link": "https://huggingface.co/muquanta-axel-v17/LTX-2.5-22B-Pareto-W8A16-g128",
+   "date": "2026-12-20T22:30:58.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, ltx-2.5, video-generation, audio-video-generation, quantization, w8a16",
+   "hf": {
+    "likes": 0,
     "downloads": 0,
     "pipeline": "text-to-video"
    }
@@ -8108,98 +8252,6 @@
    "cat": "news",
    "thumb": "https://nofilmschool.com/media-library/image.png?id=68858050&width=600&height=600&coordinates=319%2C0%2C320%2C0",
    "excerpt": "That's the starting point for Jason Druss, a principal product marketing manager for Premiere, in his MAX 2026 session on Color Mode, the new grading workspace in Premiere 27.0. He says the model was designed for Rec. 709 and a 2.4 gamma curve, not the log and raw footage editors work with today. So Color Mode takes a different route. “There is no Lift, Gamma, Gain in Color Mode,” he told a packed"
-  },
-  {
-   "id": "15acf790334b",
-   "title": "The HomeView s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "date": "2026-12-10T21:59:56.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone run"
-  },
-  {
-   "id": "a6a7cf0b69cc",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "date": "2026-12-10T21:28:16.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had this model been in place, it would have ad"
-  },
-  {
-   "id": "fdbccbf72830",
-   "title": "v0.48.2",
-   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
-   "date": "2026-12-10T21:24:53.000Z",
-   "source": "ComfyUI Releases",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://avatars.githubusercontent.com/u/121283862?s=60&v=4",
-   "excerpt": "ComfyUI v0.48.2"
-  },
-  {
-   "id": "136128ebb1ee",
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "date": "2026-12-10T21:20:03.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month."
-  },
-  {
-   "id": "45455fdaf1b0",
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "date": "2026-12-10T21:14:59.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
-  },
-  {
-   "id": "108c794e9654",
-   "title": "10 Best Movies of 2026",
-   "link": "https://nofilmschool.com/10-best-movies-of-2026",
-   "date": "2026-12-10T21:01:16.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/best-movies-of-2026.jpg?id=68899541&width=1245&height=700&coordinates=109%2C0%2C110%2C0",
-   "excerpt": "It's been kind of a crazy movie-going year for me. I had a kid, so I haven't been able to see everything or even as much as I wanted. But I was still putting together my favorites as I watched them. So, at this point, this is what I have as my top ten of the year. There are big IMAX movies, breakout hits, foreign language epics, and some neat indies. It was a great year for movies, with the box of"
-  },
-  {
-   "id": "5d60deab9f41",
-   "title": "How 'DISC' Shot an Oscar-Contending Short in One Hotel Room",
-   "link": "https://nofilmschool.com/blake-winston-rice-disc",
-   "date": "2026-12-10T19:30:03.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-man-and-woman-smile-at-each-other-in-a-close-intimate-moment.png?id=68884568&width=1245&height=700&coordinates=40%2C0%2C40%2C0",
-   "excerpt": "I love a story that throws two awkward characters into a ridiculous situation. Bonus points if they have to deal with some extremely personal issues that leave them trauma-bonded. Which is probably why I love the short film DISC so much. Blake Winston Rice directed and co-wrote it with Victoria Ratermanis, who stars opposite Jim Cummings. The couple wakes up after one wild night at a conference, w"
-  },
-  {
-   "id": "41d8f16c1ccf",
-   "title": "Google’s new Gemini transcription models are built right into the app",
-   "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "date": "2026-12-10T19:29:32.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1: Built for real-time strea"
-  },
-  {
-   "id": "6def0ecf6916",
-   "title": "The Open Data Behind Nemotron Models",
-   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "date": "2026-12-10T19:15:09.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
   }
  ]
 }
