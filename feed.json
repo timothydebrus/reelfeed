@@ -1,6 +1,236 @@
 {
- "updated": "2026-12-23T17:24:03.076Z",
+ "updated": "2026-12-23T23:02:54.357Z",
  "items": [
+  {
+   "id": "8a2ba68ea04d",
+   "title": "dfernando01/zxfrn-v3",
+   "link": "https://huggingface.co/dfernando01/zxfrn-v3",
+   "date": "2026-12-23T22:32:56.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, stable-diffusion-xl, base_model:LyliaEngine/Pony_Diffusion_V6_XL, base_model:adapter:LyliaEngine/Pony_Diffusion_V6_XL",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "624ad9a827db",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-23T22:19:38.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+   "id": "6e3563c9ab15",
+   "title": "HyunsooCha/Vanast",
+   "link": "https://huggingface.co/HyunsooCha/Vanast",
+   "date": "2026-12-23T22:03:49.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, virtual-try-on, human-image-animation, image-to-video, arxiv:2604.04934",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "1de3f039987b",
+   "title": "Archemimi/sabine",
+   "link": "https://huggingface.co/Archemimi/sabine",
+   "date": "2026-12-23T22:00:59.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "dd80c6163eaf",
+   "title": "Kelsey1217/Wan2.2-TI2V-5B-NPU-BFP16",
+   "link": "https://huggingface.co/Kelsey1217/Wan2.2-TI2V-5B-NPU-BFP16",
+   "date": "2026-12-23T20:52:07.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, vigenflow, ryzen-ai, text-to-video, image-to-video, base_model:Wan-AI/Wan2.2-TI2V-5B",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "fe247c3d6a4d",
+   "title": "Kelsey1217/Ming-Image-0.2-Design-NPU-BFP16",
+   "link": "https://huggingface.co/Kelsey1217/Ming-Image-0.2-Design-NPU-BFP16",
+   "date": "2026-12-23T20:52:07.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, vigenflow, ryzen-ai, text-to-image, image-to-image, rgba",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "a873b94cc454",
+   "title": "DeVilDoNia/HaDeS-Anima-Turbo",
+   "link": "https://huggingface.co/DeVilDoNia/HaDeS-Anima-Turbo",
+   "date": "2026-12-23T19:50:44.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: anima, lora, turbo, few-step, distillation, dmd",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "3b6d0713290f",
+   "title": "Kofi Yeboah on Shooting Vertiscope, the Lumix SHX1, and Making Your Own Opportunities",
+   "link": "https://nofilmschool.com/kofi-yeboah-on-shooting-vertiscope-the-lumix-shx1-and-making-your-own-opportunities",
+   "date": "2026-12-23T19:30:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/kofi-yeboah.jpg?id=68993022&width=1245&height=700&coordinates=0%2C28%2C0%2C28",
+   "excerpt": "In this episode of the No Film School Podcast, host GG Hawkins chats with filmmaker, cinematographer, and YouTuber Kofi Yeboah, who explains how he went from shooting fitness videos to landing commercial and documentary work, and how publishing on YouTube helped him create opportunities beyond traditional freelance filmmaking. He breaks down the vertical anamorphic technique behind his Vertiscope "
+  },
+  {
+   "id": "53396c760e6a",
+   "title": "gianrp6/kitcnnor",
+   "link": "https://huggingface.co/gianrp6/kitcnnor",
+   "date": "2026-12-23T19:28:47.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Turbo, base_model:adapter:krea/Krea-2-Turbo",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b79eaefd6842",
+   "title": "How Editor Julia Grove, ACE, Turned 'Paradise' Into a Tighter 60-Minute \"Graceland\" Premiere",
+   "link": "https://nofilmschool.com/jullia-grove-paradise-editor",
+   "date": "2026-12-23T19:00:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/editor-julia-grove-ace.jpg?id=68986864&width=1245&height=700&coordinates=0%2C8%2C0%2C8",
+   "excerpt": "When a television series returns for its second season, the standard playbook is to pick up right where the cliffhanger left off, but not Dan Fogelman’s Paradise. It came back with an episode titled \"Graceland\" that isolates itself in a single location and follows a new central character, Annie (played by Shailene Woodley in an Emmy-winning performance). That kind of switcheroo on the audience req"
+  },
+  {
+   "id": "e50e1488e889",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "date": "2026-12-23T18:51:10.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+  },
+  {
+   "id": "4238cac8cb20",
+   "title": "Atomos Drops a Pretty Major Firmware Update That Boosts a Range of Its Top Monitor-Recorders",
+   "link": "https://nofilmschool.com/atomos-firmware-update-12-9-0",
+   "date": "2026-12-23T18:30:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/man-adjusting-a-professional-video-camera-rig-with-a-large-lens-and-monitor.png?id=68990072&width=1245&height=700&coordinates=22%2C0%2C22%2C0",
+   "excerpt": "If you own an Atomos monitor-recorder, whether it’s a 5-inch Ninja RAW, Ninja TX GO, Ninja TX, or even a larger Sumo PRO-19 or Shogun AV-19, then you’re going to want to check out this latest AtomOS 12.9.0 firmware update, as there are a ton of new features and enhancements to check out. Dropped just a few days before the holidays, this is a great gift for any current Atomos monitor-recorder owner"
+  },
+  {
+   "id": "381a74e10e09",
+   "title": "GPixeltr33/Kromoss",
+   "link": "https://huggingface.co/GPixeltr33/Kromoss",
+   "date": "2026-12-23T18:06:41.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, moss-image, text-to-image, en, base_model:OpenMOSS-Team/MOSS-Image-Base",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "d2ba0519e893",
+   "title": "RØDE Brings a New Switching Workflow and USB-C 4K ISO Recording to RØDECASTER VIDEO",
+   "link": "https://nofilmschool.com/rodecaster-video-firmware-update",
+   "date": "2026-12-23T18:00:02.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-violinist-performs-amid-string-lights-while-cameras-and-a-laptop-record-the-session.jpg?id=68990012&width=1245&height=700&coordinates=0%2C318%2C0%2C205",
+   "excerpt": "Looking for more options for managing your video feeds while still keeping the flexibility to rebuild your finished edits in your favorite NLEs like DaVinci Resolve and Adobe Premiere? More options are on the way, as RØDE has announced a new firmware update that will bring boosted features for its RØDECaster Video devices. Let’s look at what’s new in this RØDECaster Video firmware update and what "
+  },
+  {
+   "id": "8f89ac01a964",
+   "title": "yebo0216best/DySink  (♥ 1)",
+   "link": "https://huggingface.co/yebo0216best/DySink",
+   "date": "2026-12-23T17:46:23.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: video-generation, autoregressive, lora, pytorch, text-to-video, base_model:Wan-AI/Wan2.1-T2V-1.3B",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "0ff94c4fe444",
+   "title": "3 Ways to Shoot a One-Person Movie Alone in Your House",
+   "link": "https://nofilmschool.com/film-yourself-at-home-cinematic",
+   "date": "2026-12-23T17:30:03.000Z",
+   "source": "No Film School",
+   "cat": "news",
+   "thumb": "https://nofilmschool.com/media-library/a-man-in-a-beanie-and-glasses-lights-a-cigarette-in-a-dim-room.png?id=68985284&width=1245&height=700&coordinates=258%2C0%2C259%2C0",
+   "excerpt": "Your lead actor is available, works for free, and lives in your house. Uh, by the way, it's you. Yes, you, yourself, by your lonesome. We're no longer under COVID-19 lockdowns, but if you're working on a shoestring budget, something like this might still be your best option. Filmmaker Sean Coberley-Sorensen, who runs SeanIsInspired on YouTube, set out to make one ordinary room feel like a gangster"
+  },
+  {
+   "id": "b36e78ff65af",
+   "title": "SUSSYEATING/PixArt-XL-2-1024-MS-ConvRot",
+   "link": "https://huggingface.co/SUSSYEATING/PixArt-XL-2-1024-MS-ConvRot",
+   "date": "2026-12-23T17:25:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusion-single-file, comfyui, pixart, pixart-alpha, text-to-image, image-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
   {
    "id": "a391724a4858",
    "title": "hadnc/VIRAL_VUE_COUPON_CODE_SAVE85",
@@ -817,6 +1047,17 @@
    }
   },
   {
+   "id": "e27984d8c16a",
+   "title": "v0.50.0",
+   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+   "date": "2026-12-22T20:09:13.000Z",
+   "source": "ComfyUI Releases",
+   "cat": "news",
+   "isModel": false,
+   "thumb": "https://avatars.githubusercontent.com/u/121283862?s=60&v=4",
+   "excerpt": "ComfyUI v0.50.0"
+  },
+  {
    "id": "c2be2aecec77",
    "title": "OzzyGT/iris_360_fast_diffusers",
    "link": "https://huggingface.co/OzzyGT/iris_360_fast_diffusers",
@@ -1144,7 +1385,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusion-single-file, snapref, moss-image, comfyui, reference-image, character-consistency",
    "hf": {
-    "likes": 48,
+    "likes": 50,
     "downloads": 981,
     "pipeline": "trending image"
    }
@@ -4829,7 +5070,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 31. Tags: iris-360, diffusers, safetensors, panorama, 360, 360-panorama",
    "hf": {
-    "likes": 78,
+    "likes": 96,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -7940,196 +8181,6 @@
     "downloads": 141,
     "pipeline": "image-to-video"
    }
-  },
-  {
-   "id": "ca8574c144c4",
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "date": "2026-12-14T21:49:44.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "d1a9fc710720",
-   "title": "7 DIY Cinematography Hacks Hiding in Your House",
-   "link": "https://nofilmschool.com/7-diy-cinematography-hacks-hiding-in-your-house",
-   "date": "2026-12-14T21:15:03.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-filmmaker-operates-a-camera-filming-a-person-walking-up-dimly-lit-stairs.jpg?id=68926017&width=1245&height=700&coordinates=0%2C104%2C0%2C105",
-   "excerpt": "Believe it or not, sometimes things can be simple and easy (and even cheap) when you're making a film. It's not always the case, but if you can find a way to use something you have lying around rather than spending thousands on a piece of gear, then heck yeah, we'll advocate for it. Sean Coberley-Sorensen is of the same mindset. He still owns professional gear, but likes an easy solution, too. In "
-  },
-  {
-   "id": "6a405c0944aa",
-   "title": "Film Quote of the Day: The King Baldwin Line That Explained Why Power Cannot Control Your Conscience",
-   "link": "https://nofilmschool.com/king-baldwin-kingdom-of-heaven",
-   "date": "2026-12-14T20:44:26.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/your-soul-is-in-your-keeping-alone.jpg?id=68925754&width=1245&height=700&coordinates=232%2C0%2C233%2C0",
-   "excerpt": "What if I told you there was a Ridley Scott medieval epic that's just as good as Gladiator, but you had the best version ripped from your hands, and that's why you've never heard of it?? Perhaps the most criminally underrated movie of Scott's career is his Director's Cut of Kingdom of Heaven, which adds 45 minutes of story to elevate the scale and character of this historical epic. William Monahan"
-  },
-  {
-   "id": "cd24a8143497",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "date": "2026-12-14T20:41:52.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Perplexity's pivot to enterprise AI is working."
-  },
-  {
-   "id": "384a148c8c34",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "link": "https://openai.com/index/norad-tracks-santa-2026",
-   "date": "2026-12-14T20:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
-  },
-  {
-   "id": "7fe9354fb1e6",
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "date": "2026-12-14T19:38:11.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
-  },
-  {
-   "id": "487d5a039db6",
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "date": "2026-12-14T19:32:28.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
-  },
-  {
-   "id": "4bd5e1425426",
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "date": "2026-12-14T19:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilitie"
-  },
-  {
-   "id": "e133ed5ff50b",
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "date": "2026-12-14T18:32:19.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the i"
-  },
-  {
-   "id": "7395fb03e7a6",
-   "title": "Why Composer Stuart Michael Thomas Believes Scoring is Like Sculpting",
-   "link": "https://nofilmschool.com/composer-stuart-michael-thomas",
-   "date": "2026-12-14T18:30:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/composer-stuart-michael-thomas.jpg?id=68909280&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "Whether scoring an expansive science-fiction epic or an intimate, emotionally charged festival short, composer Stuart Michael Thomas follows one rule: stay out of the way of the story. Before stepping into film scoring—and working alongside industry heavyweights like James Newton Howard—Thomas cut his teeth playing in punk, modern rock, and grunge bands. That background taught him the power of tru"
-  },
-  {
-   "id": "efd824ae6af7",
-   "title": "Apple is delaying Siri Recap and Live Rewind",
-   "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "date": "2026-12-14T18:16:12.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Siri Recap and Live Rewind will remain in developer and public betas. | Photo: Amelia Holowaty Krales / The Verge Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from cust"
-  },
-  {
-   "id": "b97e65f1b268",
-   "title": "Looking for a Good Deal This Holiday Season? Consider This Used Canon EOS R7 Camera",
-   "link": "https://nofilmschool.com/canon-r7-used",
-   "date": "2026-12-14T18:00:03.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/person-adjusts-a-canon-eos-r7-camera-with-a-furry-microphone-attached.jpg?id=68925222&width=1245&height=700&coordinates=0%2C42%2C0%2C42",
-   "excerpt": "Maybe it’s a sign of the economy, or just the times themselves. Still, it sure feels like many aspiring filmmakers, working videographers, and hybrid content creators aren’t chasing the latest top-of-the-line cameras right now, but rather hunting for the best deals on cameras that have been out for a while. If that's you, we feel ya. We’re often in the same boat and have done our part to scrounge "
-  },
-  {
-   "id": "7f95edc1fb2b",
-   "title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "date": "2026-12-14T18:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
-  },
-  {
-   "id": "6ed95464f460",
-   "title": "Is insurance the answer?",
-   "link": "https://openai.com/index/is-insurance-the-answer",
-   "date": "2026-12-14T18:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
-  },
-  {
-   "id": "9cd9a2d51cab",
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "date": "2026-12-14T17:37:01.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast, Ternus d"
-  },
-  {
-   "id": "fc2adbb7d50f",
-   "title": "RunningHub-Official/RH-H3-Infinite-Weights",
-   "link": "https://huggingface.co/RunningHub-Official/RH-H3-Infinite-Weights",
-   "date": "2026-12-14T17:33:29.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 88, likes: 0. Tags: minimax-h3, video-generation, audio-video, real-time, nvfp4, rtx-5090",
-   "hf": {
-    "likes": 0,
-    "downloads": 88,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "f7cee8f10002",
-   "title": "Are You Super Rich? Get Yourself One of These Pure 24K Gold Wireless Microphones This Year",
-   "link": "https://nofilmschool.com/goldgenie-pure-24k-gold-microphones",
-   "date": "2026-12-14T17:30:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/gold-shure-microphone-lying-horizontally-against-a-white-background.jpg?id=68925279&width=1245&height=700&coordinates=6%2C0%2C7%2C0",
-   "excerpt": "Hey, no judgment here. If you’re super rich and have money to spend, then by all means, spend it. If you want suggestions on how to drop thousands of dollars on what might mostly be a gimmick, or a great gift for a friend who just dropped a platinum album, then we got something to show you. Goldgenie, a company known for being one of the first to customize the iPhone of all things back in 2007, ha"
-  },
-  {
-   "id": "ca40ee4d3a3e",
-   "title": "Viltrox Has a New Fast APS-C Prime Ready to Bring Some Low-Light Performance to Your Hybrid Shoots",
-   "link": "https://nofilmschool.com/viltrox-af-40mm-f1-2-pro",
-   "date": "2026-12-14T17:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/a-person-holds-a-nikon-mirrorless-camera-with-a-large-lens.jpg?id=68925157&width=1245&height=700&coordinates=0%2C139%2C78%2C97",
-   "excerpt": "Another fast, powerful APS-C prime is here, as Viltrox has rolled out its latest Pro lens option. This lil’ guy looks to be quite promising for hybrid shooters looking for street and portrait photography needs or run-and-gun videography productions. Set to provide a 60mm full-frame equivalent, this Viltrox AF 40mm F1.2 Pro should be capable of pretty much whatever your setup might be, thanks to a "
   }
  ]
 }
