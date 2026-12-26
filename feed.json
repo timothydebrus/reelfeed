@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-25T19:53:47.463Z",
+ "updated": "2026-12-26T00:05:39.001Z",
  "items": [
+  {
+   "id": "14e346f60a47",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25T23:25:29.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+  },
+  {
+   "id": "8bffb4cb0b79",
+   "title": "ImmortalPie/Pie-H3-Fast24-MT-VAE  (♥ 1)",
+   "link": "https://huggingface.co/ImmortalPie/Pie-H3-Fast24-MT-VAE",
+   "date": "2026-12-25T22:37:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: minimax-h3, minimax, vae, video-vae, comfyui, int8",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "27c51b1d528b",
+   "title": "Lonuhbow/cheeky",
+   "link": "https://huggingface.co/Lonuhbow/cheeky",
+   "date": "2026-12-25T22:22:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, diffusers-training, lora, krea2, krea2-diffusers",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "06658d2f7f62",
+   "title": "AbstractPowered/lucia-diffusion-chicken-run-v2-1024-polished",
+   "link": "https://huggingface.co/AbstractPowered/lucia-diffusion-chicken-run-v2-1024-polished",
+   "date": "2026-12-25T21:19:00.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: transformers, safetensors, unified_flow_dit, feature-extraction, geofractal, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "47315f2003d2",
+   "title": "RationallyPrime/h3-native-ref2va-v2-int8",
+   "link": "https://huggingface.co/RationallyPrime/h3-native-ref2va-v2-int8",
+   "date": "2026-12-25T20:59:06.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, ref2va, int8, nvfp4, conceptstudio, image-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "c0eefb51d6e4",
+   "title": "atmodelbuilder/LTX-2.5-Distilled-GGUF",
+   "link": "https://huggingface.co/atmodelbuilder/LTX-2.5-Distilled-GGUF",
+   "date": "2026-12-25T20:12:09.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, quantized, image-to-video, text-to-video, video-to-video, audio-to-video",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
   {
    "id": "9093f189bacc",
    "title": "'Ebenezer': Creating A New Take On A Classic Tale",
@@ -2842,7 +2932,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusion-single-file, snapref, moss-image, comfyui, reference-image, character-consistency",
    "hf": {
-    "likes": 63,
+    "likes": 65,
     "downloads": 8631,
     "pipeline": "trending image"
    }
@@ -6527,7 +6617,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 31. Tags: iris-360, diffusers, safetensors, panorama, 360, 360-panorama",
    "hf": {
-    "likes": 173,
+    "likes": 175,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -8272,90 +8362,6 @@
    "hf": {
     "likes": 0,
     "downloads": 767,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "9733d5e289f9",
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "date": "2026-12-16T15:34:04.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
-  },
-  {
-   "id": "9bef5a2e6c1a",
-   "title": "Alrightlone/OBS-Diff-Video",
-   "link": "https://huggingface.co/Alrightlone/OBS-Diff-Video",
-   "date": "2026-12-16T15:12:11.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, diffusion, video-generation, text-to-video, pruning, model-compression",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "87c0c25541bf",
-   "title": "YCF-AI/talkinghead-mac",
-   "link": "https://huggingface.co/YCF-AI/talkinghead-mac",
-   "date": "2026-12-16T15:01:50.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ampixa-talkinghead, coreml, onnx, talking-head, lip-sync, audio-driven",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "a8c26ad9f108",
-   "title": "Bobbykelvin/wan25-fp8-i2v-loras",
-   "link": "https://huggingface.co/Bobbykelvin/wan25-fp8-i2v-loras",
-   "date": "2026-12-16T14:02:52.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, wan, image-to-video, lora, video-generation, license:other",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "e6e5333c2bf5",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "date": "2026-12-16T14:00:00.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
-  },
-  {
-   "id": "8543ae7b6ee3",
-   "title": "Jeansford/Vidu-S3",
-   "link": "https://huggingface.co/Jeansford/Vidu-S3",
-   "date": "2026-12-16T13:42:22.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: vidu-s3, safetensors, avatar, video-editing, video-to-video, audio-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
     "pipeline": "image-to-video"
    }
   }
