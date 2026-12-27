@@ -1,6 +1,250 @@
 {
- "updated": "2026-12-27T16:16:34.736Z",
+ "updated": "2026-12-27T20:47:05.427Z",
  "items": [
+  {
+   "id": "cf997ae94588",
+   "title": "LokkenJP/LTX-2.5-22B-Distilled_optimized_learned  (♥ 1)",
+   "link": "https://huggingface.co/LokkenJP/LTX-2.5-22B-Distilled_optimized_learned",
+   "date": "2026-12-27T20:05:02.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: ltx-2.5, ltx-video, comfyui, image-to-video, quantization, activation-aware",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "9cf3196e7a8f",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27T19:32:22.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+  },
+  {
+   "id": "6483e0477dcc",
+   "title": "joykst96/anima-2b-webgpu-onnx",
+   "link": "https://huggingface.co/joykst96/anima-2b-webgpu-onnx",
+   "date": "2026-12-27T19:28:41.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, anima, onnxruntime-web, webgpu, webnn, text-to-image",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "01ec8fadfea0",
+   "title": "furaidosu/qi-21-flat-cartoon-rtmi",
+   "link": "https://huggingface.co/furaidosu/qi-21-flat-cartoon-rtmi",
+   "date": "2026-12-27T19:26:24.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, qwen-image-2.1, base_model:Qwen/Qwen-Image-2.1, base_model:adapter:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "5d26d83f6733",
+   "title": "furaidosu/dott-rmstr-qi21",
+   "link": "https://huggingface.co/furaidosu/dott-rmstr-qi21",
+   "date": "2026-12-27T19:24:11.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, qwen-image-2.1, base_model:Qwen/Qwen-Image-2.1, base_model:adapter:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "dddb6e7d447f",
+   "title": "furaidosu/tostiadv-v2-qi21",
+   "link": "https://huggingface.co/furaidosu/tostiadv-v2-qi21",
+   "date": "2026-12-27T19:21:31.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, qwen-image-2.1, base_model:Qwen/Qwen-Image-2.1, base_model:adapter:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "6155fe39b800",
+   "title": "furaidosu/tosti-dc-qi21",
+   "link": "https://huggingface.co/furaidosu/tosti-dc-qi21",
+   "date": "2026-12-27T19:17:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, qwen-image-2.1, base_model:Qwen/Qwen-Image-2.1, base_model:adapter:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "a51a98b1bdcb",
+   "title": "furaidosu/qi-21-tostiadv-v3",
+   "link": "https://huggingface.co/furaidosu/qi-21-tostiadv-v3",
+   "date": "2026-12-27T19:14:55.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, qwen-image-2.1, base_model:Qwen/Qwen-Image-2.1, base_model:adapter:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "102e584c87d4",
+   "title": "furaidosu/dottrmstr-v2-qi21",
+   "link": "https://huggingface.co/furaidosu/dottrmstr-v2-qi21",
+   "date": "2026-12-27T19:12:48.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, qwen-image-2.1, base_model:Qwen/Qwen-Image-2.1, base_model:adapter:Qwen/Qwen-Image-2.1",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "ca9c9207235c",
+   "title": "JasonYANG170/PCB-Color-Silk",
+   "link": "https://huggingface.co/JasonYANG170/PCB-Color-Silk",
+   "date": "2026-12-27T19:09:59.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: onnx, pcb, eda, easyeda, silkscreen, flux2",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "24d968607b29",
+   "title": "Sakura7758/Wan2.2-TI2V-5B",
+   "link": "https://huggingface.co/Sakura7758/Wan2.2-TI2V-5B",
+   "date": "2026-12-27T19:03:43.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, diffusers, safetensors, ti2v, text-to-video, en",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "c29e1d5eb7f2",
+   "title": "supermanai6666/Ming-Image-0.2-Design",
+   "link": "https://huggingface.co/supermanai6666/Ming-Image-0.2-Design",
+   "date": "2026-12-27T18:48:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: custom, diffusers, safetensors, bailingmm_moe_v2_lite, text-to-image, image-generation",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4e2adfd585ef",
+   "title": "RationallyPrime/h3-native-ref2va-v2-renderer-int8",
+   "link": "https://huggingface.co/RationallyPrime/h3-native-ref2va-v2-renderer-int8",
+   "date": "2026-12-27T18:09:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, conceptstudio, ref2va, int8, image-to-video, base_model:WAS/Minimax-h3_Singularity_v2_pruned",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "2ac2d8885c1a",
+   "title": "t8star/Worldverse-Comfy",
+   "link": "https://huggingface.co/t8star/Worldverse-Comfy",
+   "date": "2026-12-27T17:10:38.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, gguf, worldverse, comfyui, camera-control",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "f25f5346bd83",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "date": "2026-12-27T17:00:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+  },
+  {
+   "id": "9f0471d44358",
+   "title": "alfacchini/sdxs-512-gguf-memoryai",
+   "link": "https://huggingface.co/alfacchini/sdxs-512-gguf-memoryai",
+   "date": "2026-12-27T16:54:42.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, text-to-image, base_model:IDKiro/sdxs-512-dreamshaper, base_model:quantized:IDKiro/sdxs-512-dreamshaper, license:openrail++, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
   {
    "id": "8206a0f9628a",
    "title": "ali13477ali13477/ullimited",
@@ -3800,7 +4044,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusion-single-file, snapref, moss-image, comfyui, reference-image, character-consistency",
    "hf": {
-    "likes": 101,
+    "likes": 106,
     "downloads": 25488,
     "pipeline": "trending image"
    }
@@ -4559,7 +4803,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 16119, likes: 25. Tags: diffusion-single-file, anime, pixiv, 2d, anima, anima-3.8b",
    "hf": {
-    "likes": 25,
+    "likes": 26,
     "downloads": 19478,
     "pipeline": "trending image"
    }
@@ -7501,7 +7745,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 31. Tags: iris-360, diffusers, safetensors, panorama, 360, 360-panorama",
    "hf": {
-    "likes": 211,
+    "likes": 215,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -8283,256 +8527,6 @@
    "hf": {
     "likes": 0,
     "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "ccd0b6d1a3fc",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "date": "2026-12-17T13:30:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents"
-  },
-  {
-   "id": "fb570b90cbde",
-   "title": "strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF",
-   "link": "https://huggingface.co/strangelab/Qwen-Image-2.1-Text-Encoder-sd.cpp-GGUF",
-   "date": "2026-12-17T12:28:16.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, stable-diffusion.cpp, sd-cpp, qwen-image, qwen-image-2.1, text-encoder",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "960f0049936a",
-   "title": "Jellyman1234/Nudity_Sampling_256",
-   "link": "https://huggingface.co/Jellyman1234/Nudity_Sampling_256",
-   "date": "2026-12-17T11:55:16.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, arxiv:1910.09700, endpoints_compatible, diffusers:StableDiffusionPipeline, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "7647f63bec18",
-   "title": "Jellyman1234/Nudity_Sampling_2",
-   "link": "https://huggingface.co/Jellyman1234/Nudity_Sampling_2",
-   "date": "2026-12-17T11:55:03.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, arxiv:1910.09700, endpoints_compatible, diffusers:StableDiffusionPipeline, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "c4c116145822",
-   "title": "Jellyman1234/artistic-nudity-photography-collection",
-   "link": "https://huggingface.co/Jellyman1234/artistic-nudity-photography-collection",
-   "date": "2026-12-17T11:51:01.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-image, stable-diffusion, flux, flux.1-d",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "eb68649a3b4b",
-   "title": "Jellyman1234/asian-nudity-2",
-   "link": "https://huggingface.co/Jellyman1234/asian-nudity-2",
-   "date": "2026-12-17T11:49:49.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, flux, lora, template:sd-lora, fluxgym",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "2a82837b773a",
-   "title": "Jellyman1234/sexgod-ltx-2.3-female-nudity",
-   "link": "https://huggingface.co/Jellyman1234/sexgod-ltx-2.3-female-nudity",
-   "date": "2026-12-17T11:49:13.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, lora, text-to-video, ltx, ltx-video, ltxv-2.3",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "3a9bf66b59a1",
-   "title": "Nekodeus/neko-hindi9-flux2-4b-v1",
-   "link": "https://huggingface.co/Nekodeus/neko-hindi9-flux2-4b-v1",
-   "date": "2026-12-17T11:34:04.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, flux2-4b, lora, text-to-image, character, base_model:black-forest-labs/FLUX.2-klein-base-4B",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "799d0685b22c",
-   "title": "mineroin132/noobai-XL-Vpred-1.0  (♥ 1)",
-   "link": "https://huggingface.co/mineroin132/noobai-XL-Vpred-1.0",
-   "date": "2026-12-17T11:24:05.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, safetensors, stable-diffusion, stable-diffusion-xl, art, not-for-all-audiences",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "53813c1d6419",
-   "title": "Nekodeus/neko-hindi9-zimage-turbo-v1",
-   "link": "https://huggingface.co/Nekodeus/neko-hindi9-zimage-turbo-v1",
-   "date": "2026-12-17T11:10:43.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, zimage-turbo, lora, text-to-image, character, base_model:Tongyi-MAI/Z-Image-Turbo",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "080f410f6469",
-   "title": "Jibay-Ai/Jimage-L2",
-   "link": "https://huggingface.co/Jibay-Ai/Jimage-L2",
-   "date": "2026-12-17T10:30:56.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: code, JibayAi, php, GD, Jimage, text-to-image",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "db70bd75c6f6",
-   "title": "bolio233/nijika-moss-image-lora",
-   "link": "https://huggingface.co/bolio233/nijika-moss-image-lora",
-   "date": "2026-12-17T10:27:25.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, moss-image, text-to-image, anime, character, bocchi-the-rock",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "2ad9f72748e5",
-   "title": "PotatoForge/wan-2.2-mini-turbo-loras",
-   "link": "https://huggingface.co/PotatoForge/wan-2.2-mini-turbo-loras",
-   "date": "2026-12-17T09:30:19.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, lora, text-to-video, comfyui, base_model:Wan-AI/Wan2.2-T2V-A14B, base_model:adapter:Wan-AI/Wan2.2-T2V-A14B",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "6b59fc2ef41a",
-   "title": "Gautam6/Video",
-   "link": "https://huggingface.co/Gautam6/Video",
-   "date": "2026-12-17T08:36:37.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, gguf, text-to-video, en, zh",
-   "hf": {
-    "likes": 0,
-    "downloads": 2,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "97dfb96efa92",
-   "title": "carpedkm/disentangled-subject-to-vid",
-   "link": "https://huggingface.co/carpedkm/disentangled-subject-to-vid",
-   "date": "2026-12-17T07:47:01.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: wan2.2, subject-to-video, lora, cogvideox, wan2.1, image-to-video",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "9dc9a6e38c76",
-   "title": "Goghor/MiniMax-H3-FITQ",
-   "link": "https://huggingface.co/Goghor/MiniMax-H3-FITQ",
-   "date": "2026-12-17T06:24:27.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, comfyui, quantization, fitq, int8-convrot, ldlq",
-   "hf": {
-    "likes": 0,
-    "downloads": 10,
     "pipeline": "text-to-video"
    }
   }
