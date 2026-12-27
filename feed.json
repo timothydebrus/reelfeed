@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-27T01:35:03.632Z",
+ "updated": "2026-12-27T08:54:49.486Z",
  "items": [
+  {
+   "id": "f16fbcdccdbd",
+   "title": "vanch007/Iris-360-Fast-MLX-4bit",
+   "link": "https://huggingface.co/vanch007/Iris-360-Fast-MLX-4bit",
+   "date": "2026-12-27T07:39:50.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: iris-360, safetensors, mlx, apple-silicon, panorama, 360",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b533e96d3130",
+   "title": "yunfengWu/See-Attn",
+   "link": "https://huggingface.co/yunfengWu/See-Attn",
+   "date": "2026-12-27T07:09:46.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, see_attn_h3, see-attn, video-generation, lora, sparse-attention",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "b8ff183f5679",
+   "title": "LyliaEngine/KeyLimePie",
+   "link": "https://huggingface.co/LyliaEngine/KeyLimePie",
+   "date": "2026-12-27T05:41:23.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:OnomaAIResearch/Illustrious-xl-early-release-v0, base_model:adapter:OnomaAIResearch/Illustrious-xl-early-release-v0",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "577f2a21811e",
+   "title": "C112a002/solovia-ai-v1",
+   "link": "https://huggingface.co/C112a002/solovia-ai-v1",
+   "date": "2026-12-27T04:14:42.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, stable-diffusion, solovia, text-to-image, base_model:stable-diffusion-v1-5/stable-diffusion-v1-5, base_model:finetune:stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "f5a24156ae16",
+   "title": "C112a002/solovia-ai-v1-lora",
+   "link": "https://huggingface.co/C112a002/solovia-ai-v1-lora",
+   "date": "2026-12-27T03:12:21.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, stable-diffusion, lora, solovia, base_model:stable-diffusion-v1-5/stable-diffusion-v1-5, base_model:adapter:stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4fb0bd8e085f",
+   "title": "zhihzz/paramcondition-direct-sobel-05-1",
+   "link": "https://huggingface.co/zhihzz/paramcondition-direct-sobel-05-1",
+   "date": "2026-12-27T02:52:24.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, stable-diffusion-xl, stable-diffusion-xl-diffusers, text-to-image, diffusers-training, lora",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b259c5d29294",
+   "title": "Merge1234/slothigh-v1",
+   "link": "https://huggingface.co/Merge1234/slothigh-v1",
+   "date": "2026-12-27T01:42:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, flux3_image, flux3_image-diffusers, text-to-image, image-to-image, simpletuner",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4cfc615f01be",
+   "title": "AbrahamPJ/minimax-h3-turbo-q4_0-gguf",
+   "link": "https://huggingface.co/AbrahamPJ/minimax-h3-turbo-q4_0-gguf",
+   "date": "2026-12-27T01:36:45.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: minimax-h3, gguf, text-to-video, image-to-video, android, base_model:MiniMaxAI/MiniMax-H3",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
+  {
+   "id": "0b9b0b32c939",
+   "title": "uv-pip-install/miaomiao-realskin-moss",
+   "link": "https://huggingface.co/uv-pip-install/miaomiao-realskin-moss",
+   "date": "2026-12-27T01:11:20.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, image-editing, moss-image, safetensors, base_model:OpenMOSS-Team/MOSS-Image-SFT, base_model:finetune:OpenMOSS-Team/MOSS-Image-SFT",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "5a4fa84f75c3",
+   "title": "uv-pip-install/miaomiao-realskin-anima",
+   "link": "https://huggingface.co/uv-pip-install/miaomiao-realskin-anima",
+   "date": "2026-12-27T01:11:19.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, anima, safetensors, base_model:circlestone-labs/Anima, base_model:finetune:circlestone-labs/Anima, license:other",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
   {
    "id": "7b533eb7ef2f",
    "title": "MostafaBadawy/CogVideoX-5b",
@@ -864,7 +1024,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: ltx-video, video-generation, pruned, fp8, apple-silicon, image-to-video",
    "hf": {
-    "likes": 0,
+    "likes": 2,
     "downloads": 0,
     "pipeline": "image-to-video"
    }
@@ -3368,7 +3528,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusion-single-file, snapref, moss-image, comfyui, reference-image, character-consistency",
    "hf": {
-    "likes": 95,
+    "likes": 99,
     "downloads": 16626,
     "pipeline": "trending image"
    }
@@ -7069,7 +7229,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 31. Tags: iris-360, diffusers, safetensors, panorama, 360, 360-panorama",
    "hf": {
-    "likes": 203,
+    "likes": 209,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -8347,139 +8507,6 @@
    "cat": "news",
    "thumb": "https://nofilmschool.com/media-library/three-men-in-traditional-robes-sit-among-armed-riders-beneath-a-purple-flag.jpg?id=34063351&width=1245&height=700&coordinates=55%2C0%2C137%2C0",
    "excerpt": "Lawrence of Arabia has been sitting in my Letterboxd top four for a solid year now. I love Lawrence of Arabia maybe an unreasonable amount. It's a movie I can throw on. Yes, despite its runtime and despite its serious themes. It's so good. And one reason it's so endlessly rewatchable, beyond being a marvel of cinematic storytelling, is that so much of it feels modern. Lawrence of Arabia was releas"
-  },
-  {
-   "id": "2e94190f1c15",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "date": "2026-12-17T00:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-  },
-  {
-   "id": "02f8206eb573",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "date": "2026-12-17T00:00:00.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "13bea05a421d",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "date": "2026-12-17T00:00:00.000Z",
-   "source": "Hugging Face Blog",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": ""
-  },
-  {
-   "id": "888f7db7ea0f",
-   "title": "5 Christmas-Themed Screenwriting Lessons From Shane Black Movies",
-   "link": "https://nofilmschool.com/screenwriting-lessons-from-shane-black",
-   "date": "2026-12-16T23:22:19.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/screenwriting-lessons-from-shane-black.jpg?id=68942455&width=1245&height=700&coordinates=248%2C0%2C249%2C0",
-   "excerpt": "When adults asked me, \"Who do you want to be when you grow up?\" I had no idea what to say as a kid. There were too many options, and I mostly wanted to be rich and famous. But once I got into film school and started watching more movies, I finally found an answer: I wanted to be Shane Black. I wanted a voice that popped off the page, a signature holiday season, and specs that sold big—and people t"
-  },
-  {
-   "id": "ab937ce0a44f",
-   "title": "nuvoid/radiance-z-image-turbo-iq8r",
-   "link": "https://huggingface.co/nuvoid/radiance-z-image-turbo-iq8r",
-   "date": "2026-12-16T23:02:43.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: radiance, text-to-image, z-image, license:apache-2.0, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "7b8aa998f802",
-   "title": "ThalisAI/solstice-national-park-poster-lora",
-   "link": "https://huggingface.co/ThalisAI/solstice-national-park-poster-lora",
-   "date": "2026-12-16T22:55:56.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, style, lora, poster, national park",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "f0188df99e6a",
-   "title": "ThalisAI/solstice-retro-space-poster-lora",
-   "link": "https://huggingface.co/ThalisAI/solstice-retro-space-poster-lora",
-   "date": "2026-12-16T22:04:50.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, style, lora, poster, retro",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "a607d9f6450b",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "date": "2026-12-16T22:01:11.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
-  },
-  {
-   "id": "138b84a505bb",
-   "title": "ThalisAI/solstice-art-deco-poster-lora",
-   "link": "https://huggingface.co/ThalisAI/solstice-art-deco-poster-lora",
-   "date": "2026-12-16T21:29:35.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, style, lora, poster, art deco",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "d7013aacb333",
-   "title": "ThalisAI/solstice-outer-space-lora",
-   "link": "https://huggingface.co/ThalisAI/solstice-outer-space-lora",
-   "date": "2026-12-16T20:54:04.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, style, lora, space, planets",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
   }
  ]
 }
