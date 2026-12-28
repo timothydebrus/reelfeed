@@ -1,6 +1,144 @@
 {
- "updated": "2026-12-27T20:47:05.427Z",
+ "updated": "2026-12-28T01:14:07.859Z",
  "items": [
+  {
+   "id": "2045079c2478",
+   "title": "alexever/Litho-Qwen4-Wan",
+   "link": "https://huggingface.co/alexever/Litho-Qwen4-Wan",
+   "date": "2026-12-28T00:41:37.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: litho-apparatus, qwen4, text-to-video, license:apache-2.0, region:us",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "de96fb27fbcf",
+   "title": "ThalisAI/solstice-scifi-vehicles-lora",
+   "link": "https://huggingface.co/ThalisAI/solstice-scifi-vehicles-lora",
+   "date": "2026-12-28T00:16:26.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, vehicles, sci-fi, lora, safetensors",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "5402a536e73b",
+   "title": "LogicSheikh/TumblrAsian-NudeShot-NSFW-LoRA-v1",
+   "link": "https://huggingface.co/LogicSheikh/TumblrAsian-NudeShot-NSFW-LoRA-v1",
+   "date": "2026-12-27T23:56:26.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, qwen-image, qwen-image-2512, lora, text-to-image, photorealistic",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "e024ef1e1643",
+   "title": "Tonyphoenyx/shkmr-miyako-krea2-st1000  (♥ 1)",
+   "link": "https://huggingface.co/Tonyphoenyx/shkmr-miyako-krea2-st1000",
+   "date": "2026-12-27T23:32:49.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Turbo, base_model:adapter:krea/Krea-2-Turbo",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "24f41e0b7192",
+   "title": "qu33fy/ChatrXL-Uncensored  (♥ 1)",
+   "link": "https://huggingface.co/qu33fy/ChatrXL-Uncensored",
+   "date": "2026-12-27T23:11:06.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, text-to-image, stable-diffusion-xl, pony, uncensored, not-for-all-audiences",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "f1be339b1404",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "date": "2026-12-27T22:15:00.000Z",
+   "source": "TechCrunch AI",
+   "cat": "news",
+   "thumb": "",
+   "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+  },
+  {
+   "id": "4e1c46402dad",
+   "title": "Patil/looped-ideogram-4.6-dev  (♥ 1)",
+   "link": "https://huggingface.co/Patil/looped-ideogram-4.6-dev",
+   "date": "2026-12-27T21:41:29.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: looped-diffusion, diffusers, safetensors, text-to-image, image-to-image, image-editing",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4c1ebd185bea",
+   "title": "Kinimoro/Joh_Dak",
+   "link": "https://huggingface.co/Kinimoro/Joh_Dak",
+   "date": "2026-12-27T21:00:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, template:diffusion-lora, base_model:krea/Krea-2-Raw, base_model:adapter:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "4a2e77c74e23",
+   "title": "ScAGI/Cosmos-H-Dreams-INT8  (♥ 1)",
+   "link": "https://huggingface.co/ScAGI/Cosmos-H-Dreams-INT8",
+   "date": "2026-12-27T20:52:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: quantized, int8, pytorch, simulation, surgical-robotics, world-model",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
   {
    "id": "cf997ae94588",
    "title": "LokkenJP/LTX-2.5-22B-Distilled_optimized_learned  (♥ 1)",
@@ -4044,7 +4182,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 2. Tags: diffusion-single-file, snapref, moss-image, comfyui, reference-image, character-consistency",
    "hf": {
-    "likes": 106,
+    "likes": 125,
     "downloads": 25488,
     "pipeline": "trending image"
    }
@@ -7745,7 +7883,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 31. Tags: iris-360, diffusers, safetensors, panorama, 360, 360-panorama",
    "hf": {
-    "likes": 215,
+    "likes": 235,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -8419,115 +8557,6 @@
     "likes": 0,
     "downloads": 0,
     "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "0643f9118501",
-   "title": "How to Shoot Night Exteriors with Two Big Lights",
-   "link": "https://nofilmschool.com/spenser-sakurai-night-lighting",
-   "date": "2026-12-17T16:30:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/silhouette-of-a-person-facing-a-softly-lit-blue-green-forest-at-night.png?id=68942520&width=1245&height=700&coordinates=0%2C0%2C0%2C0",
-   "excerpt": "Night shoots have a reputation. Are they slightly miserable? Well, yes. Everyone is asleep, and you're still hard at work, and you go for hours and hours. The bugs come out. It gets cold. You also face the unique challenge of lighting only what you want to see and not blasting everything else into oblivion. Cinematographer Spenser Sakurai adds that one hard part is getting enough light out into an"
-  },
-  {
-   "id": "de33bad390c1",
-   "title": "The Ultimate Glossary of Body Language & Micro-Expressions for Screenwriters",
-   "link": "https://nofilmschool.com/body-language-micro-expressions",
-   "date": "2026-12-17T16:00:02.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/glossary-of-body-language-micro-expressions.jpg?id=68863831&width=1245&height=700&coordinates=106%2C0%2C107%2C0",
-   "excerpt": "I am not great at telling when my wife is mad at me, so of course I need a whole glossary of body language and microexpressions to use with my characters. And to find out if I forgot something important at home. But seriously, if you read enough spec scripts, you start seeing the same five physical beats on repeat: characters sigh, roll their eyes, clench their jaws, let out a breath they didn't r"
-  },
-  {
-   "id": "02d9c2100768",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "date": "2026-12-17T15:21:16.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
-  },
-  {
-   "id": "20a3f5a83fd5",
-   "title": "rleo/SoulX-FlashHead-Lite-GGUF",
-   "link": "https://huggingface.co/rleo/SoulX-FlashHead-Lite-GGUF",
-   "date": "2026-12-17T15:19:38.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: gguf, talking-head, lip-sync, audio-driven, avatar, rust",
-   "hf": {
-    "likes": 0,
-    "downloads": 781,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "82d1316514c2",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "date": "2026-12-17T15:00:00.000Z",
-   "source": "The Verge AI",
-   "cat": "news",
-   "thumb": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Mer"
-  },
-  {
-   "id": "3882458ea776",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "date": "2026-12-17T14:30:22.000Z",
-   "source": "TechCrunch AI",
-   "cat": "news",
-   "thumb": "",
-   "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
-  },
-  {
-   "id": "43e09c2b3a1c",
-   "title": "1c99/cosmos-h-dreams-p150",
-   "link": "https://huggingface.co/1c99/cosmos-h-dreams-p150",
-   "date": "2026-12-17T14:18:39.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: blackhole, p150, tt-dit-server, tt-model-cache, tt-model-catalog, tt-model-container",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "image-to-video"
-   }
-  },
-  {
-   "id": "f5b26058b040",
-   "title": "What artists taught us about creative tools in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "date": "2026-12-17T14:00:00.000Z",
-   "source": "Google AI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-   "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
-  },
-  {
-   "id": "8ca6e008416e",
-   "title": "PotatoForge/Wan2.2-T2V-A14B-W4A8",
-   "link": "https://huggingface.co/PotatoForge/Wan2.2-T2V-A14B-W4A8",
-   "date": "2026-12-17T13:42:07.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, text-to-video, w4a8, base_model:Wan-AI/Wan2.2-T2V-A14B, base_model:quantized:Wan-AI/Wan2.2-T2V-A14B, license:apache-2.0",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-video"
    }
   }
  ]
