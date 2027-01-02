@@ -1,6 +1,214 @@
 {
- "updated": "2027-01-01T23:45:28.721Z",
+ "updated": "2027-01-02T06:31:40.911Z",
  "items": [
+  {
+   "id": "8ee52f26dc5f",
+   "title": "ThalisAI/solstice-isometric-lora",
+   "link": "https://huggingface.co/ThalisAI/solstice-isometric-lora",
+   "date": "2027-01-02T06:20:08.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: solstice, pixel-art, isometric, game-assets, lora, safetensors",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "6e61dee568c6",
+   "title": "SalvadorGV/SalvAI-LoRA-v3-Q8_0-GGUF  (♥ 1)",
+   "link": "https://huggingface.co/SalvadorGV/SalvAI-LoRA-v3-Q8_0-GGUF",
+   "date": "2027-01-02T05:28:30.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, gguf, text-to-image, lora, template:diffusion-lora, llama-cpp",
+   "hf": {
+    "likes": 1,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b99660757736",
+   "title": "qingshuisiyuan/Image-2.1-Turbo-Int8-Fast",
+   "link": "https://huggingface.co/qingshuisiyuan/Image-2.1-Turbo-Int8-Fast",
+   "date": "2027-01-02T05:16:54.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, qwen, qwen-image, qwen-image-2.1-turbo, image-generation",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "99e8b5112bc4",
+   "title": "blackbic/srjykr2",
+   "link": "https://huggingface.co/blackbic/srjykr2",
+   "date": "2027-01-02T05:12:20.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "e971f71eb225",
+   "title": "yunfengwang/Pocket-DreamLite",
+   "link": "https://huggingface.co/yunfengwang/Pocket-DreamLite",
+   "date": "2027-01-02T05:07:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: safetensors, text-to-image, image-editing, mnn-pocket, hybrid-dit, glyph-ref",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "8e68d185653e",
+   "title": "HNK9179/krea-identiity-ts-v3",
+   "link": "https://huggingface.co/HNK9179/krea-identiity-ts-v3",
+   "date": "2027-01-02T04:43:40.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, lora, krea2, template:sd-lora, base_model:krea/Krea-2-Raw",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "34569ce9712a",
+   "title": "themindstudio/krea-2-turbo-mlx-q4",
+   "link": "https://huggingface.co/themindstudio/krea-2-turbo-mlx-q4",
+   "date": "2027-01-02T04:28:25.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: mlx, safetensors, apple-silicon, mac, macos, quantized",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "b78bccfcfce9",
+   "title": "AbrahamPJ/nightmare-flux2-klein-4b-gpu",
+   "link": "https://huggingface.co/AbrahamPJ/nightmare-flux2-klein-4b-gpu",
+   "date": "2027-01-02T04:23:01.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: flux, int8, opencl, android, text-to-image, base_model:black-forest-labs/FLUX.2-klein-4B",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "a39e785a9ffc",
+   "title": "HNK9179/lear-identity-tsfeet-v1",
+   "link": "https://huggingface.co/HNK9179/lear-identity-tsfeet-v1",
+   "date": "2027-01-02T04:21:43.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, diffusers-training, lora, krea2, krea2-diffusers",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "8f8fa4271c0b",
+   "title": "gikyapi-ai/ai-bg-remover-api",
+   "link": "https://huggingface.co/gikyapi-ai/ai-bg-remover-api",
+   "date": "2027-01-02T04:21:33.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, ai-bg-remover, ai-image-api, gikyapi, comfyui, n8n",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-image"
+   }
+  },
+  {
+   "id": "d4c1bddc102c",
+   "title": "RadixArk/MAGI-2-Ludicrous-Preview  (♥ 7)",
+   "link": "https://huggingface.co/RadixArk/MAGI-2-Ludicrous-Preview",
+   "date": "2027-01-02T01:33:31.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 7. Tags: magi-2, lora, distillation, miles-diffusion, sglang, mixture-of-experts",
+   "hf": {
+    "likes": 7,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "96c8f9e3d922",
+   "title": "reverie-studio/LTX-2-19b-LoRA-Camera-Control-Dolly-Out",
+   "link": "https://huggingface.co/reverie-studio/LTX-2-19b-LoRA-Camera-Control-Dolly-Out",
+   "date": "2027-01-02T00:26:15.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, camera-motion, dolly-out, safetensors, text-to-video, base_model:Lightricks/LTX-2",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "text-to-video"
+   }
+  },
+  {
+   "id": "b88f42dc69d1",
+   "title": "Apostate-Research/Wan2.2-I2V-A14B-4step-w4a8-ComfyUI",
+   "link": "https://huggingface.co/Apostate-Research/Wan2.2-I2V-A14B-4step-w4a8-ComfyUI",
+   "date": "2027-01-02T00:15:30.000Z",
+   "source": "Hugging Face Models",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "",
+   "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusion-single-file, comfyui, wan, wan2.2, image-to-video, w4a8",
+   "hf": {
+    "likes": 0,
+    "downloads": 0,
+    "pipeline": "image-to-video"
+   }
+  },
   {
    "id": "dcedacadcb88",
    "title": "OrakulStorm/Orakul-Engine",
@@ -464,7 +672,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: pytorch, safetensors, magi-2, sand-ai, fitq, fitq2",
    "hf": {
-    "likes": 1,
+    "likes": 2,
     "downloads": 0,
     "pipeline": "image-to-video"
    }
@@ -480,7 +688,7 @@
    "thumb": "",
    "excerpt": "New/trending image-to-video model on Hugging Face. Downloads: 0, likes: 2. Tags: pytorch, safetensors, magi-2, sand-ai, fitq, fitq2",
    "hf": {
-    "likes": 2,
+    "likes": 4,
     "downloads": 0,
     "pipeline": "image-to-video"
    }
@@ -858,7 +1066,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 3. Tags: liquid, lfm2.5, text-to-image, edge, coreml, apple-neural-engine",
    "hf": {
-    "likes": 35,
+    "likes": 40,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -2838,7 +3046,7 @@
    "thumb": "",
    "excerpt": "New/trending trending image model on Hugging Face. Downloads: 0, likes: 48. Tags: diffusers, safetensors, Text-to-Image, Diffusers, Safetensors, DreamLite2Pipeline",
    "hf": {
-    "likes": 187,
+    "likes": 210,
     "downloads": 0,
     "pipeline": "trending image"
    }
@@ -3194,7 +3402,7 @@
    "thumb": "",
    "excerpt": "New/trending trending video model on Hugging Face. Downloads: 0, likes: 30. Tags: magi-2, safetensors, turbo, 8gb, pruning, comfyui",
    "hf": {
-    "likes": 47,
+    "likes": 51,
     "downloads": 0,
     "pipeline": "trending video"
    }
@@ -3609,7 +3817,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 0. Tags: magi-2, fitq, fitq2, quantization, video-generation, audio-video",
    "hf": {
-    "likes": 32,
+    "likes": 35,
     "downloads": 0,
     "pipeline": "trending video"
    }
@@ -3793,7 +4001,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 18. Tags: safetensors, magi-2, comfyui, video-generation, text-to-audio-video, low-vram",
    "hf": {
-    "likes": 125,
+    "likes": 139,
     "downloads": 666,
     "pipeline": "trending video"
    }
@@ -4767,7 +4975,7 @@
    "thumb": "",
    "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 6. Tags: safetensors, magi-2, comfyui, w4a8, convrot, quantization",
    "hf": {
-    "likes": 276,
+    "likes": 292,
     "downloads": 0,
     "pipeline": "trending video"
    }
@@ -8041,6 +8249,17 @@
    }
   },
   {
+   "id": "e27984d8c16a",
+   "title": "v0.50.0",
+   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+   "date": "2026-12-23T23:44:35.000Z",
+   "source": "ComfyUI Releases",
+   "cat": "news",
+   "isModel": true,
+   "thumb": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+   "excerpt": "What's Changed Optimize resident quantized weights for GEMM by @rattus128 in #17861 Fix portable release CI. by @comfyanonymous in #18461 Update workflow templates to v0.11.136 by @comfyui-wiki in #18463 Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in #17581 Support bundled DFlash M8/M16 decoding for Qwen by @rattus128 in #18078 Switch BertTokenizer and ByT5Tokenizer to use token"
+  },
+  {
    "id": "d7e35172a4e5",
    "title": "HyunsooCha/Durian",
    "link": "https://huggingface.co/HyunsooCha/Durian",
@@ -8661,213 +8880,6 @@
     "downloads": 0,
     "pipeline": "text-to-image"
    }
-  },
-  {
-   "id": "f50ab2273a49",
-   "title": "sayakpaul/Z-Image-Turbo-Comfy-Mixed-Diffusers",
-   "link": "https://huggingface.co/sayakpaul/Z-Image-Turbo-Comfy-Mixed-Diffusers",
-   "date": "2026-12-23T08:18:31.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, base_model:Tongyi-MAI/Z-Image-Turbo, base_model:finetune:Tongyi-MAI/Z-Image-Turbo, license:apache-2.0, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "223a908321d5",
-   "title": "sayakpaul/Z-Image-Turbo-Comfy-INT8-Diffusers",
-   "link": "https://huggingface.co/sayakpaul/Z-Image-Turbo-Comfy-INT8-Diffusers",
-   "date": "2026-12-23T07:52:40.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, text-to-image, base_model:Tongyi-MAI/Z-Image-Turbo, base_model:finetune:Tongyi-MAI/Z-Image-Turbo, license:apache-2.0, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "cd104f913f28",
-   "title": "kyujinpy/WAN-Alpha-v1.0  (♥ 1)",
-   "link": "https://huggingface.co/kyujinpy/WAN-Alpha-v1.0",
-   "date": "2026-12-23T07:31:43.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-video model on Hugging Face. Downloads: 0, likes: 1. Tags: diffusers, safetensors, video-generation, transparent-video, rgba, alpha-channel",
-   "hf": {
-    "likes": 1,
-    "downloads": 0,
-    "pipeline": "text-to-video"
-   }
-  },
-  {
-   "id": "b347c59ca702",
-   "title": "rixsvxc/pixel-sprite-diffusion-16x16",
-   "link": "https://huggingface.co/rixsvxc/pixel-sprite-diffusion-16x16",
-   "date": "2026-12-23T07:06:27.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, safetensors, text-to-image, pixel-art, sprites, unet2d",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "92506127a80b",
-   "title": "rhymeas/CreativeField-Fibo-2.0-edit-turbo-w4a8-w4v8",
-   "link": "https://huggingface.co/rhymeas/CreativeField-Fibo-2.0-edit-turbo-w4a8-w4v8",
-   "date": "2026-12-23T06:03:20.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: comfyui, text-to-image, image-editing, quantization, 4-bit, creativefield",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "49d58bb0e1ed",
-   "title": "Chanolp/biglove-klein2",
-   "link": "https://huggingface.co/Chanolp/biglove-klein2",
-   "date": "2026-12-23T05:41:36.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, gguf, flux, flux2, flux-klein, fp8",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "fd53426116bd",
-   "title": "Chanolp/flux-klein-9b-Biglove-Collection",
-   "link": "https://huggingface.co/Chanolp/flux-klein-9b-Biglove-Collection",
-   "date": "2026-12-23T05:40:27.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: diffusers, gguf, flux, flux2, flux-klein, fp8",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "026d5f9ea9f6",
-   "title": "The Best Movies Clint Eastwood Directed",
-   "link": "https://nofilmschool.com/best-movies-clint-eastwood-directed",
-   "date": "2026-12-23T04:31:00.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/the-best-movies-clint-eastwood-directed.jpg?id=68986767&width=1200&height=800&coordinates=357%2C0%2C357%2C0",
-   "excerpt": "Clint Eastwood is regarded as one of the greatest Hollywood stars of all time, but I think we don't celebrate his directing career enough. The guy has two Academy Awards for Best Director and two more for Best Picture. That kind of success has given him maybe the greatest Hollywood career of all time. His work as a director is so interesting. His career spans different genres, with him both starri"
-  },
-  {
-   "id": "2a2a1f9162ab",
-   "title": "15 Best Movies Starring Clint Eastwood, Ranked",
-   "link": "https://nofilmschool.com/best-clint-eastwood-movies",
-   "date": "2026-12-23T02:07:00.000Z",
-   "source": "No Film School",
-   "cat": "news",
-   "thumb": "https://nofilmschool.com/media-library/best-clint-eastwood-movies.jpg?id=61737855&width=1245&height=700&coordinates=4%2C0%2C5%2C0",
-   "excerpt": "We lost a lion today. At 96, Clint Eastwood left this earth with one of the grandest Hollywood legacies ever to exist. A name synonymous with Hollywood, he was a pillar of both the old way and a guy who seemed to impress in the new way, too. Today, we celebrate the man, the myth, and the legend. Clint Eastwood is an institution. We've covered his work as a director, but today I wanted to dig into "
-  },
-  {
-   "id": "3ff4f615d747",
-   "title": "Fibi-Chupi/fiona-gladys-anima-lora",
-   "link": "https://huggingface.co/Fibi-Chupi/fiona-gladys-anima-lora",
-   "date": "2026-12-23T01:24:55.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: lora, anima, text-to-image, anime, character, a-soul",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "ed77707b8fef",
-   "title": "Alecs/Carina_v1_key-carinaf1",
-   "link": "https://huggingface.co/Alecs/Carina_v1_key-carinaf1",
-   "date": "2026-12-23T01:07:31.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: text-to-image, lora, base_model:black-forest-labs/FLUX.1-dev, base_model:adapter:black-forest-labs/FLUX.1-dev, license:apache-2.0, region:us",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "879bd01fe7e7",
-   "title": "a1batross/anima-2b-radiance-bf16",
-   "link": "https://huggingface.co/a1batross/anima-2b-radiance-bf16",
-   "date": "2026-12-23T00:55:30.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: radiance, bf16, image-generation, r9700, diffusion-single-file, comfyui",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "e5be398edbc1",
-   "title": "a1batross/anima-2.9b-radiance-bf16",
-   "link": "https://huggingface.co/a1batross/anima-2.9b-radiance-bf16",
-   "date": "2026-12-23T00:37:17.000Z",
-   "source": "Hugging Face Models",
-   "cat": "news",
-   "isModel": true,
-   "thumb": "",
-   "excerpt": "New/trending text-to-image model on Hugging Face. Downloads: 0, likes: 0. Tags: radiance, bf16, image-generation, r9700, diffusion-single-file, anima",
-   "hf": {
-    "likes": 0,
-    "downloads": 0,
-    "pipeline": "text-to-image"
-   }
-  },
-  {
-   "id": "b8db9f7af6da",
-   "title": "Animating worlds",
-   "link": "https://openai.com/index/animating-worlds",
-   "date": "2026-12-23T00:00:00.000Z",
-   "source": "OpenAI",
-   "cat": "news",
-   "isModel": false,
-   "thumb": "",
-   "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations."
   }
  ]
 }
